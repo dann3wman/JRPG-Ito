@@ -1,0 +1,177 @@
+{
+  "source_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "seed": 1,
+  "runs_per_policy": 100,
+  "before": {
+    "advisor": {
+      "key": "mirens",
+      "party": [
+        "miren",
+        "kuro",
+        "natsu"
+      ],
+      "policy": "advisor",
+      "s": {
+        "n": 100,
+        "win": 1,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 35.91,
+        "winTurns": 35.91,
+        "foeTurns": 15.93,
+        "kos": 0.01,
+        "afflicted": 0.13,
+        "inspired": 0.03,
+        "fled": 0,
+        "lost": 3.47,
+        "limits": 1.22,
+        "phoenix": 0.01,
+        "stress": 41.76666666666667,
+        "danger": 40.93,
+        "hp": 0.7956837080715787
+      }
+    },
+    "attack": {
+      "key": "mirens",
+      "party": [
+        "miren",
+        "kuro",
+        "natsu"
+      ],
+      "policy": "attack",
+      "s": {
+        "n": 100,
+        "win": 0,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 44.75,
+        "winTurns": 0,
+        "foeTurns": 21.18,
+        "kos": 3,
+        "afflicted": 0.16,
+        "inspired": 0.05,
+        "fled": 0,
+        "lost": 4.23,
+        "limits": 0,
+        "phoenix": 0,
+        "stress": 55.033333333333324,
+        "danger": 46.18,
+        "hp": 0
+      }
+    },
+    "random": {
+      "key": "mirens",
+      "party": [
+        "miren",
+        "kuro",
+        "natsu"
+      ],
+      "policy": "random",
+      "s": {
+        "n": 100,
+        "win": 0.89,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 68.05,
+        "winTurns": 68.75280898876404,
+        "foeTurns": 31.35,
+        "kos": 2.68,
+        "afflicted": 1.08,
+        "inspired": 0.4,
+        "fled": 0.13,
+        "lost": 8.35,
+        "limits": 2.27,
+        "phoenix": 1.71,
+        "stress": 77.27916666666667,
+        "danger": 58.31,
+        "hp": 0.4316367846310471
+      }
+    }
+  },
+  "after": {
+    "advisor": {
+      "key": "mirens",
+      "party": [
+        "miren",
+        "kuro",
+        "natsu"
+      ],
+      "policy": "advisor",
+      "s": {
+        "n": 100,
+        "win": 1,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 35.91,
+        "winTurns": 35.91,
+        "foeTurns": 15.93,
+        "kos": 0.01,
+        "afflicted": 0.13,
+        "inspired": 0.03,
+        "fled": 0,
+        "lost": 3.47,
+        "limits": 1.22,
+        "phoenix": 0.01,
+        "stress": 41.76666666666667,
+        "danger": 40.93,
+        "hp": 0.7956837080715787
+      }
+    },
+    "attack": {
+      "key": "mirens",
+      "party": [
+        "miren",
+        "kuro",
+        "natsu"
+      ],
+      "policy": "attack",
+      "s": {
+        "n": 100,
+        "win": 0,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 44.75,
+        "winTurns": 0,
+        "foeTurns": 21.18,
+        "kos": 3,
+        "afflicted": 0.16,
+        "inspired": 0.05,
+        "fled": 0,
+        "lost": 4.23,
+        "limits": 0,
+        "phoenix": 0,
+        "stress": 55.033333333333324,
+        "danger": 46.18,
+        "hp": 0
+      }
+    },
+    "random": {
+      "key": "mirens",
+      "party": [
+        "miren",
+        "kuro",
+        "natsu"
+      ],
+      "policy": "random",
+      "s": {
+        "n": 100,
+        "win": 0.89,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 68.05,
+        "winTurns": 68.75280898876404,
+        "foeTurns": 31.35,
+        "kos": 2.68,
+        "afflicted": 1.08,
+        "inspired": 0.4,
+        "fled": 0.13,
+        "lost": 8.35,
+        "limits": 2.27,
+        "phoenix": 1.71,
+        "stress": 77.27916666666667,
+        "danger": 58.31,
+        "hp": 0.4316367846310471
+      }
+    }
+  }
+}
