@@ -1,7 +1,7 @@
 # The Mirens: phase-entry Jump preview
 
 2026-11-28 · B021. Default `ccr-d8829a5a-ays4x1`, source `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`.
-Branch: `bestiary/2026-11-28-mirens-jump-preview`. Commit and PR: pending publication.
+Branch: `bestiary/2026-11-28-mirens-jump-preview`. Implementation commit: `8a71f87abf882a644947d37a3d9020bc383ea02c`. [Draft PR65](https://github.com/dann3wman/JRPG-Ito/pull/65), not merged.
 
 With two grounded copies and `leap=false`, the original preview said Spear, then the phase gate entered phase two and executed Jump. The three-copy control correctly used Spear. The initial regression failed on this mismatch.
 
