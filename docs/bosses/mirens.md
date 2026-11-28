@@ -46,7 +46,7 @@ One phase change: with 2 copies or fewer left, they Jump every turn.
 
 ## Fairness checks
 
-- [x] The shared turn shows which copy acts next and what it will do.
+- [x] The shared turn shows which copy acts next and what it will do, including Jump as soon as only two copies remain. Land retains precedence. [2026-11-28 review](../bestiary/reviews/2026-11-28-mirens-jump-preview.md); browser acceptance pending.
 - [x] An airborne copy's card says whom it will land on.
 - [x] The Jump chance is stated.
 - [x] The log shows the copies answering Miren.
