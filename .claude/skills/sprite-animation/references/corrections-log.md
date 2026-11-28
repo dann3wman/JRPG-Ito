@@ -20,6 +20,13 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-11-28 · Shio · Shell facing and registration
+- **Reported problem:** generated actor faced right despite the left-facing prompt and source alpha included low-opacity haze. Whole-width foot-strip reuse can propagate cloth artifacts, as the inspected Protect PR60 records.
+- **Root cause:** generated direction/alpha variation and overly broad registration masks, not intended actor travel.
+- **Solution:** `assets/party-fx/shio-shell-v01/build.py` flips every actor source horizontally, removes alpha below200, applies one sheet scale and24/16-colour palettes, aligns measured boots, and propagates only local x30..65/y80..85. Effects remain separate and fixed at224,132. Recovery uses SS04/03/02 before SS08 to avoid one immediate arms-open-to-down jump.
+- **Verification:** native bounds/alpha/palette/registration, exact4x, ORA recomposition, runtime cues and decoded outputs checked. GIMP1x/0.5x playback sampled; no full continuous or artistic/engine approval. Small skin/palm eyes and contour transitions remain review risks.
+- **Rule:** check actual facing and alpha before slicing; isolate boots from trailing cloth; preserve new source files and record observed rather than assumed playback quality.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
