@@ -1,0 +1,112 @@
+{
+  "shio-shellcast": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "shell-membrane": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 96,
+    "expanded_render_slots": 252,
+    "duration_ms": 4199.999999999997,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 96,
+    "duration_ms": 4200,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 252,
+    "fps": 60,
+    "duration_ms": 4200
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 4200,
+    "integer_states": 4201,
+    "event_count": 4,
+    "activation_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "GIF reopened in GIMP and played at normal and half speed. Live samples show formation, residue and ready states. Full continuous motion judgment and live HTML controls remain unverified; draft",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built and technically checked; incomplete visual review; draft",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 421,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "6f12a9779eb53bd14a9e03678a2864c29b83130b9dcbef162c8e9dfa9e34abe8",
+    "build.py": "aa74ea3f783294a2f2c403e849be60b9d521f08f22a5127e269ddd0c9c0b831f",
+    "check-render.cjs": "5434df238dc512f734e3f95f96fa56574f8305041a11f0db015981920a9085ed",
+    "encode.py": "bb7ca0c021a73368afaf19ad2e943c5994d8e37af547488739c0fdc455dccfb2",
+    "export.cjs": "cbcc3b5b7b242e1f8838069fac5afce7448a0437b78a613efb5b9635e599d41e",
+    "player.template.html": "f425546df1c7ef830fa1d6356a846c715276973e372a1f85af831e1dfafc2652",
+    "render-validation.json": "83ba3e0723ba5f462bf77895f88023aab17871cf281d9bd9aec942792398e1d4",
+    "render.js": "7230fe2fe063235d44fc5ceca94ea300ab27e84b3ea469c6119821186152257b",
+    "repository-checks.txt": "c883bdac58f4bfd73aece3ab843c07aa3d4ac1dcba4bf8cf11839543fb4af04d",
+    "review.v01.4x.png": "bb62507c19e84a04dff9cdff3b2f2b88c079a81f4f3f5733df319d89eb39708e",
+    "review.v01.png": "e8da7b1c5cdb9ca18ab16af663d2510a7bc366b10ab2f0d002fd056cc15335d0",
+    "runtime-validation.json": "7cccd6825f10c6ad324deb67b626b3816bc7561d09ebc0da1b6f4fd1cd97cf62",
+    "scene.dark.v01.png": "196917d82a8b0a41b16b85392bae9636b02f8948bbecae770b12202c86d7464c",
+    "scene.light.v01.png": "a6155293888efbf18725543948fffb4055e31f06fe2500e96f0bb9eea29061fb",
+    "scene.pixel-4x.v01.png": "2e7062c71e206416b1ee184c608b889db00c664bb8c802e1edcb52aa51b456d8",
+    "scene.pixel-native.v01.png": "dd07e37f6f930975e0f450b53840aca131bfdb32de2beddf8e662ad5eee61fe4",
+    "shell-membrane.v01.4x.png": "8aec01f8a600694418dc703ffdab22a219dd4c87fd7693180e22465971ff8783",
+    "shell-membrane.v01.ora": "0fdafed873d51506370a999cedf4ee2780ff97b8b46878571da7dfdc02ebc5f3",
+    "shell-membrane.v01.png": "9d6cf75e832fc99635ef0437514719ff2efa85e162e68db29dd4d4ee88aa103d",
+    "shio-shell.v01.apng": "c907b48135d7c1839d9df0ddf9f68d7833e890bda1701d5586a9146c34fe41a6",
+    "shio-shell.v01.gif": "ac51cd33df5e30a462ff29a8922fd4cace29ef5836ccfd97d0f446324a45b194",
+    "shio-shell.v01.html": "d2effc39c3d6f36c11426d3b43280a8ec81dbcfd57f72b85d62d3f357b997df1",
+    "shio-shell.v01.mp4": "9aff667c1feb6c6f123b3b0fffcb90cd12d5db751e9567eb491400a47115e963",
+    "shio-shellcast.v01.4x.png": "d43edb6b126a546ca390b3cf49ff09a099b3f64dc6c8dc821eed50b72068b5e4",
+    "shio-shellcast.v01.ora": "69358988795d63377156baa107b40ab85c2ee47876a5f9698d3f727a0a4656c8",
+    "shio-shellcast.v01.png": "5e2bc514b8b5ba62d58a0f8b2cf28bd58ded306c0bd6c7548ec6ca3c4f78616a",
+    "source/creation-prompts.txt": "b0cdcf3e92f61c89f10a471814654dbb6da02074b0897d54d6f77ef6d8dc5a29",
+    "source/provenance.json": "43fc2a09720dbcf5ba86ab04b8264b09f9b78711ba0b87bfaac165a6078c2333",
+    "source/shell-membrane.generated.png": "b9cd10eafe9efac59f873f0c84281ef791f2ec01c1c2143ee4243e317a706bc5",
+    "source/shio-shellcast.generated.png": "ca0e59b3c418c3c4500be01f75bf296247bc39395ffd050195ea74b2e13c025c",
+    "test.cjs": "4e0e74a8f8877f3a188f51d3f0c2498215fc6b41a567f9c6a96fde48ec55af09",
+    "timeline.v01.json": "fbc736591b99bf35141496d510a2218b021dd7df442b46c7d50298206c4d1b5a",
+    "validate.py": "9846e4896b4e7d381ea09088a72dbfc6672f0e93edb1e037976accca331af592"
+  }
+}

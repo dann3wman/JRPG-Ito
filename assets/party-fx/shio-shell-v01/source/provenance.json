@@ -1,0 +1,43 @@
+{
+  "repository": "dann3wman/JRPG-Ito",
+  "default_branch": "ccr-d8829a5a-ays4x1",
+  "default_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "utility_source_commit": "b91a11056c8456316e39fe9d554c5650810db9e5",
+  "utility_source_pr": 58,
+  "actual_review_read": {
+    "pr": 63,
+    "commit": "a790edba92677fb47bf66d92ae5cf1063ae7efd3",
+    "file": "docs/animation-reviews/2026-11-28-fuyori-mix/README.md",
+    "result": "no edits or pass; vial hand continuity unresolved"
+  },
+  "continuity": {
+    "review_log_version": 26,
+    "review_log": "libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037",
+    "miren_brief": "libfile_6bfe860bb62c8191afed0871b6e0e0c2",
+    "natsu_brief": "libfile_ba10f229c3608191af2cf0b314dc8e73",
+    "natsu_current_repository_brief": "docs/sprite-requests/natsu-halo-glance-v02-2026-11-14.md"
+  },
+  "new_art": {
+    "shio-shellcast.generated.png": {
+      "size_bytes": 1962594,
+      "sha256": "ca0e59b3c418c3c4500be01f75bf296247bc39395ffd050195ea74b2e13c025c"
+    },
+    "shell-membrane.generated.png": {
+      "size_bytes": 1851908,
+      "sha256": "b9cd10eafe9efac59f873f0c84281ef791f2ec01c1c2143ee4243e317a706bc5"
+    }
+  },
+  "reused_art": [],
+  "reference_images": {
+    "shio-sprite.png": {
+      "sha256": "3107080fa49ab25cdea812719eccdc12b9d43b3056c7f12df7f61d421a7875bd",
+      "origin": "embedded ASSETS.shio in pinned default index.html, extracted by party_art.py refs",
+      "visually_inspected": true
+    },
+    "shio-portrait.png": {
+      "sha256": "0f8f011fd202b1538980c263e65913f4517df467931195928a376a7351f1f1eb",
+      "origin": "embedded ASSETS.shio in pinned default index.html, extracted by party_art.py refs",
+      "visually_inspected": true
+    }
+  }
+}
