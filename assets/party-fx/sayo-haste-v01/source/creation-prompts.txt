@@ -1,0 +1,32 @@
+Use case: stylized-concept. Create one transparent production sprite sheet for Sayo performing Haste, a dark gothic JRPG battle action. Reference image 1 is her current pixel sprite for costume and scale; reference image 2 is her ink portrait for identity only. Render crisp 16-bit pixel art, no hatching. Young woman, wavy silver-white hair, pale blue and white high-collared choir dress, dark belt, boots, small tuning fork on chain. Two small pale closed-eye choir faces always float behind her shoulders. Do not turn her into a priestess or add a halo.
+
+Canvas 1536x1536, exactly FOUR columns by THREE rows of equal 384x512 cells, twelve full-body animation drawings. Transparent background, no text, no dividers, no ground or shadows, no spell effects. Each figure faces screen LEFT, fixed three-quarter view, same proportions and head size, feet planted on same local baseline y450, center x192. Occupied body about 300px tall, enough margin for arms and hair. Clear deliberate pixels, connected hair strands, consistent palette of ivory, slate blue, silver and charcoal. Dark one-pixel-style contours. Keep the same boot pair and skirt hem registration.
+
+Read row-major as one continuous casting gesture with small, intelligible in-betweens:
+1 ready, arms relaxed, tuning fork hanging from right hand near waist, mouth closed.
+2 breathe in, free left hand begins rising toward chest, chin slightly lowers.
+3 left hand reaches chest, right elbow folds, fork near collar.
+4 mouth opens singing, right wrist raises fork to shoulder height.
+5 singing, right elbow unfolds forward-left halfway, left hand stays chest.
+6 right arm extended forward-left, fork upright, mouth open, hair lags right.
+7 right wrist arcs upward by a small amount, same elbow, sleeve follows.
+8 resonant apex, upright fork at eye height, chin raised slightly, choir faces open mouths without moving position.
+9 singing softens, right forearm lowers halfway, choir mouths close, sleeve trails.
+10 fork returns toward chest, lips close, hair settles.
+11 forearm lowers to waist, left hand descends from chest.
+12 both hands nearly ready, hair settles back, same feet as frame1.
+This is a tightly registered animation sequence, not twelve character redesigns. Do not vary head mass, dress design, shoe scale or the choir faces. No baked glow, motion lines, notes, particles or additional weapon. Preserve transparent background.
+
+EFFECT ART
+Create a transparent pixel-art effect sheet for ONE gothic JRPG spell: Sayo's Haste. No characters, no text, no clock numerals, no background or ground. Exactly four columns and two rows, eight separate motifs in equal cells. Canvas1536x1024. Each cell384x512. Consistent centered anchor x192 y256. Keep all artwork at least45pixels from cell edges. These are reusable ANIMATION/RIG PARTS, not complete scenes. Crisp hand-placed-looking 16-bit clusters, dark slate contours, ivory and muted ice-blue highlights, pale violet shadow. No blur, baked glow or checkerboard. Fully transparent negative space.
+Top row:
+1 seed: a small closed ivory bud enclosing a tiny dark slit, centered, about55x80.
+2 awakening: same bud elongated with two opening petal lips and a dark central throat, about85x150.
+3 pendulum: full long spectral pendulum, thin branching sinew stem above a substantial hollow teardrop-shaped ivory weight, stem and weight continuously connected, about110x270. Tip points down.
+4 pendulum tension: same full pendulum with teardrop slightly open like a singing mouth, stem slightly curved, same size and central anchor.
+Bottom row:
+5 resonant crest: wide hollow oval ornament made from two opposed bowed ivory sinews and small toothed edges, negative space in center, about250x260.
+6 release: crest opening into two beautifully curved featherlike bone ribbons, wide but within300x300.
+7 falling fragments: five distinct ivory curved fragments tracing a coherent outward arc, within280x280.
+8 last residue: three delicate disconnected curled ivory fragments, within170x180.
+Substantial sculptural shapes, clean negative space, quiet anatomical wrongness. This spell accelerates time through swinging spectral pendulums; it is not a shield, explosion, fire or magic circle. All eight cells must be fully separated by transparency. The pendulum parts will be articulated and layered at runtime, with smooth light rendered separately.
