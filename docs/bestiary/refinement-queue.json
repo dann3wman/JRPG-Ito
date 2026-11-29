@@ -7,7 +7,7 @@
   "created_at": "2026-11-14",
   "updated_at": "2026-11-29",
   "generation": 13,
-  "revision": 32,
+  "revision": 33,
   "tracker_path": "docs/bestiary/refinement-queue.json",
   "initial_branch": "bestiary/2026-11-14-tongue-rescue-telegraph",
   "selection_policy": "Confirmed correctness/readability defects first, then measured encounter problems, existing asset integration, canon alignment, and evidence-led visual review. Prefer one feasible entry per run; notices alone are not proven defects.",
@@ -722,10 +722,10 @@
         "browser": "Fresh launch fails: /usr/lib/chromium/chromium missing. Visual review outstanding."
       },
       "delivery": {
-        "state": "draft_pending_publication",
+        "state": "draft",
         "merged": false,
-        "pr_url": null,
-        "implementation_commit": null
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/68",
+        "implementation_commit": "29d446ab6ab143592d4441d9f366c2d967772bff"
       }
     },
     {

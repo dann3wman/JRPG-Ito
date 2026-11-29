@@ -1,7 +1,7 @@
 # The Abbot: phase-entry action warning
 
 2026-11-29 · B022. Default `ccr-d8829a5a-ays4x1`, source `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`.
-Branch: `bestiary/2026-11-29-abbot-phase-warning`. Commit and PR: pending publication.
+Branch: `bestiary/2026-11-29-abbot-phase-warning`. Implementation commit: `29d446ab6ab143592d4441d9f366c2d967772bff`. [Draft PR68](https://github.com/dann3wman/JRPG-Ito/pull/68), not merged.
 
 At1000/2000HP, the original preview advertised Chant but the free phase gate rerolled Prayer Staff with RNG0.99. At1001HP it executed stored Chant. The initial regression failed on this stale preview.
 

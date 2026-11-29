@@ -1,6 +1,6 @@
 # Bestiary refinement queue
 
-2026-11-29: generation13, revision32. Reconciled from PR65 revision31. Historical reviews absent from default remain in their delivery PRs. Full history and blocker reasons remain in the [tracker](refinement-queue.json).
+2026-11-29: generation13, revision33. Reconciled from PR65 revision31. Historical reviews absent from default remain in their delivery PRs. Full history and blocker reasons remain in the [tracker](refinement-queue.json).
 
 Fresh audit:45 foes,37 encounters,22 rigs,88 clips,six battle mappings. [Audit](reviews/2026-11-29-audit.json). [Review](reviews/2026-11-29-abbot-phase-warning.md).
 
@@ -27,7 +27,7 @@ Fresh audit:45 foes,37 encounters,22 rigs,88 clips,six battle mappings. [Audit](
 | B019 | The Whisperer | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/59) |
 | B020 | The Face Thief | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/62) |
 | B021 | The Mirens | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/65) |
-| B022 | The Abbot | implemented_pending_visual_review | See tracker |
+| B022 | The Abbot | implemented_pending_visual_review | [PR68](https://github.com/dann3wman/JRPG-Ito/pull/68) |
 | B023 | The Abbot | pending | See tracker |
 
 One actionable pending task:B023, Abbot phase-entry reopening count. Six blockers retained. Delivered work awaiting review is not a reimplementation candidate. Each run reconciles current default and PR heads, implements one entry, and refreshes all five categories when needed. Never merge or deploy.
