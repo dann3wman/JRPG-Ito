@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/New_York",
+  "base_branch": "ccr-d8829a5a-ays4x1",
+  "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "new_drawings": {
+    "actor": 12,
+    "effect_parts": 8
+  },
+  "reused_art": [],
+  "reused_code": "Shell PR64 exporter/player/test utilities, adapted; new pendulum renderer",
+  "canon": [
+    "docs/design-doc.md Haste spell table",
+    ".claude/skills/party-art/references/cast.json sayo",
+    "index.html ASSETS.sayo sprite and portrait"
+  ],
+  "generated_sources": {
+    "haste-pendulum.generated.png": {
+      "sha256": "138ab59cf78cb13e790e08b13ccfccf23a9f2c07648751813c696693f6157941"
+    },
+    "sayo-hastecast.generated.png": {
+      "sha256": "53cee672937a11431c9fd55036807c084079fca442c59d3a576c2908f9ad4beb"
+    }
+  },
+  "continuity": {
+    "review_rotation_version": 27,
+    "review_pr": 66,
+    "review_commit": "84ffa6ca0217e9a4108b1f4f830349d6f174e99e",
+    "review_read": "README and actual build.py four hair-gap patches; untouched",
+    "miren": "libfile_6bfe860bb62c8191afed0871b6e0e0c2, specification only",
+    "natsu": "libfile_ba10f229c3608191af2cf0b314dc8e73; repository v02 source/masks supersede v01; specification only"
+  },
+  "footage": [
+    {
+      "name": "20150430_3VYVy_-wuQ.mp4",
+      "id": "libfile_3d08908cd9608191bfd139d2d53d011c",
+      "samples_seconds": "8,11,14",
+      "application": "Separate anticipation, large authored action and recovery",
+      "inspection": "Existing extracted contact sheet viewed this run; local MP4 available, no fresh continuous replay"
+    },
+    {
+      "name": "20150522_vNXuejzstyQ.mp4",
+      "id": "libfile_bde1fc1da2408191baeb0cf4de9e3547",
+      "samples_seconds": "8,11,14",
+      "application": "Directional trails follow the action rather than jitter",
+      "inspection": "Existing extracted contact sheet viewed this run; local MP4 available, no fresh continuous replay"
+    },
+    {
+      "name": "20150323_9h9tSnldEE8.mp4",
+      "id": "libfile_5ea2416c3fc08191afb807b6f13ec63b",
+      "samples_seconds": "12,14.5,17",
+      "application": "Small casting cue precedes a larger layered shape",
+      "inspection": "Existing extracted contact sheet viewed this run; local MP4 available, no fresh continuous replay"
+    },
+    {
+      "name": "20150123_OIw2mFut1No.mp4",
+      "id": "libfile_585af039e0708191996443e0c5c5bfc0",
+      "samples_seconds": "8,9.5,11",
+      "application": "A deliberate buildup precedes release",
+      "inspection": "Existing extracted contact sheet viewed this run; local MP4 available, no fresh continuous replay"
+    },
+    {
+      "name": "20150123_0qY82e8qugk.mp4",
+      "id": "libfile_643cd8293c4c81918fee2fa51a3decf4",
+      "samples_seconds": "13,14.25,15.5",
+      "application": "Keep the recipient readable beneath support magic",
+      "inspection": "Existing extracted contact sheet viewed this run; local MP4 available, no fresh continuous replay"
+    }
+  ]
+}

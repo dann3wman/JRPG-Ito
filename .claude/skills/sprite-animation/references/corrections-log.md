@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-11-29 · Sayo · Haste raster registration and activation
+- **Original generation:** actor request1536x1536 returned1254x1254. Both source sheets contain low-alpha haze. A copied fixed-cell slicer would miscut the12keys; antialiased rotation would soften the pendulum contour.
+- **Root cause:** generated dimensions and runtime resampling assumptions, not intended actor travel.
+- **Solution:** proportional4x3 source boundaries, common60x80 actor reduction, measured baseline86, narrow central boot mask(30,80,36,6); threshold200 and shared24/16colour palettes. Rotated effect parts use inverse nearest sampling at integer angles/positions. Crest timing changed from2200to2000ms, HP04hold500to300 andHP05hold500to700, retaining2500ms effect total and aligning the crest with activation.
+- **Verification:** twelve poses visually inspected; no actor component smaller than5pixels. Actual binary alpha, boot equality, bounds, ORA,4x,4600ms and276render-slot checks pass. Playback sampled in GIMP at1x/0.5x; continuous artistic approval and engine tests remain incomplete. PR66's separate Shell contour repairs are preserved.
+- **Rule:** measure generated canvas dimensions before slicing; preserve legitimate floating choir faces; keep smooth echoes on their own layer. A frame-count or component check is not motion approval.
+
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
