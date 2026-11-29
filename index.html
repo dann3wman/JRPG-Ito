@@ -2781,6 +2781,8 @@ const SCRIPTS = {
         run:()=>{ targetsForFoes().forEach(t=>addStress(t, 16, 'Resonance', {sound:true})); addHum(5); }},
       trample:{name:'Trample', rank:3, tags:['Physical'], target:'all', power:'1.0× ATK', desc:'Walks over everyone.', run:e=>targetsForFoes().forEach(t=>hitParty(t, e.atk*1.0, {src:e}))} } },
   abbot:{
+    planName:e=>abbotPhasePending(e) ? 'Phase change' : null,
+    planText:e=>abbotPhasePending(e) ? 'Phase change → Chant or Prayer Staff chosen when it acts' : null,
     hint:'Put them back to rest.',
     notes:['He can\'t be targeted while any of his Lead Listeners is standing (not in its coffin).','At the start of each of his turns, every coffin that wasn\'t sealed opens and its Listener climbs out at full HP.','In phase 2, every 2nd turn he reopens a sealed coffin.'],
     phases:[ {id:'p1', label:'Above 50% HP'},
@@ -2930,6 +2932,8 @@ const SCRIPTS = {
     rules:[ {label:'Every turn', skill:'hum'} ],
     skills:{ hum:{name:'Hum', rank:3, tags:[], target:'none', power:'—', desc:'It never acts. While it hums, Taste of Ostrel heals 5% a turn. A hit wakes it for 2 of the boss\'s turns: no damage, and +10 Stress to the ally who woke it (once per action, however many wake). Woken a fourth time, it stays awake for good.', run:()=>{}} } },
 };
+// The phase gate rerolls the Abbot's action; disclose it without consuming that roll.
+function abbotPhasePending(e){ return !!e.phase && phaseOf(e) !== e.phase; }
 function phaseOf(e){ const S = SCRIPTS[e.key]; if (!S.phases) return null; let id = S.phases[0].id; S.phases.forEach(p=>{ if (p.when && p.when(e)) id = p.id; }); return id; }
 function aiTarget(type, e){
   const ts = targetsForFoes(); if (!ts.length) return null;
@@ -2971,12 +2975,14 @@ function planNext(e){
 function planName(e){
   const S = SCRIPTS[e.key];
   if (e.sleep > 0) return 'Asleep';
-  if (S.planName) return S.planName(e);
+  const custom = S.planName ? S.planName(e) : null;
+  if (custom != null) return custom;
   return e.plan ? S.skills[e.plan.skill].name : '';
 }
 function planText(e){
   if (e.sleep > 0) return `Next: Asleep (${e.sleep} more of its turns)`;
-  if (SCRIPTS[e.key].planText) return 'Next: ' + SCRIPTS[e.key].planText(e);
+  const custom = SCRIPTS[e.key].planText ? SCRIPTS[e.key].planText(e) : null;
+  if (custom != null) return 'Next: ' + custom;
   if (!e.plan) return '';
   const sk = SCRIPTS[e.key].skills[e.plan.skill];
   const who = sk.late ? ` → ${sk.lateText ? sk.lateText(e) : LATE_TEXT[sk.target]}` : (e.plan.target ? ` → ${e.plan.target.name}` : (sk.target==='all' ? ' → all' : ''));

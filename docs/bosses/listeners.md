@@ -48,7 +48,7 @@ One HP phase at 50%: every 2nd turn he reopens a sealed coffin.
 
 - [x] A coffined Listener's card says who can seal it.
 - [x] The item menu offers the coffin as a target, and only to allies who may seal it.
-- [x] Every roll shows its odds.
+- [x] Every roll shows its odds. Pending phase changes warn that Chant or Prayer Staff will be chosen at execution. [2026-11-29 review](../bestiary/reviews/2026-11-29-abbot-phase-warning.md); browser acceptance pending.
 - [x] The log names every knock, seal and reopening.
 - [x] Any party with items wins; Fuyori's Mix makes it easier.
 
