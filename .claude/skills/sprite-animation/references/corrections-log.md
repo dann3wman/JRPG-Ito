@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-11-28 · Shio · Shell hair strand continuity
+- **Reported problem:** SS02/03/04/06 trailing hair tips detach from their strand. See shio-shellcast-v02/hair-breaks.before-after.png.
+- **Original generation:** PR64, commit11ffd750e67021a75507326cd2fcb597d1855253, eight96px cells. Alpha gaps interrupt the existing contour; not an authored particle effect.
+- **Root cause:** sheet-art contour gaps after generated-raster cleanup/resampling.
+- **Solution implemented:** add one opaque outline pixel per gap: SS02(64,42), SS03(65,42), SS04(66,42), SS06(69,40), sampling each adjacent tip colour. Four pixels total, other pixels/timing unchanged. Patch original ORA ink layer too.
+- **Verification:** all8static keys inspected; original/final playback sampled at1x/0.5x. Pixel/alpha/palette/bounds/ORA/4x/decoded-GIF checks pass. Artistic and engine review incomplete; draft, not a pass.
+- **Rule for next time:** trace detached dark fragments through neighboring poses before deletion. When they are existing hair tips, reconnect the contour rather than removing intentional secondary motion. See assets/player-sheets/shio-shellcast-v02/build.py for exact edits.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
