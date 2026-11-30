@@ -1,0 +1,26 @@
+{
+  "source_sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+  "size": [
+    384,
+    288
+  ],
+  "cells": 12,
+  "binary_alpha": true,
+  "safe_padding": true,
+  "opaque_colours": 24,
+  "previews": {
+    "normal": {
+      "frames": 13,
+      "duration_ms": 4600,
+      "decoded_pixels_and_delays_exact": true
+    },
+    "slow": {
+      "frames": 13,
+      "duration_ms": 9200,
+      "decoded_pixels_and_delays_exact": true
+    }
+  },
+  "sprite_edits": false,
+  "motion_approved": false,
+  "engine_tested": false
+}

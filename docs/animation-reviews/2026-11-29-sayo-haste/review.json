@@ -1,0 +1,54 @@
+{
+  "review_id": "2026-11-29-sayo-haste",
+  "date": "2026-11-29",
+  "character": "Sayo",
+  "action": "Haste",
+  "status": "partial_no_edits_not_passed",
+  "source": {
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/67",
+    "commit_sha": "4858245dab205622f4e796f79faccd1b453a0fc6",
+    "path": "assets/party-fx/sayo-haste-v01/sayo-hastecast.v01.png",
+    "sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+    "library_reconciliation": "Exact filename and broad Sayo Haste searches did not resolve a matching native Haste source. Silence v02 is a different action and was not substituted. Byte parity with Library Haste source is unknown; no source overwritten."
+  },
+  "selection": "Previously unreviewed Haste actor sheet from PR67. Last Library review was Shio Shell PR66. Prior Sayo Silence PR51 is a distinct action and remains untouched. Relevant open review PRs and current default branch inspected; no Haste review PR existed.",
+  "sequences_inspected": [
+    "Haste: all 12 unique static cells SH01-SH12; track SH01-SH12-SH01. Live normal/slow playback not verified."
+  ],
+  "defects": [
+    "Tuning-fork prong silhouette is inconsistent through SH07, SH09 and SH10 compared with the clear fork in SH04/SH06/SH08/SH11. Rotation may explain some narrowing, but static poses do not establish a convincing consistent turn.",
+    "Hand, hair and following-face contours change between keys; their temporal readability remains unresolved without successful playback inspection."
+  ],
+  "changes": [],
+  "validation": [
+    "All 12 static poses and enlarged fork/hand crops visually inspected. No sprite pixels or timing changed.",
+    "384x288 RGBA, twelve 96x96 cells; binary alpha, 24 opaque colours, all cells within 8px safe inset.",
+    "Normal and half-speed GIFs decoded: all 13 exposures match source composites pixel-for-pixel, exact durations 4600ms and 9200ms.",
+    "tools/check.sh completed successfully: two existing Quick Song/Delay drift warnings and unrelated creature art advisories. Drift questions already tracked in implementation-status.",
+    "Reference sampled contact sheet from 20150123_0qY82e8qugk.mp4 inspected for support-action buildup and recipient readability; no fresh continuous reference playback."
+  ],
+  "remaining_issues": [
+    "No artistic pass or corrected asset delivered. A reliable fork/hand repair was not completed.",
+    "Live playback attempted in GIMP but the native file chooser could not resolve the preview path. Normal and slow playback are generated and numerically validated, not visually verified in motion.",
+    "Engine integration and full actor/effect composition remain untested. Source PR67 remains a draft.",
+    "Library/native source parity remains unknown. Repository rotation has 14 prior entries; Library has 27. Histories were preserved separately rather than overwriting unmerged records."
+  ],
+  "github": {
+    "branch": "animation-review/2026-11-29-sayo-haste",
+    "base_branch": "ccr-d8829a5a-ays4x1",
+    "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+    "draft": true,
+    "publication_record": "https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "output_links": {
+    "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-370be02f959481918a7da56aa950ec94_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "haste.frames.3x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-1dccc93324488191856fa9ec37249547_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "haste.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-14e43fcadaac8191971ab24037f6a1b3_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "haste.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-ea6dd7910d108191b23cbd588b442fa9_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "repository-checks.txt": "https://chatgpt.com/library?file_id=libfile_fde3_f-783458856c788191b5e71e490cb44ae4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "source-hashes.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-1210e973eb3881919040ce700f29e8da_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timing.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-d7751c9e6ae88191894af125d5e5b3d9_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-37a5339d20888191874fcf19e253c248_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "next_selection": "Rotate to another unreviewed or least-recently-reviewed eligible sheet. Reuse this branch and PR if resuming Haste cleanup; do not create a second Haste review."
+}
