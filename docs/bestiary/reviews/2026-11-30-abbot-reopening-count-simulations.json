@@ -1,0 +1,178 @@
+{
+  "source_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "seed": 1,
+  "runs_per_policy": 200,
+  "scope": "Default plus reopening correction only, PR68 preview excluded; combined focused regressions passed separately.",
+  "before": {
+    "advisor": {
+      "key": "listeners",
+      "party": [
+        "kiri",
+        "hisui",
+        "natsu"
+      ],
+      "policy": "advisor",
+      "s": {
+        "n": 200,
+        "win": 0.965,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 49.945,
+        "winTurns": 46.49222797927461,
+        "foeTurns": 29.835,
+        "kos": 0.15,
+        "afflicted": 0.565,
+        "inspired": 0.19,
+        "fled": 0.36,
+        "lost": 7.09,
+        "limits": 0.97,
+        "phoenix": 0.135,
+        "stress": 49.79703787878789,
+        "danger": 69.195,
+        "hp": 0.8171757766963463
+      }
+    },
+    "attack": {
+      "key": "listeners",
+      "party": [
+        "kiri",
+        "hisui",
+        "natsu"
+      ],
+      "policy": "attack",
+      "s": {
+        "n": 200,
+        "win": 0,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 32.865,
+        "winTurns": 0,
+        "foeTurns": 48.82,
+        "kos": 3,
+        "afflicted": 1.37,
+        "inspired": 0.4,
+        "fled": 0.205,
+        "lost": 4.815,
+        "limits": 0,
+        "phoenix": 0,
+        "stress": 103.13541666666664,
+        "danger": 73.275,
+        "hp": 0
+      }
+    },
+    "random": {
+      "key": "listeners",
+      "party": [
+        "kiri",
+        "hisui",
+        "natsu"
+      ],
+      "policy": "random",
+      "s": {
+        "n": 200,
+        "win": 0,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 81.295,
+        "winTurns": 0,
+        "foeTurns": 139.91,
+        "kos": 4.65,
+        "afflicted": 6.625,
+        "inspired": 2.17,
+        "fled": 5.74,
+        "lost": 32.32,
+        "limits": 4.73,
+        "phoenix": 1.75,
+        "stress": 160.02918127705624,
+        "danger": 98.54,
+        "hp": 0
+      }
+    }
+  },
+  "after": {
+    "advisor": {
+      "key": "listeners",
+      "party": [
+        "kiri",
+        "hisui",
+        "natsu"
+      ],
+      "policy": "advisor",
+      "s": {
+        "n": 200,
+        "win": 0.91,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 64.345,
+        "winTurns": 56.82967032967033,
+        "foeTurns": 43.335,
+        "kos": 0.3,
+        "afflicted": 1.465,
+        "inspired": 0.46,
+        "fled": 0.96,
+        "lost": 11.975,
+        "limits": 1.91,
+        "phoenix": 0.345,
+        "stress": 62.39093939393942,
+        "danger": 82.165,
+        "hp": 0.7770786170696122
+      }
+    },
+    "attack": {
+      "key": "listeners",
+      "party": [
+        "kiri",
+        "hisui",
+        "natsu"
+      ],
+      "policy": "attack",
+      "s": {
+        "n": 200,
+        "win": 0,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 32.865,
+        "winTurns": 0,
+        "foeTurns": 48.82,
+        "kos": 3,
+        "afflicted": 1.37,
+        "inspired": 0.4,
+        "fled": 0.205,
+        "lost": 4.815,
+        "limits": 0,
+        "phoenix": 0,
+        "stress": 103.13541666666664,
+        "danger": 73.275,
+        "hp": 0
+      }
+    },
+    "random": {
+      "key": "listeners",
+      "party": [
+        "kiri",
+        "hisui",
+        "natsu"
+      ],
+      "policy": "random",
+      "s": {
+        "n": 200,
+        "win": 0,
+        "timeout": 0,
+        "stalled": 0,
+        "turns": 81.295,
+        "winTurns": 0,
+        "foeTurns": 139.91,
+        "kos": 4.65,
+        "afflicted": 6.625,
+        "inspired": 2.17,
+        "fled": 5.74,
+        "lost": 32.32,
+        "limits": 4.73,
+        "phoenix": 1.75,
+        "stress": 160.02918127705624,
+        "danger": 98.54,
+        "hp": 0
+      }
+    }
+  }
+}

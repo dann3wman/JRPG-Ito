@@ -38,7 +38,7 @@ Encounter level 21, starting Danger 25, default party Kiri, Hisui, Natsu, defaul
 
 ## Script
 
-One HP phase at 50%: every 2nd turn he reopens a sealed coffin.
+One HP phase at 50%: every 2nd turn at or below half HP he reopens a sealed coffin, counting the phase-entry action. Sleeping turns do not advance this counter.
 
 **The Abbot** (can't be targeted while a Listener stands outside its coffin). At the start of each of his turns every unsealed coffin opens and its Listener climbs out at full HP. Roll **Chant** 50% (Sound, Rank 4, +12 Stress) or **Prayer Staff** 50% (Rank 4, 1.5× ATK).
 
@@ -62,15 +62,15 @@ Anyone who may seal an open coffin does it, with the least useful item. Otherwis
 
 ## Simulation
 
-200 battles per policy, default party, 2026-10-25.
+200 battles per policy, seed 1, default party, 2026-11-30. Isolated reopening correction, excluding PR68 warning.
 
-| Policy | Win | Party commands | Afflicted | KOs |
+| Policy | Wins before → after | Commands in wins | Afflicted | KOs |
 | --- | --- | --- | --- | --- |
-| advisor | 97% | 46.5 | 0.56 | 0.15 |
-| attack | 0% | — | 1.37 | 3.00 |
-| random | 0% | — | 6.63 | 4.65 |
+| advisor | 96.5% → 91% | 46.49 → 56.83 | 0.565 → 1.465 | 0.15 → 0.30 |
+| attack | 0% → 0% | none | 1.37 → 1.37 | 3 → 3 |
+| random | 0% → 0% | none | 6.625 → 6.625 | 4.65 → 4.65 |
 
-In band for wins and length; Stress just under the band.
+Zero timeouts/stalls. Balance and browser acceptance pending. [Evidence](../bestiary/reviews/2026-11-30-abbot-reopening-count.md).
 
 ## Open questions
 
