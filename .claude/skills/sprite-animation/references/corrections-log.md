@@ -20,6 +20,13 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-11-30 · Kuro · Drain residue, hand anchor and receiving scale
+- **Problem:** generated final residue disappeared under alpha 200; casting hand anchors differed from an early estimate. Live GIMP sample showed receiving loops covering too much hand/torso.
+- **Cause:** faint intentional DF08 alpha, attachment measurement and oversized effect source fit.
+- **Solution:** threshold 40 only for DF08; all other cells 200. Measure each cleaned palm and make return end (300,138), exactly KR10 palm. Keep first five effects 96x112; reduce DF06..08 to 72x84 centred in 128 cells. Actor boots use only central 36x6 mask, not full cape row.
+- **Verification:** native sheets/stills inspected, full exports rebuilt, raster/timing/cues/4x/ORA checks. Playback sampled 1x/0.5x before receiving reduction; full revised continuous review and engine tests remain unverified. No separate review-task file changed.
+- **Rule:** check every effect cell is nonempty after alpha cleanup; attach to measured native hands and judge receiving scale against the actor in scene.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.

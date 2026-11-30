@@ -1,0 +1,44 @@
+{
+  "new_generated_art": {
+    "actor": "source/kuro-draincast.generated.png",
+    "effect": "source/drain-folds.generated.png"
+  },
+  "reused_art": {
+    "target-context.png": "assets/party-fx/kuro-dark-v01/target-context.png at b5d0e9f9ac45c21b2acf28784d75fd977d35eb91"
+  },
+  "utility_source": "PR67 commit4858245dab205622f4e796f79faccd1b453a0fc6",
+  "source_reference": "index.html and cast.json at base; extracted Kuro sprite and portrait visually inspected",
+  "review_read": "PR69 fa5132eae40818cdc8bb159ca901e88039a360e4 README/build.py; no changes imported",
+  "reference_clips": [
+    {
+      "filename": "20150430_3VYVy_-wuQ.mp4",
+      "library_id": "libfile_3d08908cd9608191bfd139d2d53d011c",
+      "sample_seconds": "8, 11, 14"
+    },
+    {
+      "filename": "20150522_vNXuejzstyQ.mp4",
+      "library_id": "libfile_bde1fc1da2408191baeb0cf4de9e3547",
+      "sample_seconds": "8, 11, 14"
+    },
+    {
+      "filename": "20150323_9h9tSnldEE8.mp4",
+      "library_id": "libfile_5ea2416c3fc08191afb807b6f13ec63b",
+      "sample_seconds": "12, 14.5, 17"
+    },
+    {
+      "filename": "20150123_OIw2mFut1No.mp4",
+      "library_id": "libfile_585af039e0708191996443e0c5c5bfc0",
+      "sample_seconds": "8, 9.5, 11"
+    },
+    {
+      "filename": "20150123_0qY82e8qugk.mp4",
+      "library_id": "libfile_643cd8293c4c81918fee2fa51a3decf4",
+      "sample_seconds": "13, 14.25, 15.5"
+    }
+  ],
+  "reference_inspection": "Existing sampled contact sheet inspected; no fresh continuous clip playback",
+  "generated_source_sha256": {
+    "kuro-draincast.generated.png": "6ec185afd4e1955074c22584ce706615ef2603badf7dc1a8980885c57cdef035",
+    "drain-folds.generated.png": "6b1a843f748ba8236bcd042869546f4ea9194ccce4dd986ff5d0e2392f1c20c2"
+  }
+}
