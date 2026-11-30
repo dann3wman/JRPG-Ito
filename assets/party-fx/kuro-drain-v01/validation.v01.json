@@ -1,0 +1,114 @@
+{
+  "kuro-draincast": {
+    "dimensions": [
+      384,
+      288
+    ],
+    "frames": 12,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "drain-folds": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 132,
+    "expanded_render_slots": 276,
+    "duration_ms": 4599.9999999999945,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 132,
+    "duration_ms": 4600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 276,
+    "fps": 60,
+    "duration_ms": 4600
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 4600,
+    "integer_states": 4601,
+    "event_count": 5,
+    "activation_count": 1,
+    "contact_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "GIF imported as 132 layers and played in GIMP at 1x and 0.5x; live samples showed ready, receiving bloom and returning pearl. Receiving art subsequently reduced to preserve hand/torso readability. Full continuous review, revised playback and live HTML controls unverified.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built and technically checked; incomplete visual review; draft",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 461,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "4cea8443a458b6311cb3a9599b03ea8dc65cf0b1cd7795b8d6d91633569be05b",
+    "build.py": "0d020e7a73020cd95b4317d1ae43113bc3f4e12024a41ac5c509c2f81153316c",
+    "check-render.cjs": "e40f7593b3e0aead0eb21578d4e82c97bd43998c5fa8521b083f356044e8cc98",
+    "drain-folds.v01.4x.png": "7a22fe362b0d94fc4641f6d85213be7983db766d96741acfc82ced7de140cc3b",
+    "drain-folds.v01.ora": "d3e96d54635cbd362fa93f46fc3abb0f80ad75913d92588aef07f5432f16531d",
+    "drain-folds.v01.png": "41c935c4e6ec8a2dd9ca0a4e9db185f021127f32d90a6328e424c5049bf2e5ec",
+    "encode.py": "38844324004c5799c1ecd1708313fae61cf0f8a3d4041eca68d764b864bcad1a",
+    "export.cjs": "87111f3d9521ab89bb66d9e80c5b804989d49ded9a068cb8d84de1a827878daf",
+    "kuro-drain.v01.apng": "bb70b61fc1e5019ac8e5bd31c7e3b5eba8dffba4c56dbaf8f2b09d10b19c86fd",
+    "kuro-drain.v01.gif": "322f265d309c8abb29bc135c54c08f6ab92df226d7d30bebe173f3226a5db388",
+    "kuro-drain.v01.html": "b75f597e3066b2cd21c05ec97a2edb23a7641855e8fece6f0a0094ea0fbdfd1d",
+    "kuro-drain.v01.mp4": "ff2a6377f9ae528149c3cdd17b16f46ae6d24002ddbdd82590717720f7592b24",
+    "kuro-draincast.v01.4x.png": "6e2fe5e1445bd3c2d6fde5c60d93de3b5e2714bc9f9355ec0097d0edabe9ee92",
+    "kuro-draincast.v01.ora": "6ff6c6135262af718e9b5020e699f243598c4a6ea3d7b4d26da729ec29540a66",
+    "kuro-draincast.v01.png": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+    "player.template.html": "0ad405d83bdd147d568ca4c68819eefc9680d48b0d104e4ea3d53cde5ab6f950",
+    "render-validation.json": "ecfae8ac8382693b9d7818a631634c9bc2564d2b013405930698a0fd6c1fa1d0",
+    "render.js": "90577b02838a828065bda53bc04455a644d2b02c5205e9fad903e34487d90800",
+    "repository-checks.txt": "c8a3cf65394b77d14c170ff19e2b2ab141e9f1522da6debaea9b6a779ec42ab3",
+    "review.v01.4x.png": "b5e96ab6f49baf3c0a9e9520bbb1c958bba98993888d7bec5d2f4b85f6c5bf05",
+    "review.v01.png": "cc6472ba198c984b9d8473308d0ce2d20ecd875daec7ab9293b182ea7415410c",
+    "runtime-validation.json": "4f6140dc168ff98dbcf0c9d1841a1e33e940ce42ab5142ce8cac307a8cf8c16a",
+    "scene.dark.v01.png": "5a8611ab60fd6bdeb7d250cbfd87c75dfb11989fa7929ec38ac56521af0eea15",
+    "scene.light.v01.png": "5b34363b4c61f658b57f8a06249aa39d793b37395310509725bd62fde11c0068",
+    "scene.pixel-4x.v01.png": "aac45f2ff225394500242b37af7eede2325d0db726ca8bea48ba1b99ba9060ee",
+    "scene.pixel-native.v01.png": "10173bbc0dfe75a070755c1740145fffb0a0dca7b2878e90968fee2813920e76",
+    "source/creation-prompts.md": "74b5a814bc7d60ded60a389937b043c56caf6f73b4fc4ccf12fe454fd0b2dadb",
+    "source/drain-folds.generated.png": "6b1a843f748ba8236bcd042869546f4ea9194ccce4dd986ff5d0e2392f1c20c2",
+    "source/kuro-draincast.generated.png": "6ec185afd4e1955074c22584ce706615ef2603badf7dc1a8980885c57cdef035",
+    "source/provenance.json": "d1c32b5171204b370e0c833fad182da7155da78eea73a656f7d3d6ed2b8ce766",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "430f3fb21c2254efff5b70c66ab834d2c44b5d44b642800c3d9a4985449fdd4d",
+    "timeline.v01.json": "af4a58a70ae0fcab3fa2a3c39e6997454cc9dc7d85d5fad06f889c186cadd4c2",
+    "validate.py": "d4127baf57f5a722dd79067bc6cceb9aee1ab5eacbac6055cb4b52556d29bab6"
+  }
+}
