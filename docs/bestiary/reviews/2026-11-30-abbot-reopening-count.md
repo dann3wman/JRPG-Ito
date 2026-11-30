@@ -1,7 +1,7 @@
 # The Abbot: count phase entry toward reopening
 
 2026-11-30 · B023. Default `ccr-d8829a5a-ays4x1`, source `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`.
-Branch: `bestiary/2026-11-30-abbot-reopening-count`. Commit and PR: pending publication.
+Branch: `bestiary/2026-11-30-abbot-reopening-count`. Implementation commit: `e024928543670f5ce89d8b06d9dcad8e34c2dd19`. [Draft PR71](https://github.com/dann3wman/JRPG-Ito/pull/71), not merged.
 
 The initial regression failed: at 1000/2000HP from p1, the sealed Listener remained dead after two actions and revived on the third. Already-p2 control revived on the second. `onTurn` checked stored phase before the phase gate.
 

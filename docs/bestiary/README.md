@@ -1,6 +1,6 @@
 # Bestiary refinement queue
 
-2026-11-30: generation 14, revision 34. Reconciled from PR68 revision33. Historical reviews absent from default remain in their delivery PRs. Full history and blocker reasons remain in the [tracker](refinement-queue.json).
+2026-11-30: generation 14, revision 35. Reconciled from PR68 revision33. Historical reviews absent from default remain in their delivery PRs. Full history and blocker reasons remain in the [tracker](refinement-queue.json).
 
 Fresh source/metadata audit: 45 foes, 37 encounters, 22 rigs, 88 clips, six battle mappings. [Audit](reviews/2026-11-30-audit.json). [Review](reviews/2026-11-30-abbot-reopening-count.md).
 
@@ -28,6 +28,6 @@ Fresh source/metadata audit: 45 foes, 37 encounters, 22 rigs, 88 clips, six batt
 | B020 | The Face Thief | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/62) |
 | B021 | The Mirens | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/65) |
 | B022 | The Abbot | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/68) |
-| B023 | The Abbot | implemented_pending_balance_and_visual_review | See tracker |
+| B023 | The Abbot | implemented_pending_balance_and_visual_review | [PR71](https://github.com/dann3wman/JRPG-Ito/pull/71) |
 
 Zero actionable pending tasks. Six blockers retained. No new task was justified by this bounded audit; this is not whole-project visual certification. Next: reevaluate current sources and PRs, or finish an outstanding visual check when feasible. Do not reimplement delivered work. Never merge or deploy.
