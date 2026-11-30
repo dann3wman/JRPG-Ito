@@ -2789,7 +2789,7 @@ const SCRIPTS = {
     targetable:()=>!G.enemies.some(x=>x.key==='listener' && x.alive && !x.coffin), hidden:()=>'behind his Listeners',
     onTurn:e=>{
       G.enemies.filter(x=>x.key==='listener' && x.alive && x.coffin).forEach(x=>{ x.coffin = false; x.knockedBy = null; x.hp = x.maxhp; x.plan = planNext(x); log(`${x.name} climbs back out of its coffin.`, 'foe'); });
-      if (p2(e) && (e.reopen = (e.reopen||0) + 1) % 2 === 0){ const x = G.enemies.find(y=>y.key==='listener' && !y.alive); if (x){ x.sealed = false; reviveFoe(x, 1); log(`The Abbot opens a sealed coffin. ${x.name} gets up.`, 'foe'); } } },
+      if (phaseOf(e)==='p2' && (e.reopen = (e.reopen||0) + 1) % 2 === 0){ const x = G.enemies.find(y=>y.key==='listener' && !y.alive); if (x){ x.sealed = false; reviveFoe(x, 1); log(`The Abbot opens a sealed coffin. ${x.name} gets up.`, 'foe'); } } },
     rules:[ {label:'Every turn', roll:[[50,'chant'],[50,'staff']]} ],
     skills:{
       chant:{name:'Chant', rank:4, tags:['Sound','Stress'], sound:true, target:'all', power:'—', desc:'+12 Stress to each ally who can hear it.', run:()=>targetsForFoes().forEach(t=>addStress(t, 12, 'Chant', {sound:true}))},

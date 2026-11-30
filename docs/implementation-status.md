@@ -118,7 +118,7 @@ From `tools/battle-sim/sim.js`, 200 battles per encounter with each encounter's 
 | The Whisperer | 96% | — | 10% | 6% | 63 | 0.6 |
 | Ruri ×5 | 99% | — | 0% | 52% | 35 | 1.0 |
 | Resonance Engine Mk. IV | 100% | — | 2% | 81% | 38 | 0.0 |
-| The Hundred Listeners | 97% | — | 0% | 0% | 46 | 0.6 |
+| The Hundred Listeners | 91% | — | 0% | 0% | 57 | 1.5 |
 | The Mirens | 100% | — | 0% | 86% | 36 | 0.1 |
 | Ruri ×8 | 96% | — | 0% | 6% | 35 | 1.9 |
 | The Face Thief | 88% | — | 0% | 0% | 64 | 0.8 |
@@ -166,3 +166,7 @@ Each needs a decision before it can be resolved in both the doc and the code. Re
 8. **Lost Turns at or above 30 Danger?** *Recommendation:* the code's "30 and up" is easier to read on the meter (the dashed line sits at 30). Change the doc's wording.
 9. **Do borrowed sections dissolve the role answers?** From ring 3 (Ch. 12) a neighbour can learn a role's signature skill, so Disc 2 and 3 bosses built on "only X can" can be answered by a borrower. *Recommendation:* keep it. Persona and FFV make this the late-game pleasure, and the owner still does it better: higher stats, their Stress trait and their Limit Break. Each boss spec from Ch. 12 on should name both answers and test the borrower's with the simulator once the grid exists. Role tests (question 6) are a natural Gate: winning one opens that section's Gates to everyone.
 10. **Three attunement slots, or two?** Three slots for a party of three gives nine sections in play out of twelve, which may be close to "everything" by Disc 3. *Recommendation:* build with three, measure how often a party holds both schools' cores, and drop to two plus Deep Chorus if most Disc 3 parties carry every answer.
+
+### 2026-11-30 Abbot reopening
+
+The phase-entry action now counts toward sealed-coffin reopening. Updated Listeners row uses 200 runs per policy. Helper wins 96.5% to 91%; winning commands 46.49 to 56.83. Browser and balance acceptance remain pending. [Review](bestiary/reviews/2026-11-30-abbot-reopening-count.md).
