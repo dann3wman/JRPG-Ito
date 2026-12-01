@@ -2,7 +2,7 @@
 
 Date: 2026-12-01. Task B024. Branch `bestiary/2026-12-01-pelt-release-cadence`.
 
-Implementation commit: pending publication. PR: pending publication. Delivery is draft, not merged or visually accepted.
+Implementation commit: `2f2c1b46db20b6175be8d900c477367e4c31fe2c`. PR: [#74](https://github.com/dann3wman/JRPG-Ito/pull/74). Delivery is draft, not merged or visually accepted.
 
 ## Source and selection
 

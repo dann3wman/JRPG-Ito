@@ -1,6 +1,6 @@
 # Bestiary refinement queue
 
-2026-12-01: generation 16, revision 36. Reconciled from PR71 generation14 revision35. Generation15 added B024 from fresh evidence; generation16 records the post-fix audit. Historical reviews absent from default remain in their delivery PRs. Full history and blocker reasons remain in the [tracker](refinement-queue.json).
+2026-12-01: generation 16, revision 37. Reconciled from PR71 generation14 revision35. Generation15 added B024 from fresh evidence; generation16 records the post-fix audit. Historical reviews absent from default remain in their delivery PRs. Full history and blocker reasons remain in the [tracker](refinement-queue.json).
 
 Fresh source/metadata audit: 45 foes, 37 encounters, 22 rigs, 88 clips, six battle mappings. [Audit](reviews/2026-12-01-audit.json). [Review](reviews/2026-12-01-pelt-release-cadence.md).
 
@@ -29,6 +29,6 @@ Fresh source/metadata audit: 45 foes, 37 encounters, 22 rigs, 88 clips, six batt
 | B021 | The Mirens | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/65) |
 | B022 | The Abbot | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/68) |
 | B023 | The Abbot | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/71) |
-| B024 | Last Beastcaller's Pelt | implemented_pending_visual_review | See tracker |
+| B024 | Last Beastcaller's Pelt | implemented_pending_visual_review | [PR74](https://github.com/dann3wman/JRPG-Ito/pull/74) |
 
 Zero actionable pending tasks. Six blockers retained. Next: reevaluate current sources and PRs, or finish an outstanding visual check when feasible. No additional task was justified by this bounded audit; it is not whole-project visual certification. Do not reimplement delivered work. Never merge or deploy.
