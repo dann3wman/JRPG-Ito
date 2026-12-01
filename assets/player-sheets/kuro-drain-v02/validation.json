@@ -1,0 +1,31 @@
+{
+  "source_sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+  "corrected_sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+  "changed_pixels": 1,
+  "coordinate": [
+    323,
+    67
+  ],
+  "before_rgba": [
+    41,
+    31,
+    49,
+    255
+  ],
+  "after_rgba": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "unchanged_other_11_cells": true,
+  "binary_alpha": true,
+  "safe_padding": true,
+  "gif_pixels_and_timing_exact": true,
+  "normal_ms": 4600,
+  "slow_ms": 9200,
+  "ora_merged_matches": true,
+  "artistic_approval": false,
+  "live_playback_verified": false,
+  "engine_tested": false
+}
