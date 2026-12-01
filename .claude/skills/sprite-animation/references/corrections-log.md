@@ -20,6 +20,13 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-01 · Kuro Doom · rotation buffer isolation
+- **Problem:** repeated scene renders lost parts of the hourglass interior.
+- **Cause:** reading and replacing image data on the same transient canvas caused renderer buffer reuse artifacts.
+- **Solution:** inverse nearest rotation now reads a source canvas and writes a separate destination canvas. Rebuilt all exports. Generated alpha haze also thresholded at180 before 16-color packing.
+- **Verification:** revised light/dark stills retain complete glass and sand; technical raster/timing/decoder checks recorded in package. No live playback pass: native browser launch produced no window.
+- **Rule:** keep raster source and destination independent, and compare repeated renders on both backgrounds.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
