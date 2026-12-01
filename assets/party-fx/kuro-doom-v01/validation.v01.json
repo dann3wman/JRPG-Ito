@@ -1,0 +1,112 @@
+{
+  "kuro-cast": {
+    "dimensions": [
+      384,
+      288
+    ],
+    "frames": 12,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "doom-hourglass": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 112,
+    "expanded_render_slots": 276,
+    "duration_ms": 4599.999999999998,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 112,
+    "duration_ms": 4600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 276,
+    "fps": 60,
+    "duration_ms": 4600
+  },
+  "terminal_seal_held": true,
+  "runtime": {
+    "integer_states": 4601,
+    "event_count": 4,
+    "activation_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_seal_held": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "Not verified in this run. Incomplete visual-review draft.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built and technically checked; incomplete visual review; draft",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 461,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "4cd44fc4a7d82ad46a78f03e8af00a65702812ab13d77e4800b8a3a9178483dd",
+    "build.py": "0832f685eb4d66774c958c10cdf66a7ceece33dec9b49093406354b2bc51c5ca",
+    "check-render.cjs": "f8fb3beb826a60edfe54c4ca4ce36b3bfa8e6075d8303d4411c62cc091caa852",
+    "doom-hourglass.v01.4x.png": "e2597c97a71f585f07553c25dc13cc95644867f097f206d25423da0c205523d4",
+    "doom-hourglass.v01.ora": "0fea89a7db5a4e5db461a1d71fb8c0ffd86a267e86b2f21ea6a764cdf83eb5cd",
+    "doom-hourglass.v01.png": "80aaa30d5cc347be4b0cc495a6a5bd22dce671605985c9d7abae390addcd2a18",
+    "encode.py": "3d02e39d22716e1d19af07abbaf835031c4831ff600c1e3d11402d799a95c7ec",
+    "export.cjs": "1456fc50e08710202700c1654dc3839afff291977ad0fea4be93b3850ffafe57",
+    "kuro-cast.v01.4x.png": "ccf81a8956bce619b5bb1cb40bf3354ca3c83f73a22d8f0996502fa9040cd1cf",
+    "kuro-cast.v01.ora": "30ed8132728d853aa9af15e7050b92c121a31f5ffb2a2f6fa56d5551b3047381",
+    "kuro-cast.v01.png": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+    "kuro-doom.v01.apng": "abf88cd71614055be3d5f475dd2ffc0bb25d7176cdd0d99271a2b0f89dd9b342",
+    "kuro-doom.v01.gif": "ec1b3cbdd1334b62461c5ed93af5eae7f6e03c62df7819e98b4f3eb5524c7cac",
+    "kuro-doom.v01.html": "c04d4962f0a1b92420f5347a2f2c16ea72ec3776be96a61cac165fe2f644a239",
+    "kuro-doom.v01.mp4": "4b935469913a792f6b5a0108fd6534754523076f74dd63f656d3fe424c6b1b41",
+    "player.template.html": "8043573658cd1b5b22b477228453bd2f070a39645f0c4c0545f3b61a4d872a9c",
+    "render-validation.json": "ecfae8ac8382693b9d7818a631634c9bc2564d2b013405930698a0fd6c1fa1d0",
+    "render.js": "24e0c58a546608ef32209f0a4f68d0afea8b884f420e03373f7ef8d4d709da8b",
+    "repository-checks.txt": "c883bdac58f4bfd73aece3ab843c07aa3d4ac1dcba4bf8cf11839543fb4af04d",
+    "review.v01.4x.png": "0519bb5d18d89c6eb21e1c1ec21daacc5c6dbb6dba168fd6c5956170095b003c",
+    "review.v01.png": "2c5e9603394ff0fec87fb8b5f3867791df5cc7dec923f28238264b50465b6a9e",
+    "runtime-validation.json": "b635c098fe5c37e15cb06a43b9df7ead4fd40791016467502406f79da92afabe",
+    "scene.dark.v01.png": "2858a775c8fdedce47c88e38636e5d5110720e0f63b55e5589d8434a4fb9dc8c",
+    "scene.light.v01.png": "4400cf519f846c989dfba0e9e4b78f1066c9bcbb1c972d11f9ad0e46a498e451",
+    "scene.pixel-4x.v01.png": "fc72770901ca1ecfd846860d73a32bc2d711750bc9c4170a0cc29b7318edd1f4",
+    "scene.pixel-native.v01.png": "5a9eedfa068247ec9f2bf92b2f90ecfde76ec1c7c551e2cdc88256e0c40be8d1",
+    "source/creation-prompt.txt": "56ac48d086f434f3eed175583469bfb2fba54da4b4b74c4a7ac8d5ce5aa9de95",
+    "source/doom-hourglass.generated.png": "8c9dec782297dfc912059211031dec03554da71d7e6c5930acf7b59f2b4f9389",
+    "source/kuro-cast.review72.png": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+    "source/provenance.json": "1bdc753b588a22a558ae377628083496977050c10bb7ff0e993887ed5c23ef22",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "559511561c1090d1b70cd22ed3b0b7b9b183b25ec91665b2bc14b0d4f46e017f",
+    "timeline.v01.json": "912b3b787028f21ecc872c1ad00b765400c73a4a16a7de6d4e3f53f9e2f15879",
+    "validate.py": "89543c3f4ab355985111618537c0e9e8ffc450a6b979bb3bc4b212867445bd54"
+  }
+}
