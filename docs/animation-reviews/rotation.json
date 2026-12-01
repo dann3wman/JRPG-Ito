@@ -2130,6 +2130,55 @@
         "kuro-casting-v02-review.zip": "https://chatgpt.com/library?file_id=libfile_fde3_f-34d6c40cbeec8191bd7ef5ca3ad7007d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
       },
       "next_selection": "Prefer another unreviewed character with an accessible animation sheet. Do not repeat Kuro while this draft remains open unless addressing its explicit remaining work."
+    },
+    {
+      "review_id": "2026-12-01-kuro-drain",
+      "date": "2026-12-01",
+      "character": "Kuro",
+      "action": "Drain",
+      "status": "partial_corrected_not_approved",
+      "source": {
+        "commit": "f47650e47d62ab516e2b96acccde57068fb1df2a",
+        "path": "assets/party-fx/kuro-drain-v01/kuro-draincast.v01.png",
+        "sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+        "library_parity": "No matching source resolved; old Dark sheet not substituted."
+      },
+      "sequences_inspected": [
+        "All 12 static Drain poses KR01-KR12, one 4600ms sequence"
+      ],
+      "changes": [
+        "Removed KR04 local35,67 disconnected sleeve speck in PNG and ORA, exactly one pixel. Other pixels/timing/layout unchanged."
+      ],
+      "validation": [
+        "Before/after static frames inspected; exact decoded GIF pixels/timing at normal and half speed; binary alpha, safe padding, one pixel diff, merged ORA parity; tools/check.sh passed with existing warnings."
+      ],
+      "remaining_issues": [
+        "Live playback inspection incomplete despite opening corrected GIF in GIMP.",
+        "Head/hand continuity, hair flicker, full action context and engine compatibility remain unapproved.",
+        "Reference footage not replayed."
+      ],
+      "github": {
+        "branch": "animation-review/2026-12-01-kuro-drain",
+        "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+        "draft": true,
+        "publication_record": "Actual commit/PR recorded in persistent Library rotation after publication."
+      },
+      "output_links": {
+        "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-b2a78da9a0f4819188ceea402dcaa71c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-52aec73db4808191b0f3f0a741636908_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-87f7c5c2f96481919dfbb3ac71f31363_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "before.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-23097d3472b881919a6030e51667146a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "before.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-d99b540f17088191ac5b771472638d0c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-a9663437e90c819190e7572123f90b2b_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-draincast.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-6657e61736208191915b6de4207e53ea_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-draincast.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-56308b6a19608191b15b7702a83755aa_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-draincast.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-d3a4a40e0c84819186569cd03c9ea331_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "repository-checks.txt": "https://chatgpt.com/library?file_id=libfile_fde3_f-4e4d4119a9ac81919d9c492f612327b4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sleeve.before-after.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-5b0dfb18648c8191b4d77e75b23e97f4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timing.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-abace74b5a2c8191a51864f5dffb141f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-ab3fa6f0174c8191ba193c2761d02213_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "next_selection": "Rotate away from Kuro; reuse this branch/PR for Drain retries."
     }
   ]
 }

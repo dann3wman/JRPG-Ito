@@ -20,6 +20,12 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-01 · Kuro · Drain KR04 sleeve speck
+- **Problem/root cause:** generated art left a disconnected dark sleeve pixel at local(35,67), absent from adjacent poses.
+- **Solution:** atlas(323,67) RGBA(41,31,49,255) to transparent in PNG/ORA, assets/player-sheets/kuro-drain-v02. All other pixels/timing unchanged.
+- **Verification:** static before/after, exact one-pixel diff, bounds/alpha, decoded preview timing and ORA merged parity. Live playback/engine approval incomplete; draft.
+- **Rule:** preserve intentional drifting hair and particles; remove only visually confirmed stray components.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
