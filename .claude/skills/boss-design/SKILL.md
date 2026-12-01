@@ -58,6 +58,10 @@ Answer as a designer: the verdict, the precedent behind it, and the trade-off. B
 
 Newest first. Each entry: the fight, what the numbers or a playtest showed, the cause, what changed (exact values), and the rule it suggests.
 
+### 2026-12-01 · Pelt hound release
+
+- **A replacement action still belongs to this turn.** With Thrash queued and Goku down, Put On occurred on 3/7 and was missed on 4/8 because execution had already incremented the counter. Pelt now replaces stale Thrash with an explicit current count and previews the replacement without RNG. Do not replan valid actions merely because the hold clears: that changes stored targets and random outcomes. Final 200-run advisor/attack/random summaries match baseline; 54 boundary states pass. Browser acceptance pending. Test invalidated plans around cadence boundaries as well as normal turns.
+
 ### 2026-10-25 · Building the ten Disc 2 chapter bosses
 
 - **"Same round" needs a wide round.** *Seen:* the Hundred Listeners at 25%: coffins reopened before a second ally could seal them. *Cause:* the Abbot's turn came about one party action after the knock. *Changed:* Abbot Speed 9 → 7 and Rank 4 actions, Listeners Speed 11 → 9. → 97%. The Tongue's three tastes had the same problem inside its 3-turn countdown: Speed 11 → 9, Rank 4 Lick and Savour, 65% → 89%. *Rule:* for any "in the same round" or "within N of its turns" mechanic, check that two to three party actions fit in the window at the real Speeds.

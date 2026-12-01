@@ -2610,6 +2610,8 @@ const SCRIPTS = {
       peep:{name:'Peep', rank:3, tags:['Physical'], target:'random', power:'1.0× ATK', desc:'A light, wet peck.', run:(e,t)=>hitParty(t, e.atk, {src:e})},
       hum:{name:'Hum', rank:3, tags:['Sound','Stress'], sound:true, target:'stress', noProvoke:true, power:'—', desc:'+8 Stress to the ally closest to a Stress Check who can hear it.', run:(e,t)=>{ if (t) addStress(t, 8, 'Hum', {sound:true}); }} } },
   pelt:{
+    planName:e=>e.plan && e.plan.skill==='thrash' && !gokuUp() ? ((e.count + 1)%4===0 ? 'Put On' : 'Empty Sleeve') : null,
+    planText:e=>e.plan && e.plan.skill==='thrash' && !gokuUp() ? `The hound lets go: ${(e.count + 1)%4===0 ? 'Put On → lowest-HP% ally' : 'Empty Sleeve → random ally'} (target chosen when it acts)` : null,
     notes:['Empty, it takes no damage.','Summon Hound bites in and holds it open for 2 of its turns: every hit lands, Goku can\'t act, and it thrashes at her. The hold ends early if Goku falls.','On its 4th, 8th… turn it puts on the ally with the lowest HP%, and can be hurt until its next turn.'],
     init:e=>{ e.hold = 0; e.worn = null; },
     status:e=>e.hold > 0 && gokuUp() ? `Held open by the hound for ${e.hold} more of its turns` : e.worn ? `Wearing ${e.worn.name}: takes damage until its next turn` : 'Empty: takes no damage',
@@ -2621,7 +2623,7 @@ const SCRIPTS = {
     holdText:()=>'Goku holds the hound\'s leash and can\'t act.',
     onTurn:e=>{
       if (e.worn){ log(`The Pelt slips off ${e.worn.name}.`, 'foe'); e.worn = null; }
-      if (e.hold > 0 && !gokuUp()){ e.hold = 0; log('With Goku down, the hound lets go.', 'foe'); } },
+      if (e.hold > 0 && !gokuUp()){ e.hold = 0; log('With Goku down, the hound lets go.', 'foe'); if (e.plan && e.plan.skill==='thrash') e.plan = planNext(e, e.count); } },
     afterTurn:e=>{ if (e.hold > 0 && --e.hold === 0) log('The hound lets go. The Pelt is empty again.', 'foe'); },
     rules:[ {label:'The hound holds it open (it thrashes at Goku)', react:true, when:e=>e.hold > 0 && gokuUp(), skill:'thrash'},
             {label:'This is its 4th, 8th, 12th… turn', when:(e,n)=>n%4===0, skill:'wear'},
@@ -2952,8 +2954,8 @@ function aiTarget(type, e){
     default: return null;
   }
 }
-function planNext(e){
-  const S = SCRIPTS[e.key], n = e.count + 1;
+function planNext(e, n = e.count + 1){
+  const S = SCRIPTS[e.key];
   for (const r of S.rules){
     if (r.phase && r.phase !== e.phase) continue;
     if (r.when && !r.when(e, n)) continue;
@@ -2971,12 +2973,14 @@ function planNext(e){
 function planName(e){
   const S = SCRIPTS[e.key];
   if (e.sleep > 0) return 'Asleep';
-  if (S.planName) return S.planName(e);
+  const named = S.planName && S.planName(e);
+  if (named != null) return named;
   return e.plan ? S.skills[e.plan.skill].name : '';
 }
 function planText(e){
   if (e.sleep > 0) return `Next: Asleep (${e.sleep} more of its turns)`;
-  if (SCRIPTS[e.key].planText) return 'Next: ' + SCRIPTS[e.key].planText(e);
+  const text = SCRIPTS[e.key].planText && SCRIPTS[e.key].planText(e);
+  if (text != null) return 'Next: ' + text;
   if (!e.plan) return '';
   const sk = SCRIPTS[e.key].skills[e.plan.skill];
   const who = sk.late ? ` → ${sk.lateText ? sk.lateText(e) : LATE_TEXT[sk.target]}` : (e.plan.target ? ` → ${e.plan.target.name}` : (sk.target==='all' ? ' → all' : ''));
