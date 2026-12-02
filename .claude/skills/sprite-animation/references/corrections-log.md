@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-02 · Kuro Darkra · browser pixel scale
+
+- Problem: inherited player CSS used `width:100%` inside a 1100px container, shrinking a 1536px render to a noninteger display scale.
+- Cause: responsive layout overrode the authored exact 4x pixel presentation.
+- Fix: the new Darkra player uses explicit 1536x864 CSS canvas dimensions and a scrollable container; pixel art remains 4x at browser 100% zoom. Native and 4x export equality is separately checked.
+- Prevention: do not silently fit pixel previews to arbitrary container widths. Smooth light stays in its separate authored layer. This was a code-inspection correction, not a live-playback finding; browser review is blocked.
+
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
