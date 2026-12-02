@@ -1,6 +1,6 @@
 # Bestiary refinement queue
 
-2026-12-02: generation 17, revision 38. Reconciled from PR74 generation16 revision37. No new task justified by the [fresh audit](reviews/2026-12-02-audit.json). [Review and limitations](reviews/2026-12-02-audit.md). No bestiary entry changed on this run.
+2026-12-02: generation 17, revision 39. Reconciled from PR74 generation16 revision37. No new task justified by the [fresh audit](reviews/2026-12-02-audit.json). [Review and limitations](reviews/2026-12-02-audit.md). No bestiary entry changed on this run.
 
 45 enemies, 37 encounters, 22 rigs, 88 clips, six battle mappings. All 22 sheet hashes unchanged. Previous deliveries and six blockers are retained in the [tracker](refinement-queue.json); historical evidence absent from default remains in its delivery PR.
 
@@ -32,3 +32,5 @@
 | B024 | Last Beastcaller's Pelt | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/74) |
 
 Zero actionable pending tasks. Next: reevaluate changed sources and open PRs, or complete the earliest outstanding visual check once a working playback surface is available. Do not reimplement delivered work. This audit does not certify artwork or all possible combat states.
+
+Audit delivery: [PR77](https://github.com/dann3wman/JRPG-Ito/pull/77), draft.
