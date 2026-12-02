@@ -2130,6 +2130,49 @@
         "kuro-casting-v02-review.zip": "https://chatgpt.com/library?file_id=libfile_fde3_f-34d6c40cbeec8191bd7ef5ca3ad7007d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
       },
       "next_selection": "Prefer another unreviewed character with an accessible animation sheet. Do not repeat Kuro while this draft remains open unless addressing its explicit remaining work."
+    },
+    {
+      "review_id": "2026-12-01-miren-jump",
+      "date": "2026-12-01",
+      "character": "Miren",
+      "action": "Jump",
+      "status": "partial_no_edits_not_passed",
+      "source": {
+        "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+        "path": "assets/player-sheets/miren-jump-v03/poses.png",
+        "sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+        "library_parity": "Downloaded poses.png and miren_jump_v02_poses.png both match repository bytes."
+      },
+      "sequences_inspected": [
+        "Six static poses MJ01-MJ06 and 3300ms recovery silhouette transition; live playback not inspected."
+      ],
+      "defects": [
+        "Abrupt recoil-to-hover head/leg/spear silhouette change at3300ms remains."
+      ],
+      "changes": [],
+      "validation": [
+        "Decoded pose-only previews exact at4400/8800ms; alpha,bounds,palette checks pass; tools/check.sh passed with pre-existing warnings."
+      ],
+      "remaining_issues": [
+        "No repair or artistic pass; live playback, full stage motion, reference footage, engine compatibility unverified.",
+        "Provisional costume conflicts with canon remain documented."
+      ],
+      "github": {
+        "branch": "animation-review/2026-12-01-miren-jump",
+        "draft": true
+      },
+      "output_links": {
+        "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-a21b2ac0ab108191a3a8b2f49b96ef5d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-ca40c9706a1c8191b36319fc92ad7c97_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "poses.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-f7d8c7493c688191a22c63f00845b779_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "poses.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-633d8531365c819181b4d5c4bce2e9a3_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "poses.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-5be778fae458819184718ff7da874097_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "recovery-seam.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-78db30a345308191807d916e49bc0cf0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "repository-checks.txt": "https://chatgpt.com/library?file_id=libfile_fde3_f-10d5dfadf46881919a5e1164e4562b3e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timing.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-24793da3befc81918d3429793b6006e5_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-7dde3ba369308191849cfa3f980c1245_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "next_selection": "Rotate away from Miren; reuse branch/PR for this review retries."
     }
   ]
 }
