@@ -1,7 +1,7 @@
 # B025: Archbishop Orlen Lament description
 
 Date:2026-12-03. Source: `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91` on `ccr-d8829a5a-ays4x1`.
-Branch: `bestiary/2026-12-03-orlen-lament-description`. Implementation: `PENDING_COMMIT`. PR: PENDING_PR (draft, not merged).
+Branch: `bestiary/2026-12-03-orlen-lament-description`. Implementation: `a38b2d1ca28445d997c1e158e5d52b1c5488bb05`. PR: https://github.com/dann3wman/JRPG-Ito/pull/80 (draft, not merged).
 
 ## Defect and fix
 

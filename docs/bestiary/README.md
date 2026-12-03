@@ -1,8 +1,8 @@
 # Bestiary refinement queue
 
-Updated 2026-12-03. Generation19, revision40. The [tracker](refinement-queue.json) preserves all task and blocker history, including unmerged deliveries. Source: current default `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`; newest incoming tracker: [PR77](https://github.com/dann3wman/JRPG-Ito/pull/77), generation17/revision39.
+Updated 2026-12-03. Generation19, revision41. The [tracker](refinement-queue.json) preserves all task and blocker history, including unmerged deliveries. Source: current default `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`; newest incoming tracker: [PR77](https://github.com/dann3wman/JRPG-Ito/pull/77), generation17/revision39.
 
-B025 corrects Archbishop Orlen's Lament description to match its existing target rule. [Review](reviews/2026-12-03-orlen-lament.md). Delivery: [draft PR](PENDING_PR), implementation `PENDING_COMMIT`.
+B025 corrects Archbishop Orlen's Lament description to match its existing target rule. [Review](reviews/2026-12-03-orlen-lament.md). Delivery: [draft PR](https://github.com/dann3wman/JRPG-Ito/pull/80), implementation `a38b2d1ca28445d997c1e158e5d52b1c5488bb05`.
 
 **Actionable pending:0. Blocked:6.** Next: browser review of B025 when available, or a fresh bestiary audit on the next run. Do not reimplement delivered tasks.
 
@@ -32,7 +32,7 @@ B025 corrects Archbishop Orlen's Lament description to match its existing target
 | B022 | The Abbot | Disclose the half-health action replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/68) |
 | B023 | The Abbot | Count the phase-entry turn toward sealed-coffin reopening | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/71) |
 | B024 | Last Beastcaller's Pelt | Keep Put On on cadence when the hound releases Goku | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/74) |
-| B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](PENDING_PR) |
+| B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/80) |
 
 ## Current audit
 
