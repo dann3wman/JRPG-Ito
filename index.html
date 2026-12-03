@@ -2391,7 +2391,7 @@ const SCRIPTS = {
         run:e=>{ const o = foeOf('organ'); targetsForFoes().forEach(t=>{ hitParty(t, e.atk*1.0, {src:e}); if (t.alive && !soundImmune(t)){ addStress(t, 20, 'Requiem', {sound:true}); delayUnit(t, 2); } });
           if (o){ o.ct = 6*tickOf(e); o.plan = planNext(o); log('The Great Organ\'s next turn is synced to Orlen\'s.'); } }},
       lament:{name:'Lament', rank:4, tags:['Sound','Stress'], sound:true, odReset:true, target:'stress', noProvoke:true, power:'—',
-        desc:'With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally with the most Stress.', run:(e,t)=>{ if (t) addStress(t, 35, 'Lament', {sound:true}); }},
+        desc:'With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally closest to a Stress Check or fleeing who can hear it.', run:(e,t)=>{ if (t) addStress(t, 35, 'Lament', {sound:true}); }},
       benediction:{name:'Benediction', rank:4, tags:['Heal'], target:'none', power:'—', desc:'Restores up to 300 HP to the Great Organ.',
         run:()=>{ const o = foeOf('organ'); if (!o) return; const n = Math.min(300, o.maxhp-o.hp); o.hp += n; fx(o.id, `+${n}`, 'heal'); log(`Great Organ +${n} HP.`); }},
       sermon:{name:'Sermon', rank:4, tags:['Sound','Stress'], sound:true, target:'stress', noProvoke:true, power:'—', desc:'+20 Stress (+30 in phase 2). +4 Danger.',
