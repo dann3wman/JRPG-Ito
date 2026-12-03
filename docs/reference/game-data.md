@@ -276,7 +276,7 @@ Parts: Great Organ, re-forms 4 turns after defeat at 50% HP.
 | Skill | Rank | Tags | Target | Power | Effect |
 | --- | --- | --- | --- | --- | --- |
 | Requiem | 6 | Combined, Sound, Stress, Delay | All allies | 1.0× ATK | Orlen and the Great Organ attack together: damage, +20 Stress and pushed back 2 for each ally. The Organ's next turn is synced to Orlen's. |
-| Lament | 4 | Sound, Stress | Ally closest to a Stress Check or fleeing (can hear sound) (ignores Provoke) | — | With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally with the most Stress. |
+| Lament | 4 | Sound, Stress | Ally closest to a Stress Check or fleeing (can hear sound) (ignores Provoke) | — | With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally closest to a Stress Check or fleeing who can hear it. |
 | Benediction | 4 | Heal | — | — | Restores up to 300 HP to the Great Organ. |
 | Sermon | 4 | Sound, Stress | Ally closest to a Stress Check or fleeing (can hear sound) (ignores Provoke) | — | +20 Stress (+30 in phase 2). +4 Danger. |
 | Crozier | 3 | Physical | Random ally | 1.5× ATK | 10% crit chance. |
