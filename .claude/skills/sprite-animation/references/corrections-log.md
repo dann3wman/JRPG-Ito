@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-03 · Kuro Darkga · contact after downward reveal
+- Problem: contact/recoil was2400ms, while the150ms pillar reveal starting2400 reached the ground2550.
+- Cause: cue used emission start rather than visible contact.
+- Fix: contact2550, recoil peak2660, settle3000, light accent2550; rebuilt movies and validation.
+- Ground registration: DF06 occupied bottom is104; changed pillar pivot112 to104 so the impact base meets baseline180 instead of floating8px above it.
+- Prevention: calculate contact from the reveal endpoint and inspect target response against it. Found by code/still review, not live playback.
+
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.

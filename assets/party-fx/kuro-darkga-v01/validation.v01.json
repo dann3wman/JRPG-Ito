@@ -1,0 +1,111 @@
+{
+  "kuro-cast": {
+    "dimensions": [
+      384,
+      288
+    ],
+    "frames": 12,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "darkga-veil": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 119,
+    "expanded_render_slots": 276,
+    "duration_ms": 4599.999999999993,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 119,
+    "duration_ms": 4600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 276,
+    "fps": 60,
+    "duration_ms": 4600
+  },
+  "terminal_effects_hidden": true,
+  "runtime": {
+    "integer_states": 4601,
+    "event_count": 4,
+    "activation_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_effects_hidden": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "Not verified in this run. Incomplete visual-review draft.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built and technically checked; incomplete visual review; draft",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 461,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "c4d1a53799476e29525e10843236609914c38fe1ffb7712514b0d5a88136782d",
+    "build.py": "6f48cf63fb5aadc47bed3fd6556bbd94e1b34173e63d635176d2ce967c116fb3",
+    "check-render.cjs": "8c841b233bc1c614a297c258acce71ac9ac9abbe716cc60f2c4c4084e57fe147",
+    "darkga-veil.v01.4x.png": "75c5343b2aaa3793888c37afca19553756e70aa18c4db15296b059cea399598e",
+    "darkga-veil.v01.ora": "244e8a3a22daa10c49c9a596b5cb8117309bdd2a9a42f026c1616408e6c0fff2",
+    "darkga-veil.v01.png": "cc5717ab4523428d7d04851cae8eec32d535ff7e9b50409083c98d91a168c534",
+    "encode.py": "b2b22ebd318b46231222a70a792301d8307e07596f0b2813c04cadcb574ebff9",
+    "export.cjs": "0c5aa82ef82c13a66c23f77181bd19609f21c07f5bfeb007478a943d4b03ad65",
+    "kuro-cast.v01.4x.png": "ccf81a8956bce619b5bb1cb40bf3354ca3c83f73a22d8f0996502fa9040cd1cf",
+    "kuro-cast.v01.ora": "9b902e048cb39aa99db17cc2cdae26fbb31255b5ff3f5c4221df2a41a3b2d1ba",
+    "kuro-cast.v01.png": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+    "kuro-darkga.v01.apng": "39a64239a441fe0b2e876a5067dd63fdabf1e2ecf85a0a8cc17094cb4177530e",
+    "kuro-darkga.v01.gif": "6b36eb85b544c164172ae286fdb09047f20060c5828a6992801247c1f76d0497",
+    "kuro-darkga.v01.html": "e7a36a1aeb4e88e973d6f0f6a36a80399f36f4b5f955586f082522ff4369b8ca",
+    "kuro-darkga.v01.mp4": "b070838f682b837e73a03f4ee9412e7763788b40a9372904ea60f8e1965927b7",
+    "player.template.html": "fb131a22aa3a6c8e643681dddadc77ae8b7c9d0ab0b25c309c30de7533e9be61",
+    "render-validation.json": "ecfae8ac8382693b9d7818a631634c9bc2564d2b013405930698a0fd6c1fa1d0",
+    "render.js": "075e8b9eee2052ae70bdfbd787a6afdef34a0d338f59d02d29a6aa5c22ff88ce",
+    "repository-check.txt": "c883bdac58f4bfd73aece3ab843c07aa3d4ac1dcba4bf8cf11839543fb4af04d",
+    "review.v01.4x.png": "0438aa7a064fc86ae44bc4c8b9330d1043d4597224b5e8699ea8ebe96fc65224",
+    "review.v01.png": "18ec5a1718e67dc5553b0ea0920eb45de93a7d6a14739b3e168bac1865de200e",
+    "runtime-validation.json": "fc54bc04b19a1348cb2d6dfcd08d7488fde1594342906e3dad3891cd6044e044",
+    "scene.dark.v01.png": "5295c77d218b1ae94224ebe6a4490774d69d857560029c50c9e98abf10445fb5",
+    "scene.light.v01.png": "d6a87ffd2ccfdfa1a6ca8f2f632d055d8109af0baa44bc4aca444ac1bd716064",
+    "scene.pixel-4x.v01.png": "761f9c53053a37f619e4ec1f49c294c94e61505211bdbebf4d00b636548191e0",
+    "scene.pixel-native.v01.png": "1b9a7b6ecd717729b1ae2f54f0fbf2f91315d4c4a0a6d6357201d71fe55c8cfa",
+    "source/creation-prompt.txt": "1c1f3710b987b39550e989f9da5e1a78f141a702ef42b9a0fed905c12ae63b79",
+    "source/darkga-veil.generated.png": "6bd2db0c69c60bca9d71ec07886bf76b814c1ad8889771cdb21522409a17711c",
+    "source/kuro-cast.review72.png": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "e7f3a8d103d7cac88e847c9bcaef2fd8c143f3a93ae4bdecf213b145f6d599a8",
+    "timeline.v01.json": "acea813f1940e736d19f8cde578ba2faa9dff3ab27eb0d6324c947fdc7341f5e",
+    "validate.py": "6bfb59cceb138670350dedabcf3bad41f0864f1f438d447d394e5e43d5a8fb63"
+  }
+}
