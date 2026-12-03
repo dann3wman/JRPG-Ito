@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-02 · Kiri · Lullaby actor registration
+- **Problem:** three stationary humming cels slide left against idle; bottom boot-span centres48.5,40,36.5,38.5px despite a fixed stage pivot and no step.
+- **Original generation/root cause:** four reused96x96 cels in `assets/party-fx/kiri-lullaby-v01/actors.png` retained inconsistent source registration. The idle sword tip must be excluded from the foot measurement.
+- **Solution:** versioned actor-only sheet in `assets/player-sheets/kiri-lullaby-v02/`; translate limit1(+8,0), limit2(+12,0), limit3(+10,0), leave idle unchanged. Result centres48.5,48,48.5,48.5px. All visible pixels, palette, geometry and3200ms timing retained. No generated redraw.
+- **Verification:** all four before/after stills inspected; exact pixel/alpha/palette/bounds and rebuilt normal/slow APNG checks pass. Cloud browser local player refused connection; live playback not inspected. Source shading/volume, sword transition, effect-root reattachment and engine compatibility remain unresolved; draft, not approved.
+- **Rule:** isolate actual boot contact from weapons/particles when measuring planted registration. Moving a cel also moves its mouth/hand attachments; provide offsets and reattach full-action effects before integration.
+
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
