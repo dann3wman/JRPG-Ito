@@ -1,41 +1,47 @@
 # Bestiary refinement queue
 
-Assessed 2026-11-14 against default-branch commit `c1840737fef12061165ef6bb553e7bfa166b717b`. The [machine-readable queue](refinement-queue.json) is the run-to-run record. The [inventory](reviews/2026-11-14-inventory.json) records all 45 enemy records, 37 encounters and 22 viewer rigs (88 clips). Six rigs are integrated into the battle.
+Updated 2026-12-04. Generation20, revision43. [Canonical tracker](refinement-queue.json).
 
-Confirmed rule/readability defects come first, followed by measured encounter problems, existing asset integration, lore alignment and visual reviews. An attachment warning alone does not prove a defective rig. Open PRs 14–21 were checked and cover party art or asset specifications, not these tasks.
+No entry changed today: the refreshed audit found no new confirmed task. All25 prior task records and delivery states are preserved. **Actionable pending:0. Blocked:6.** Next: complete outstanding visual checks when feasible, otherwise reevaluate current sources on the next run.
 
-| Order | Entry | Task | Status |
-| --- | --- | --- | --- |
-| 1 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | merged; visual review outstanding |
-| 2 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | implemented; visual review outstanding |
-| 3 | Tide-Widow | Shorten the overlong chapter-five fight while preserving its Stress lesson | pending |
-| 4 | Lamp Hollow | Connect the existing Lamp Hollow rig to its battle entry | pending |
-| 5 | The Grey Hound | Connect the existing Grey Hound rig to its battle entry | pending |
-| 6 | Lake Hen | Connect Lake Hen surfacing and diving to the battle state | pending |
-| 7 | The Well-Rested | Align its viewer lore with the original and copy reveal | pending |
-| 8 | Archbishop Orlen | Review and, if confirmed, close ancestor-chain joint gaps | pending |
-| 9 | The Tongue (licker / tongue2) | Make the swallow-turn action change legible before execution | pending |
-| 10 | The Hellstar finale | Resolve the sequential-versus-simultaneous finale design before implementation | blocked |
-| 11 | The Puppeteers | Implement its fight after required encounter capabilities are ready | blocked |
+[Audit](reviews/2026-12-04-audit.md) · [Inventory and source identities](reviews/2026-12-04-audit.json) · [Check output](reviews/2026-12-04-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/83). Commit: `5e5291200f486b33922b92ddbe585fc2edc761ac`.
 
-## Daily workflow
+## Queue
 
-1. Fetch the current default branch and inspect relevant open PRs. Read the latest queue revision from the default branch and bestiary refinement PRs; unmerged work still counts as delivered work. Preserve history and reconcile conflicts explicitly.
-2. Pick the highest-ranked pending task that can be completed on one entry. Check that its evidence still holds and that no PR already implements it. Blocked or implemented tasks do not monopolise subsequent runs.
-3. Implement and validate the actual change. Record source commit, evidence, before/after results, changed files, limitations and delivery identifiers. Use one branch and PR per run; reuse them on retries. Do not merge.
-4. When no actionable pending tasks remain, reevaluate the whole current bestiary, increment the queue generation and create a new evidence-backed queue. Retain history and blocked items. Do not recycle completed work without new evidence.
-5. If a run cannot complete a task, retain it with the precise blocker and attempt the next independent feasible task. Report no progress honestly if nothing is feasible.
+| ID | Entry | Task | Status | Delivery |
+| --- | --- | --- | --- | --- |
+| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/22) |
+| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/26) |
+| B003 | Tide-Widow | Shorten the overlong chapter-five fight while preserving its Stress lesson | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/29) |
+| B004 | Lamp Hollow | Connect the existing Lamp Hollow rig to its battle entry | blocked | See tracker history |
+| B005 | The Grey Hound | Connect the existing Grey Hound rig to its battle entry | blocked | See tracker history |
+| B006 | Lake Hen | Connect Lake Hen surfacing and diving to the battle state | blocked | See tracker history |
+| B007 | The Well-Rested | Align its viewer lore with the original and copy reveal | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/32) |
+| B008 | Archbishop Orlen | Review and, if confirmed, close ancestor-chain joint gaps | blocked | See tracker history |
+| B009 | The Tongue (licker / tongue2) | Make the swallow-turn action change legible before execution | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/35) |
+| B010 | The Hellstar finale | Resolve the sequential-versus-simultaneous finale design before implementation | blocked | See tracker history |
+| B011 | The Puppeteers | Implement its fight after required encounter capabilities are ready | blocked | See tracker history |
+| B012 | Archbishop Orlen | Make the half-HP action replan visible before execution | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/38) |
+| B013 | Ruri | Reveal when copy losses invalidate the displayed Jealousy | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/41) |
+| B014 | Resonance Engine Mk. IV | Warn when overclocking invalidates the stored Stomp preview | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/44) |
+| B015 | The Congregation | Reveal the pending split action replan | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/47) |
+| B016 | Resonance Engine Mk. IV | Keep Resonance on its documented turn during the phase-entry replan | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/50) |
+| B017 | The Whisperer | Keep Read Aloud on its documented turn through phase entry | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/53) |
+| B018 | Taste of Ostrel | Reveal the pending phase-entry action replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/56) |
+| B019 | The Whisperer | Apply the two-ally hiding rule on the half-health transition turn | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/59) |
+| B020 | The Face Thief | Reveal the half-health Stare target replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/62) |
+| B021 | The Mirens | Show Jump when copy losses trigger phase two | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/65) |
+| B022 | The Abbot | Disclose the half-health action replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/68) |
+| B023 | The Abbot | Count the phase-entry turn toward sealed-coffin reopening | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/71) |
+| B024 | Last Beastcaller's Pelt | Keep Put On on cadence when the hound releases Goku | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/74) |
+| B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/80) |
 
-## Audit limits
+## Audit and workflow
 
-The inventory is a source, metadata and automated-check audit. It does not certify every image, skeleton joint or animation visually. Existing checks passed with two documented design drift warnings and 16 attachment review notices. Missing battle mappings are integration opportunities, not proof that the source art is production ready. The four superbosses and other unbuilt bosses are not automatically feasible one-run tasks.
+Current default remains `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`. Incoming tracker is PR80 generation19/revision41. New PR81/82 change Natsu party art, not bestiary entries. Older review files absent from default remain in their recorded delivery PRs; no unrelated unmerged code is copied here.
 
-## First refinement
+Fresh counts:45 enemy records,37 encounters,22 rigs,88 clips and6 battle mappings. All22 sheet hashes and viewer metadata match the prior audit. tools/check.sh passed with two known drift warnings and16 attachment notices. This is a bounded source/metadata audit, not full visual certification.
 
-[Tongue rescue report](reviews/2026-11-14-tongue-rescue.md): the three-character rescue now announces Grab immediately. Live-script tests pass and all seeded battle summaries match the original. Browser visual verification is outstanding because Chromium cannot launch in this environment. PR22 was verified merged on 2026-11-15. This does not establish a visual pass.
+B004/5/6/8 still need normal/slow playback and visual validation. Chromium's executable is missing. B010 still needs the finale design conflict resolved; B011 needs encounter capabilities. Their original blocker history remains in the tracker.
 
-Daily refinement is scheduled for around 10 AM America/New_York, beginning 2026-11-15. [Initial draft PR](https://github.com/dann3wman/JRPG-Ito/pull/22).
-
-## 2026-11-15 refinement
-
-B002 updates the Grab warning to up to 1 or 2 highest-Stress allies at execution, including an impending half-HP phase transition. [Review](reviews/2026-11-15-tongue-grab-count.md). Seven actionable tasks remain; next is B003, Tide-Widow fight length. Two larger tasks remain blocked.
+Each run resolves the current default, reconciles all bestiary heads, checks overlap, and selects one justified independent refinement. An empty queue triggers a fresh audit. Do not reimplement delivered work, manufacture tasks, merge or call draft work accepted.
