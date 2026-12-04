@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-04 · Natsu · Cure planted boot pixels
+- **Reported problem:** boot soles and highlight clusters vary during a planted cast; v03 already flags boot-volume drift. All eight keys and enlarged boot crops were inspected.
+- **Original generation:** eight 96x96 study cells, baseline86; active-pose soles expand one pixel against identical idle/settle endpoints. Earlier registration and halo repairs did not address boot artwork.
+- **Root cause:** inconsistent sheet art, not timing or a deliberate step. Original generation prompt unavailable; no prompt-based root cause is asserted.
+- **Solution implemented:** copy idle half-open boxes(34,83,47,87) and(54,83,66,87) into frames1-6. 304 pixels changed, no other pixels or timing altered. See assets/player-sheets/natsu-cure-v04/build.py and README.md.
+- **Verification:** final native sheet reopened; all eight static poses and patch boundaries inspected; exact palette/alpha/bounds/unchanged-region/GIF pixels and delays pass. tools/check.sh passes. Live playback, full artistic cleanup and engine compatibility incomplete; draft required.
+- **Rule for next time:** for a genuinely planted cast, inspect sole width and highlight stability as well as baseline. Keep upper-leg weight shifts and intended particles outside the repair. Decoding a GIF is not live playback verification.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
