@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-04",
+  "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "natsu": {
+    "commit": "fedc673a2ba486f8a6c210b3504b552502fc9f53",
+    "path": "assets/player-sheets/natsu-cure-v04/natsu.cure.v04.png",
+    "sha256": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "reuse": "entire atlas, pixel-identical"
+  },
+  "kuro": {
+    "source_commit": "650fef368d36072976abf4b445cbd9534bba34d2",
+    "source_path": "assets/party-fx/kuro-darkra-v01/source/kuro-cast.review72.png",
+    "crop": [
+      0,
+      0,
+      96,
+      96
+    ],
+    "output_sha256": "7460ab84c2ef1f42d81bf08459207401d633f8729fdaa533c941a9eb39a3aa46"
+  },
+  "new_generation": {
+    "file": "source/regen-lantern.generated.png",
+    "sha256": "8a795e4f192f9033a1242f96fefa3e5cd2e96bb48ed8a407c361353a58711b0a",
+    "role": "eight new raster effect drawings",
+    "method": "image_gen; deterministic cleanup in build.py"
+  }
+}
