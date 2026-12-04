@@ -20,6 +20,12 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-04 · Natsu · Regen root registration
+- **Problem/root cause:** new generated seed/lantern drawings have different heights; centre-aligned cells make growth appear to float above its root. Generated alpha haze also survives naive import.
+- **Solution:** threshold effect alpha180 and use a shared16-colour palette without dithering. Register first7 drawings by measured lower alpha bound to last occupied row105, pivot(64,106), world(104,180). Eased growth transforms use that same pivot. Keep all corrected PR81 Natsu pixels unchanged.
+- **Verification:** actual exported bounds, binary alpha, source equality, fixed boots, layered ORA reconstruction, exact4x,4600ms decoding and control logic pass. Light/dark stills inspected; live playback and engine testing unverified. This is pre-playback cleanup, not an artistic pass.
+- **Rule:** measure the growing form's attachment point and transform around it; do not inherit a midair effect pivot for grounded growth.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
