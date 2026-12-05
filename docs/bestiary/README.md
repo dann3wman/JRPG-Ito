@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-05. Generation21, revision44. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-05. Generation21, revision45. [Canonical tracker](refinement-queue.json).
 
 No entry changed: fresh bounded audit found no additional confirmed task. **Actionable pending:0. Blocked:6.** Next: outstanding visual checks when feasible, otherwise reevaluate current sources on the next run. All25 previous task records and delivery states remain preserved.
 
-[Review](reviews/2026-12-05-audit.md) · [Inventory](reviews/2026-12-05-audit.json) · [Checks](reviews/2026-12-05-checks.txt) · [Draft PR](PENDING_PR). Commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-05-audit.md) · [Inventory](reviews/2026-12-05-audit.json) · [Checks](reviews/2026-12-05-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/85). Commit: `d0086b8064d5cd9cadba18f3edd981d8fe43c3ee`.
 
 | ID | Entry | Task | Status | Delivery |
 | --- | --- | --- | --- | --- |
