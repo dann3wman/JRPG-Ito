@@ -1,0 +1,37 @@
+{
+  "review_id": "2026-12-04-tetsugi-chakra-continuation",
+  "date": "2026-12-04",
+  "character": "Tetsugi Haldane",
+  "selected_sheet_count": 1,
+  "source_sha256": "69591379a43c79c9c25f104148ed65e21a53a1f9916c399b2957e0506ad2d067",
+  "source_path": "assets/party-fx/tetsugi-chakra-v01/tetsugi-breath.v01.png",
+  "source_library_package": "libfile_fde3_f-fd0f5addce1c81919833c0e74fd2a9b6_5857d73f1cec8191b4bdff001e4a3037",
+  "source_parity": "Fresh package native PNG byte-identical to current default and PR30 source. Prior uncertainty resolved.",
+  "status": "source_reconciled_artistic_review_incomplete_no_sprite_changes",
+  "sequences": [
+    "Chakra:TC01..TC08,TC01;3600ms,one-shot,slow7200ms"
+  ],
+  "changes": [
+    "No sprite/timing edits. Added fresh head continuity diagnostic and source reconciliation. Existing previews rebuilt byte-identically."
+  ],
+  "validation": [
+    "All8 poses and head crops inspected as stills",
+    "Exact GIF pixels/delays, bounds, alpha, shoe strip, ORA recomposition pass",
+    "tools/check.sh passed with existing documented warnings"
+  ],
+  "live_playback_inspected": false,
+  "production_pass": false,
+  "remaining_issues": [
+    "Head/hand/gi volume continuity needs artistic judgment; intentional head turns must not be erased",
+    "Native player unavailable and prior cloud-local path blocked; no live playback or reference rhythm comparison",
+    "Engine compatibility untested"
+  ],
+  "outputs": {
+    "followup-2026-12-04.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-cd345641df2481918ee6a1fe66a025cb_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "tetsugi-heads-2026-12-04.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-ddbf917913f88191a61d8f98f82db28a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "inspect-heads.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-265dace9b4708191a668e66555deef6e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "branch": "animation-review/2026-11-16-tetsugi-chakra",
+  "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/30",
+  "publication": "Reuse existing draft on retry; final SHA in persistent rotation. No duplicate PR."
+}
