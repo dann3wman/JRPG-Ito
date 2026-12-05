@@ -1,0 +1,15 @@
+{
+  "base": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "natsu_source_commit": "fedc673a2ba486f8a6c210b3504b552502fc9f53",
+  "reference_and_utility_commit": "28a2c94d039ddc49e2afb37f63269827f01816de",
+  "new_drawings": {
+    "recipient": 4,
+    "effects": 8
+  },
+  "source_hashes": {
+    "natsu-cast.review81.png": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "arise-wings.generated.png": "e280dfd324d29008bec5d23cde13993aacc3bd2abb0317aa2d458a00a0777904",
+    "kuro-identity-reference.png": "7460ab84c2ef1f42d81bf08459207401d633f8729fdaa533c941a9eb39a3aa46",
+    "creation-prompt.txt": "b2f4ced6a32f2b0232387626d9acf1195141ea4383c9673635caa40d236aeca1"
+  }
+}

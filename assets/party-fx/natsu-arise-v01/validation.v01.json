@@ -1,0 +1,130 @@
+{
+  "natsu-cast": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "arise-wings": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "kuro-recovery": {
+    "dimensions": [
+      384,
+      96
+    ],
+    "frames": 4,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 149,
+    "expanded_render_slots": 276,
+    "duration_ms": 4599.999999999992,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 149,
+    "duration_ms": 4600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 276,
+    "fps": 60,
+    "duration_ms": 4600
+  },
+  "terminal_effects_hidden": true,
+  "runtime": {
+    "integer_states": 4601,
+    "event_count": 4,
+    "activation_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_effects_hidden": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "Not verified in this run. Incomplete visual-review draft.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built and technically checked; incomplete visual review; draft",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 461,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "ca70eb4e417995dc75b2b5957724082cb55caf12f6812ad29dc913d2646ac6df",
+    "arise-wings.v01.4x.png": "e14eac4518129a2a30fd763f7d3f9b8e715ffbab5987453083b0a2b7b4232daf",
+    "arise-wings.v01.ora": "31e6a617b9929262003eee394352fc1a7b7c6f700afa41c73418853dbc3253f0",
+    "arise-wings.v01.png": "d61e5884285be6a5ef97dde9da92feca85679a282d8c4e9b6f54c5b81b2ffc7f",
+    "build.py": "253dd9e63e5179676a2b479121b40b6e87e1247159f8ac8e4a848c32692986eb",
+    "check-render.cjs": "b65341c2b223fe4e0e8f24eb5415f0d1227a477b13fa5615244c5b573669848f",
+    "encode.py": "3d16e8227c0bbf04e844a630ae043a1e282b5e0c816d5520ec1f84359611aed6",
+    "export.cjs": "06565e6c0e407df7aad31ad0f17c4c8e74e6a792fc9c76d3a5cfde6f3d85002e",
+    "kuro-recovery.v01.4x.png": "b3751a515764e17c9d2b5e7bcd9355ee8dbd8d825a5378dda610e6458b4686fd",
+    "kuro-recovery.v01.ora": "0150bde61bf2c06035d18056fce42e7cd93778b22b34a2e484dc484e3073e160",
+    "kuro-recovery.v01.png": "f277b821b8e29ca49782da547422e2f5faf84161b7937bc4c2d46bbc64a48c18",
+    "layer.light.activation.v01.png": "568725b367c11e3baa5ff3b579fc6e2166932853ef210720a0671706b9c5cbc7",
+    "layer.pixel.activation.v01.png": "46919488844d68cd74f3c19d75a6e71b1ec653ddd6d1d2cd56708729450e7f13",
+    "natsu-arise.v01.apng": "4718469d8a0f436b429d545fc7b16cc0d36accd6ae0baf9046055945435eeb53",
+    "natsu-arise.v01.gif": "e73354a093bdef9d513e5cb0c88f3560250c5cf2ae9cc976c61a1c8b0c2a76e0",
+    "natsu-arise.v01.html": "55ec8a3b7cb3a47d5ad004539e27405f49502df5694381e6bde3ad4becd8debd",
+    "natsu-arise.v01.mp4": "425e40013265fa98adbcb87c4d9022746c14ad5052d116385090dcc6955ed321",
+    "natsu-cast.v01.4x.png": "3a4de0ccb9b4051b446ca5fdc6b2c947e1b2322aa697a0289864b99800944803",
+    "natsu-cast.v01.ora": "4f1aa44f7af3345af6572c5f65d4034a986580d8dc97d3f0205089f926d71ba4",
+    "natsu-cast.v01.png": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "player.template.html": "d1e2e82a347cef008b33056326d99728f54775936f15b1cb34b3616b7e46310c",
+    "provenance.v01.json": "26a248d82da26aabd077a1df94fe0291d05def2518883f1955afc359835c27f6",
+    "render-validation.json": "ecfae8ac8382693b9d7818a631634c9bc2564d2b013405930698a0fd6c1fa1d0",
+    "render.js": "9b9fd64e7101485f0d9c6b22f6299335a7484b0877c95c76ee39482d98071647",
+    "repository-check.txt": "c883bdac58f4bfd73aece3ab843c07aa3d4ac1dcba4bf8cf11839543fb4af04d",
+    "review.v01.4x.png": "b90363cc6b576f054fdc2923a3b4819bba9c1ed5c464fd4e150bb2e943f634ab",
+    "review.v01.png": "1291e9558bb545b29667bf30bf294997e5943a61d63fab6491349ead21b69575",
+    "runtime-validation.json": "fc54bc04b19a1348cb2d6dfcd08d7488fde1594342906e3dad3891cd6044e044",
+    "scene.dark.v01.png": "188dc24b847241d11b9c4eafe5ac5a618eda182cff0237e9e531ede6301fec00",
+    "scene.light.v01.png": "e0966928d2ecd045e00e9213f61acdf93a087bb2ee014b359cc20ed53e993e48",
+    "scene.pixel-4x.v01.png": "878429a03f44657c59597b6e458e5cedf751e62e9d058540f40c7044da1299fb",
+    "scene.pixel-native.v01.png": "5125f0d4dcc0e2eec2895bd884329eb2c039f275d60e833ca56be0eda3c16002",
+    "source/arise-wings.generated.png": "e280dfd324d29008bec5d23cde13993aacc3bd2abb0317aa2d458a00a0777904",
+    "source/creation-prompt.txt": "b2f4ced6a32f2b0232387626d9acf1195141ea4383c9673635caa40d236aeca1",
+    "source/kuro-identity-reference.png": "7460ab84c2ef1f42d81bf08459207401d633f8729fdaa533c941a9eb39a3aa46",
+    "source/natsu-cast.review81.png": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "test.cjs": "852dfaf644a32580d368d68e28be583a5468eab934ee7a3a6d3a40e960aa85db",
+    "timeline.v01.json": "6e33a858d7a022c4d709ce24564c928c8b6b58efb6fa721b3f55318e312e9ee6",
+    "validate.py": "614f5acd8a254928bf256b0571220846bef70e021652949a843528e715d34bf9"
+  }
+}

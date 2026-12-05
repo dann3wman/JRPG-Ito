@@ -20,6 +20,12 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-05 · Natsu Arise · generated haze and baseline
+- **Problem:** generated shroud/recovery art carried partial-alpha haze and inconsistent bottom placement.
+- **Solution:** alpha220 threshold, sheet-wide24/16-colour palettes, recipient baseline87/effect root106 registration. Preserve Natsu PR81 pixels unchanged.
+- **Checks:** native alpha/bounds, exact4x and ORA recomposition; still review only, no live approval.
+- **Rule:** measure attachment points and retain source evidence; decoding does not certify motion quality.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
