@@ -1,0 +1,55 @@
+{
+  "sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+  "size": [
+    192,
+    128
+  ],
+  "cells": 6,
+  "alpha": [
+    0,
+    255
+  ],
+  "opaque_colours": 21,
+  "bounds": [
+    [
+      20,
+      18,
+      45,
+      51
+    ],
+    [
+      14,
+      21,
+      48,
+      48
+    ],
+    [
+      16,
+      11,
+      44,
+      51
+    ],
+    [
+      24,
+      16,
+      45,
+      51
+    ],
+    [
+      14,
+      17,
+      47,
+      52
+    ],
+    [
+      19,
+      16,
+      45,
+      48
+    ]
+  ],
+  "decoded_previews_exact": true,
+  "sprite_changes": false,
+  "live_playback_verified": false,
+  "engine_tested": false
+}

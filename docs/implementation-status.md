@@ -43,9 +43,9 @@ The prototype has 25 story fights (every Disc 1 and Disc 2 chapter boss and the 
 | Village Well | Ch. 1 | Partial | Spiral Draw matches. Adds The Note every 3rd turn (+10 Stress). [Spec](bosses/well.md) |
 | Rewound Wolf | Ch. 2 | Partial | Two slots, pinning the dead slot: matches. Adds the dead slot's turn coming forward when the wolf falls, and revival at 75% HP with +20% ATK. [Spec](bosses/wolf.md) |
 | Lake Hen | Ch. 3 | Partial | Underwater, the splash, chicks healing 10%, Peck: match. Adds Come Up for Air every 4th turn (the way through without Miren) and +10 Stress per surfacing. [Spec](bosses/hen.md) |
-| Last Beastcaller's Pelt | Ch. 4 | Partial | Empty, the 2-turn hold, Goku unable to act: match. Adds Put On every 4th turn (the way through without Goku). The doc's four named roles fit three active slots only with a Swap (open question in the spec). [Spec](bosses/pelt.md) |
+| Last Beastcaller's Pelt | Ch. 4 | Partial | Empty, the 2-turn hold, Goku unable to act: match. Adds Put On every 4th turn (the way through without Goku). The doc's four named roles fit three active slots only with a Swap (open question in the spec). B024 corrects early hound-release cadence and preview; 54 regression cases pass, final seeded summaries unchanged, browser acceptance pending. [Spec](bosses/pelt.md) |
 | Ruri ×1 | Ch. 5 | Built | The shared Ruri script with encounter stats for level 7. [Spec](bosses/ruri1.md) |
-| Tide-Widow | Ch. 5 | Partial | Undertow (3 slots) and 2 Drowned Sailors at 50% match. Adds Lullaby (sound, +14 Stress, +6 Danger) and Sailors that re-form after 3 of her turns |
+| Tide-Widow | Ch. 5 | Partial | Undertow (3 slots) and 2 Drowned Sailors at 50% match. Lullaby is now documented (sound, +14 Stress, +28 in phase 2, +6 Danger). Sailors that re-form after 3 of her turns remain a prototype addition; B003 tuning awaits balance/visual review |
 | Lamp Hollow | Ch. 6 | Partial | Three Wicks, Darkga can't put out a full Wick, the dark window: match. Relight brings back one Wick and halves the relighter. [Spec](bosses/lamp.md) |
 | The Well-Rested | Ch. 7 | Partial | Original-only damage, splitting to 6, Lullaby sleeping the copies, Yawn: match. Adds the original resting 1.5% per sleeper turn. Party Sleep is a minimal status. [Spec](bosses/rested.md) |
 | Ruri ×2 | Ch. 8 | Partial | Copies attack each other, as in the doc. Adds Charm and a Spite phase for the last Ruri standing |
@@ -53,13 +53,13 @@ The prototype has 25 story fights (every Disc 1 and Disc 2 chapter boss and the 
 | Forty Years | Ch. 10 | Partial | Helmsman, Hull, the tilt, Course Correction: match. Adds the destroyed Hull leaving the ship off course (the way through without Ren). [Spec](bosses/forty.md) |
 | Choir of Lumen | Ch. 11 | Partial | Four sound singers. Adds Hymn growing with the choir and Amen every 4th turn. [Spec](bosses/choir.md) |
 | The Grey Hound | Ch. 12 | Partial | Goku as an AI guest, the unkillable hound, damage raising its ATK, three steps: match. Adds the Defending target halving Goku's Stress. [Spec](bosses/hound.md) |
-| The Whisperer | Ch. 13 | Partial | Standing behind, whispered commands, Swap to expose her, Silence 20%, two at 50%: match. Adds Read Aloud every 3rd turn; whispers are attack-an-ally or stand still. [Spec](bosses/whisperer.md) |
+| The Whisperer | Ch. 13 | Partial | Standing behind, whispered commands, Swap to expose her, Silence 20%, two at 50% including the transition turn: match. Read Aloud stays on turns 3/6/9 through phase entry. Browser and balance acceptance pending. [Spec](bosses/whisperer.md) |
 | Ruri ×5, Ruri ×8 | Ch. 14, 17 | Built | The shared script plus the Ch. 14 rule: in a crowd of 5 or more, once half are down the rest stop fighting each other. Encounter stats per level. [Spec](bosses/ruri5.md) |
-| Resonance Engine Mk. IV | Ch. 14 | Partial | Slow start, 2 slots sooner below 50%, Stomp Paralyze 20%: match. Adds Resonance every 3rd turn and Trample in phase 2. [Spec](bosses/engine.md) |
+| Resonance Engine Mk. IV | Ch. 14 | Partial | Slow start, 2 slots sooner below 50%, Stomp Paralyze 20%: match. Resonance stays on every 3rd turn through phase entry (2026-11-23 cadence correction); Trample in phase 2. Browser review outstanding. [Spec](bosses/engine.md) |
 | The Hundred Listeners | Ch. 15 | Built | Abbot gated by 3 Listeners, coffins sealed with an item by a different character in the same round, Paralyze 20%, reopening at 50%. [Spec](bosses/listeners.md) |
 | The Mirens | Ch. 16 | Partial | Copies in the air untargetable, each defeat delaying the real Miren, Jumping every turn at the end: match. The shared slot is one turn among the copies that also answers each of Miren's actions. [Spec](bosses/mirens.md) |
 | The Face Thief | Ch. 18 | Built | Features, −20% each, KO at three with a 25% heal, heal-plus-hit in the same round, Confuse 30%, Kiri-only with Tetsugi's aimed Chakra at 50%. [Spec](bosses/facethief.md) |
-| Orlen and the Great Organ | Ch. 19 | Drift | Chord every 5th Organ turn, Earplugs halving it, Sayo and Kugai immune: all match. The doc's 50% rule (stripping Protect and Shell) is replaced by Sermon +30, since there's no Protect or Shell. Adds Overdrive and Requiem |
+| Orlen and the Great Organ | Ch. 19 | Drift | Chord every 5th Organ turn, Earplugs halving it, Sayo and Kugai immune: all match. The doc's 50% rule (stripping Protect and Shell) is replaced by Sermon +30, since there's no Protect or Shell. Adds Overdrive and Requiem. B012 warns when the half-HP transition will replan; balance unchanged, browser layout pending. See [review](bestiary/reviews/2026-11-19-orlen-phase.md) |
 | The Tongue | Ch. 20 | Built | Grab on the highest Stress, +5 Stress a turn, KO after 3, freed by 3 different characters, Swap for the third, two at 50%. [Spec](bosses/tongue2.md) |
 | The Congregation | Ch. 21 | Built | Stare starting on Natsu, no damage from the stared, moved by crits and Limit Breaks, +10 Stress, Confuse 30%, 3 Faces at 50%. [Spec](bosses/congregation.md) |
 | Taste of Ostrel | Ch. 22 | Partial | Sleepers healing 5% each, waking for 2 boss turns, Kiri's Lullaby at 50% and Counter-Melody: match. Waking several in one action costs the 10 Stress once, and a Sleeper woken a fourth time stays awake (so the fight always ends). [Spec](bosses/taste.md) |
@@ -98,7 +98,9 @@ The bosses in the design doc lean on a handful of mechanics the engine doesn't h
 
 ## Balance findings
 
-From `tools/battle-sim/sim.js`, 200 battles per encounter with each encounter's default party. `advisor` is the in-game Helper; `no-role` is the Helper with the tested character barred from signature skills; `attack` presses Attack every turn; `random` picks any legal command. Party commands are the Helper's average in won fights; Afflicted is the Helper's average per battle. Targets are in the [boss authoring guide](guides/boss-authoring.md#targets).
+Results from `tools/battle-sim/sim.js` with each encounter's default party. Tide-Widow was remeasured with 300 battles per policy on 2026-11-16; its 200-run baseline is separately refreshed. All other rows retain the earlier 200-battle audit. `advisor` is the in-game Helper; `no-role` is the Helper with the tested character barred from signature skills; `attack` presses Attack every turn; `random` picks any legal command. Party commands are the Helper's average in won fights; Afflicted is the Helper's average per battle. Targets are in the [boss authoring guide](guides/boss-authoring.md#targets).
+
+Engine row refreshed on 2026-11-23 with 200 battles per policy, seed 1. Other rows retain their dated measurements. [Cadence review](bestiary/reviews/2026-11-23-engine-cadence.md).
 
 | Encounter | advisor | no-role | attack | random | Party commands | Afflicted |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,12 +115,12 @@ From `tools/battle-sim/sim.js`, 200 battles per encounter with each encounter's 
 | Forty Years | 100% | — | 0% | 73% | 53 | 0.6 |
 | Choir of Lumen | 100% | — | 43% | 80% | 30 | 2.0 |
 | The Grey Hound | 100% | — | 0% | 0% | 12 | 0.0 |
-| Tide-Widow | 100% | — | 8% | 48% | 84 | 1.6 |
+| Tide-Widow | 100% | — | 27% | 84% | 59.76 | 0.62 |
 | Ruri ×2 | 100% | — | 49% | 80% | 45 | 0.6 |
-| The Whisperer | 96% | — | 10% | 6% | 63 | 0.6 |
+| The Whisperer | 98% | — | 5.5% | 3.5% | 65.1 | 0.25 |
 | Ruri ×5 | 99% | — | 0% | 52% | 35 | 1.0 |
-| Resonance Engine Mk. IV | 100% | — | 2% | 81% | 38 | 0.0 |
-| The Hundred Listeners | 97% | — | 0% | 0% | 46 | 0.6 |
+| Resonance Engine Mk. IV | 100% | — | 2% | 82.5% | 37 | 0.0 |
+| The Hundred Listeners | 91% | — | 0% | 0% | 57 | 1.5 |
 | The Mirens | 100% | — | 0% | 86% | 36 | 0.1 |
 | Ruri ×8 | 96% | — | 0% | 6% | 35 | 1.9 |
 | The Face Thief | 88% | — | 0% | 0% | 64 | 0.8 |
@@ -146,7 +148,7 @@ What the numbers say:
 2. **Kuro's test teaches by speed, not survival.** Without Darkga the fight is still won but takes 33 commands instead of 12. That is a legitimate lesson, but the fight should make slowness cost something: Stress per turn from the Singers already exists, and raising it would turn the time into a threat.
 3. **Hisui's test is won by pressing Attack 73% of the time.** The Red Turtleneck's lesson (crits feed Hisui) doesn't need to be understood to win. It needs a punishment for the obvious answer.
 4. **Most role tests never trigger the horror systems.** Eleven of twelve average under one Stress Check per fight; only Kiri's, built around Danger, reaches three. Stress is decoration there. Fine for a tutorial; not for anything after it.
-5. **The story fights run long.** The Widow (84 commands, the first story boss) and the final battle (103) are past the Disc 1 band of 25–60. The Widow's 3200 HP against level-8 damage of about 65 per Attack is the main lever (see [battle math](systems/battle-math.md#worked-example-why-the-widow-takes-so-long)).
+5. **The Widow pacing draft is shorter; balance acceptance is pending.** HP 3200 → 2225 and phase-two Lullaby +14 → +28 Stress bring it from 83.63 to 59.76 commands, with 0.62 Afflicted. The Helper wins 100%, while attack-only wins 27%, above the ≤25% goal. Its no-Natsu fallback still wins 100%. See the [review](bestiary/reviews/2026-11-16-widow-pacing.md). The final battle remains at 103 commands; this run did not retune it.
 6. **The Hellstar is the only fight that leans on Stress**: 7.1 Afflicted per fight. Good for a finale, but random play wins 2% of the time, so it relies on the Helper's knowledge more than any other fight.
 7. **Quick Song is never exercised.** In Sayo's test the Helper spends every turn on Counter-Melody against the Amigara Wall's Calling. Setting Quick Song to the doc's 2 slots or the code's 3 gives identical results, so open question 3 can't be settled by any existing fight.
 8. **The Disc 1 chapter bosses each need their answer, but most leave Stress as decoration.** All eleven are won 99–100% by the Helper. Pressing Attack wins 0–21% of nine of them; the exceptions are the Village Well (100%, the tutorial, by design), Ruri ×1 (49%, an opening act) and the Choir (43%, but only after about 5 characters flee). Every story boss stays winnable without its key character: the Lake Hen without Miren 100% (85 commands), the Pelt without Goku 100% (107), the Lamp Hollow without Kuro 45% (136), the Well-Rested without Kiri 63% (58), Forty Years without Ren 100% (70), the Grey Hound without Natsu 47%. But the Helper keeps Afflicted under 0.5 in eight of eleven, because Natsu or Kiri is in almost every default party. The Grey Hound is short (12 commands): three steps is the doc's number.
@@ -166,3 +168,27 @@ Each needs a decision before it can be resolved in both the doc and the code. Re
 8. **Lost Turns at or above 30 Danger?** *Recommendation:* the code's "30 and up" is easier to read on the meter (the dashed line sits at 30). Change the doc's wording.
 9. **Do borrowed sections dissolve the role answers?** From ring 3 (Ch. 12) a neighbour can learn a role's signature skill, so Disc 2 and 3 bosses built on "only X can" can be answered by a borrower. *Recommendation:* keep it. Persona and FFV make this the late-game pleasure, and the owner still does it better: higher stats, their Stress trait and their Limit Break. Each boss spec from Ch. 12 on should name both answers and test the borrower's with the simulator once the grid exists. Role tests (question 6) are a natural Gate: winning one opens that section's Gates to everyone.
 10. **Three attunement slots, or two?** Three slots for a party of three gives nine sections in play out of twelve, which may be close to "everything" by Disc 3. *Recommendation:* build with three, measure how often a party holds both schools' cores, and drop to two plus Deep Chorus if most Disc 3 parties carry every answer.
+
+Whisperer simulation row refreshed 2026-11-24, 200 runs per policy, seed 1. [Review](bestiary/reviews/2026-11-24-whisperer-cadence.md).
+
+### 2026-11-26 Whisperer hiding correction
+
+The half-health turn now hides behind two allies immediately. The historical November 26 row used 200 seeded runs per policy with this fix alone, excluding PR53 cadence. Attack/random timeout rates are 93%/87%; balance acceptance and browser play remain pending. See the [review](bestiary/reviews/2026-11-26-whisperer-hiding-count.md). Existing documented design drift is unchanged.
+
+### 2026-12-06 combined Whisperer integration
+
+The current row and advisor baseline supersede the isolated November 24/26 measurements above. Both cadence and hiding fixes are active: 200 battles per policy, seed 1, zero stalls. See [combined results](bestiary/reviews/2026-12-06-whisperer-combined.json) and the [spec](bosses/whisperer.md). Browser and balance acceptance remain outstanding.
+
+### 2026-11-27 Face Thief preview
+
+The half-health target replacement is now disclosed before execution. Combat and seeded summaries are unchanged. Browser review remains pending because Chromium is unavailable. [Review](bestiary/reviews/2026-11-27-facethief-target-warning.md).
+### 2026-11-28 Mirens preview
+
+The shared-turn preview now shows Jump at the two-copy phase boundary while preserving Land precedence. Combat and seeded summaries are unchanged. Browser review remains pending. [Review](bestiary/reviews/2026-11-28-mirens-jump-preview.md).
+### 2026-11-29 Abbot preview
+
+The phase-entry action replacement now has a warning; combat and seeded summaries are unchanged. Browser review is pending. The separate reopening-count boundary defect is queued as B023. [Review](bestiary/reviews/2026-11-29-abbot-phase-warning.md).
+
+### 2026-11-30 Abbot reopening
+
+The phase-entry action now counts toward sealed-coffin reopening. Updated Listeners row uses 200 runs per policy. Helper wins 96.5% to 91%; winning commands 46.49 to 56.83. Browser and balance acceptance remain pending. [Review](bestiary/reviews/2026-11-30-abbot-reopening-count.md).

@@ -1,0 +1,117 @@
+[
+  {
+    "label": "Lower absolute Stress but closer to check",
+    "preview": "Next: Lament → Kiri",
+    "target": "kiri",
+    "action": "lament",
+    "stress": [
+      {
+        "id": "kiri",
+        "stress": 130
+      },
+      {
+        "id": "natsu",
+        "stress": 150
+      },
+      {
+        "id": "sayo",
+        "stress": 199
+      },
+      {
+        "id": "kugai",
+        "stress": 99
+      }
+    ]
+  },
+  {
+    "label": "Flee threshold closer",
+    "preview": "Next: Lament → Natsu",
+    "target": "natsu",
+    "action": "lament",
+    "stress": [
+      {
+        "id": "kiri",
+        "stress": 95
+      },
+      {
+        "id": "natsu",
+        "stress": 200
+      },
+      {
+        "id": "sayo",
+        "stress": 199
+      },
+      {
+        "id": "kugai",
+        "stress": 99
+      }
+    ]
+  },
+  {
+    "label": "Equal threshold distance favors higher Stress",
+    "preview": "Next: Lament → Natsu",
+    "target": "natsu",
+    "action": "lament",
+    "stress": [
+      {
+        "id": "kiri",
+        "stress": 95
+      },
+      {
+        "id": "natsu",
+        "stress": 200
+      },
+      {
+        "id": "sayo",
+        "stress": 199
+      },
+      {
+        "id": "kugai",
+        "stress": 99
+      }
+    ]
+  },
+  {
+    "label": "Earplugs retain target and halve rounded-up Stress",
+    "preview": "Next: Lament → Kiri",
+    "target": "kiri",
+    "action": "lament",
+    "stress": [
+      {
+        "id": "kiri",
+        "stress": 113
+      },
+      {
+        "id": "natsu",
+        "stress": 150
+      },
+      {
+        "id": "sayo",
+        "stress": 199
+      },
+      {
+        "id": "kugai",
+        "stress": 99
+      }
+    ]
+  },
+  {
+    "label": "All active allies immune",
+    "preview": "Next: Lament",
+    "target": null,
+    "stress": [
+      {
+        "id": "sayo",
+        "stress": 199
+      },
+      {
+        "id": "kugai",
+        "stress": 99
+      }
+    ]
+  },
+  {
+    "label": "Counter-Melody replaces Lament",
+    "action": "crozier"
+  }
+]

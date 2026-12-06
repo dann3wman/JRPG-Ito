@@ -1,0 +1,114 @@
+{
+  "natsu-cast": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "cura-hands": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 166,
+    "expanded_render_slots": 276,
+    "duration_ms": 4599.999999999989,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 166,
+    "duration_ms": 4600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 276,
+    "fps": 60,
+    "duration_ms": 4600
+  },
+  "terminal_effects_hidden": true,
+  "runtime": {
+    "integer_states": 4601,
+    "event_count": 4,
+    "activation_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_effects_hidden": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "Not verified in this run. Incomplete visual-review draft.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built and technically checked; incomplete visual review; draft",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 461,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "a6101810a503a79b6f7578c8521395378ae2a921d8f5112f2f6093d86aa69dfa",
+    "build.py": "d00ef523f91afb35c72dc56332b046605bb5363ae84c3c39e829b9ef532ffab9",
+    "check-render.cjs": "ed5eb0f50a54db075838297076e5f840d41a4d97db275e8ca2c2c554d1000592",
+    "cura-hands.v01.4x.png": "64428ca03c37609511823d1cc3da2f56beb1db239e97c55d96b8d0e0d3181923",
+    "cura-hands.v01.ora": "227fae149f56fa757fb1636ef31050cb5f87368a9dabc743aecc0e260ba1a0b2",
+    "cura-hands.v01.png": "51cab3c2809229b9f08c661e1e759b4c7757398afa4cc501c2b69419e51e028f",
+    "encode.py": "01b63bbaba437177c995dc0eecc6602a0c5ae803584d914cf88e592c65b24fb8",
+    "export.cjs": "f69218dee7fa787759bf7e887e6cddc54eceb0326be2fac89f66f816faf59947",
+    "kuro-ally.v01.png": "7460ab84c2ef1f42d81bf08459207401d633f8729fdaa533c941a9eb39a3aa46",
+    "layer.light.activation.v01.png": "c35e7dca401b7a081fabb973bc0c95bd05060e9e62c383ab08c72141fe3b7b83",
+    "layer.pixel.activation.v01.png": "7e62872d340b1a7d1d6cc0291c532915ae7ed7319845bc57435e48fc4dfc250e",
+    "natsu-cast.v01.4x.png": "3a4de0ccb9b4051b446ca5fdc6b2c947e1b2322aa697a0289864b99800944803",
+    "natsu-cast.v01.ora": "0e9b7e4a94da8f88463d759e057bbcafb587f05f4718f626e3436761e4c7eed4",
+    "natsu-cast.v01.png": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "natsu-cura.v01.apng": "796c74324c7cd66004e5f564789b7f5135cab7cb3a67b366082ae595b5ef785b",
+    "natsu-cura.v01.gif": "f3d4b1f770af54148f202dfeb75009f1afacd387dbd532179650173126a5cab3",
+    "natsu-cura.v01.html": "efcc1e8f100d03e37e413b5eed121ded95a82572d55cec8bd43fa5ec7452a264",
+    "natsu-cura.v01.mp4": "42f833dfc2b54fbfa9ed73810cb9a301118e7f91fd9c0f2c2bdd47fa37b3ea68",
+    "player.template.html": "8e8d13b3ed8ffd9a5f61d53ef1fe6d0a56770c791c4f2c5f63e005d802736922",
+    "provenance.v01.json": "30e66cd5144d63f063136bec03ed6740901f31af08d2703a2756f4eeead1d533",
+    "render-validation.json": "ecfae8ac8382693b9d7818a631634c9bc2564d2b013405930698a0fd6c1fa1d0",
+    "render.js": "86aa7147b810b559609f2e7734822b061e7b9101476d09456963371a91fddb92",
+    "repository-check.txt": "c883bdac58f4bfd73aece3ab843c07aa3d4ac1dcba4bf8cf11839543fb4af04d",
+    "review.v01.4x.png": "16e1c04533c5afae9521ba456bda3dc67ea24a87d1e19041b440425527ec6c16",
+    "review.v01.png": "864f92e51f63582af8966cd933003b19821eac303b497dd381f4e94b87c64038",
+    "runtime-validation.json": "fc54bc04b19a1348cb2d6dfcd08d7488fde1594342906e3dad3891cd6044e044",
+    "scene.dark.v01.png": "ee17c624b8af52492071bb21a9e18788d133c2ba2652c83bdea201e4bee00f84",
+    "scene.light.v01.png": "b0cef47e9297746f15870a0dbc027854b7052b956a4aeb1c353400e0e9145432",
+    "scene.pixel-4x.v01.png": "905f07924f6687772e44cb8367e998caf96c501d1705c43955ae1d5c39616014",
+    "scene.pixel-native.v01.png": "d02ee55965c5316ba5219514e84a3b72e1756b9985031949338ca0b424aa785d",
+    "source/creation-prompt.txt": "3f5a213d3a8644ac96355b1191e12681aac5cc3b15b702d451c0c3ca5b68f944",
+    "source/cura-hands.generated.png": "11869c07608feb689c33dbd4aadfcadd70ed87f1f88a1ad9ff8a563206885782",
+    "source/natsu-cast.review81.png": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "test.cjs": "c917edcde5ca234addd031ceb29e6bb2be592b773ec749d748ebebd00cfead98",
+    "timeline.v01.json": "4ea3b4ff508d3dca4862d354b8ba57eab3d7eed1524d9c872a13a1eb667ff04c",
+    "validate.py": "6420de2466169626404d5ce43e5f5973437a3511807d31bd2234fb630afc3ae4"
+  }
+}

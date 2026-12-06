@@ -1,0 +1,88 @@
+{
+  "review_id": "2026-12-06-hisui-water-continuation",
+  "date": "2026-12-06",
+  "character": "Hisui",
+  "selected_sheet_count": 1,
+  "status": "partial_correction_draft",
+  "selection": "Least-recent named character in rotation v33 (last Nov22). Continue existing PR48; preserve pending v02 correction and avoid duplicate PR.",
+  "source_commit": "27897dce8f0d2f389b0b07b4b8af3ac4c1b6f5d9",
+  "source_path": "assets/player-sheets/hisui-water-v02/hisui-casting.v02.png",
+  "source_sha256": "a274894be866e912c1ed4d1eec736f0239cb060b6fb0ba09c823dd2914e0f4e0",
+  "source_parity": "Fresh Library v02 PNG byte-identical to PR48. Prior Nov22 uncertainty resolved.",
+  "default_branch": "ccr-d8829a5a-ays4x1",
+  "default_head": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "sequences": [
+    "Water casting: HW01..HW08,HW01; 3000ms one-shot, 6000ms slow preview"
+  ],
+  "changes": [
+    "203 RGBA pixel changes: copy HW02 local rows82..85 into HW03..HW07, stabilizing lower boot contour and highlights.",
+    "HW01, HW02, HW08 and all pixels outside the patch remain identical. Existing v02 fringe removal preserved. No timing/layout/palette changes."
+  ],
+  "validation": {
+    "source_sha256": "a274894be866e912c1ed4d1eec736f0239cb060b6fb0ba09c823dd2914e0f4e0",
+    "output_sha256": "e15766bdb7f0adeac57c112a6d3f47098913406a1b66fddc40fc022717c32d6b",
+    "changed_pixels": 203,
+    "changed_pixels_per_frame": [
+      0,
+      0,
+      42,
+      35,
+      45,
+      39,
+      42,
+      0
+    ],
+    "all_other_pixels_unchanged": true,
+    "HW01_unchanged": true,
+    "binary_alpha": true,
+    "palette_exact": true,
+    "opaque_colors": 24,
+    "bounds_safe": true,
+    "native_dimensions": [
+      384,
+      192
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "frame_count": 8,
+    "live_playback_inspected": false,
+    "planted_boot_rows_exact": true,
+    "ora_recomposition": true,
+    "nearest_4x_exact": true,
+    "decoded_gif_pixels_and_delays_exact": true,
+    "duration_ms": 3000,
+    "slow_duration_ms": 6000,
+    "timing_changed": false,
+    "engine_tested": false,
+    "artistic_approval": false
+  },
+  "frame_inspection": "All eight before/after poses plus enlarged boot seams inspected as still images.",
+  "live_playback_inspected": false,
+  "production_pass": false,
+  "references": "Read original PR46 Water specification/timeline and current cast entry. Inspected existing supplied FFRK clip sample contact sheet; no fresh continuous footage or rhythm review.",
+  "remaining_issues": [
+    "Native playback unavailable; prior cloud-local playback path refused/denied, not bypassed. Normal and slow GIFs decoded exactly, not live-inspected.",
+    "Entry HW01 to HW02 feet shift right2px; HW08 settles left1px. Preserved pending whole-limb correction and motion judgment.",
+    "Head, coat and shoulder-flower continuity; blade arcs and weight shifts need continuous artistic review.",
+    "Actor-only preview cannot verify Water impact cue1280ms or target contact. Engine integration untested."
+  ],
+  "outputs": {
+    "hisui-casting.v03.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-5192380ca87881919b91156615110158_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "hisui-casting.v03.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-1bbd86179c2c81919dd54669fbcc2eb8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "hisui-casting.v03.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-093be3dbbfd081918540cf0a65911d90_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "hisui-casting.v03.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-0c40de55a7a48191bea1ca5e179243ac_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "frames.before-after.2x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-cee970972290819184410f4e0366c85d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "boots.before-after.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-7ca90e529aac8191aa606741e92ee064_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "casting.before.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-f27d27be669c819192841938c4bf95bd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "casting.after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-8751e8a311c8819188a78a7cce2186bd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "casting.before.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-a2e75cc3ab8c81919cb99d753daaf98e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "casting.after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-6e269c1fb0b48191b0a3e00ad233f9d0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-2650855ffa70819189b41d62ec996991_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-4a2ae3b2d57c8191b358f06daf58e6b2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "branch": "animation-review/2026-11-22-hisui-water",
+  "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/48",
+  "publication": "Continue existing draft, do not merge or enable auto-merge. Commit SHA recorded in persistent rotation after publication."
+}

@@ -1,0 +1,259 @@
+{
+  "review_id": "2026-11-28-shio-shell",
+  "review_date_local": "2026-11-28",
+  "timezone": "America/New_York",
+  "character": "Shio",
+  "status": "four_hair_contour_gaps_repaired_artistic_and_engine_review_incomplete",
+  "selection_reason": "Unreviewed Shell actor sheet from new PR64, with known hand/hood continuity concerns. Prior Shio review was Blink on Nov21 (PR45), a different sheet. Most recent review Fuyori Mix PR63 is preserved; no repeat of that character.",
+  "source": {
+    "pr": "https://github.com/dann3wman/JRPG-Ito/pull/64",
+    "commit": "11ffd750e67021a75507326cd2fcb597d1855253",
+    "path": "assets/party-fx/shio-shell-v01/shio-shellcast.v01.png",
+    "sha256": "5e2bc514b8b5ba62d58a0f8b2cf28bd58ded306c0bd6c7548ec6ca3c4f78616a",
+    "ora_sha256": "69358988795d63377156baa107b40ab85c2ee47876a5f9698d3f727a0a4656c8",
+    "authority": "Provisional unmerged source. Not approved canonical art."
+  },
+  "source_reconciliation": {
+    "default_branch": "ccr-d8829a5a-ays4x1",
+    "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+    "library_rotation_version": 26,
+    "library_rotation_sha256": "73ec9d4f22e3c640139c89759e9ced93da679249df02dc0bb59850df1654a60e",
+    "repository_rotation_sha256": "0370b775bc044ebb142acea0a8ac14677dbcc9070d377783d322a08aff90e09a",
+    "library_source": "Shio Shell / shio-shellcast exact-title and broad searches did not resolve a matching native actor source. Matches were older Blink v02, explicitly a different action. Shell Library hash parity remains unknown; do not overwrite it if a newer source is discovered.",
+    "source_copy_verification": "PNG, ORA and timeline bytes equal git show at pinned PR64 commit, SHA256 checked.",
+    "history_policy": "Keep all26 Library entries and all14 default-branch entries separately; append this review to each. Preserve unmerged fixes in open reviews.",
+    "open_review_prs": [
+      30,
+      33,
+      36,
+      39,
+      42,
+      45,
+      48,
+      51,
+      54,
+      57,
+      60,
+      63
+    ],
+    "related_pr_read": "PR64 source body/README/timeline/brief; PR45 Blink README and rotation record; PR63 Mix README. No equivalent Shell review in current open PR inventory."
+  },
+  "sequences": [
+    {
+      "name": "Shell self-cast",
+      "poses": "SS01..SS08, all eight inspected",
+      "order": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        4,
+        3,
+        2,
+        8,
+        1
+      ],
+      "durations_ms": [
+        350,
+        250,
+        250,
+        300,
+        350,
+        700,
+        300,
+        200,
+        200,
+        150,
+        250,
+        900
+      ],
+      "total_ms": 4200,
+      "loop": false,
+      "terminal": "hold SS01",
+      "timing_assumptions": []
+    }
+  ],
+  "defects": [
+    {
+      "issue": "Disconnected trailing-hair tips in SS02,SS03,SS04,SS06. Tips alternate between connected contour and detached dots.",
+      "repair": "One matching outline-colour pixel reconnects each existing strand. Preserve the tips and their changing arcs; no blanket component removal.",
+      "pixels": [
+        {
+          "frame": "SS02",
+          "local": [
+            64,
+            42
+          ],
+          "atlas": [
+            160,
+            42
+          ],
+          "rgba": [
+            38,
+            37,
+            41,
+            255
+          ]
+        },
+        {
+          "frame": "SS03",
+          "local": [
+            65,
+            42
+          ],
+          "atlas": [
+            257,
+            42
+          ],
+          "rgba": [
+            27,
+            27,
+            31,
+            255
+          ]
+        },
+        {
+          "frame": "SS04",
+          "local": [
+            66,
+            42
+          ],
+          "atlas": [
+            354,
+            42
+          ],
+          "rgba": [
+            38,
+            37,
+            41,
+            255
+          ]
+        },
+        {
+          "frame": "SS06",
+          "local": [
+            69,
+            40
+          ],
+          "atlas": [
+            165,
+            136
+          ],
+          "rgba": [
+            25,
+            24,
+            28,
+            255
+          ]
+        }
+      ]
+    }
+  ],
+  "frame_review": {
+    "SS01": "Clear arms-down ready silhouette, planted feet. Exact terminal pose retained.",
+    "SS02": "Hands gather near chest, anticipation key. Hair gap reconnected; no retiming.",
+    "SS03": "Open left palm and tucked other hand read distinctly. Hair gap reconnected. Tiny palm-eye detail remains ambiguous.",
+    "SS04": "Cradling hands, wrist curl; hair gap reconnected. Reused recovery pose is authored, not an extra frame.",
+    "SS05": "Wrists unfold and sleeve mass follows. Lower hood begins its intended one-pixel movement. Unchanged.",
+    "SS06": "Wide receiving pose, raised chin/closed eyes and long700ms hold serve activation at1800ms. Hair tip reattached. Head and hand volume still need artistic judgment.",
+    "SS07": "Elbows fold while hair and sleeves trail; unchanged. Return via SS04/03/02 can feel coarse, retained pending a reliable anatomical repair.",
+    "SS08": "Arms lower, cloth settles;250ms before exact ready. One-pixel hood settling retained rather than freezing all head motion."
+  },
+  "checks": {
+    "geometry": "384x192,4x2 row-major96x96,8px minimum internal safety margin,pivot48,86",
+    "feet_weight": "Central boot mask remains identical, no authored translation, foot planting intact. No attack contact, impact or recoil is intended for this support cast.",
+    "secondary_motion": "Hair tip attachments repaired; sleeve and hair arcs otherwise retained.",
+    "silhouette_palette": "All eight silhouettes inspected;24-colour palette and all existing artwork preserved. Four opaque pixels added, no antialiasing introduced.",
+    "loop_seam": "One-shot, no gameplay loop. Ready terminal equals initial; GIF repeat is review-only.",
+    "playback": "Original and rebuilt corrected actor GIFs opened in GIMP, running at1x and0.5x with live screenshot samples. All static keys inspected separately. Sparse live samples do not establish complete continuous-motion approval.",
+    "reference": "Downloaded supplied20150123_0qY82e8qugk.mp4; sampled13..15.5s at2fps. Stationary party poses under protective light support retaining authored holds and separating actor/effect layers. Not a continuous reference playback comparison; footage not redistributed.",
+    "technical": {
+      "changed_pixels": 4,
+      "unchanged_frames": [
+        "SS01",
+        "SS05",
+        "SS07",
+        "SS08"
+      ],
+      "all_other_pixels_unchanged": true,
+      "binary_alpha": true,
+      "palette_colours": 24,
+      "palette_unchanged": true,
+      "bounds_pivots_padding_unchanged": true,
+      "all_actor_cells_single_connected_component": true,
+      "ora_recomposition_exact": true,
+      "nearest_4x_exact": true,
+      "previews": {
+        "shell.before.normal.gif": {
+          "pixel_exact": true,
+          "exposures": 12,
+          "duration_ms": 4200
+        },
+        "shell.before.slow.gif": {
+          "pixel_exact": true,
+          "exposures": 12,
+          "duration_ms": 8400
+        },
+        "shell.after.normal.gif": {
+          "pixel_exact": true,
+          "exposures": 12,
+          "duration_ms": 4200
+        },
+        "shell.after.slow.gif": {
+          "pixel_exact": true,
+          "exposures": 12,
+          "duration_ms": 8400
+        }
+      },
+      "timing_and_cues_unchanged": true,
+      "motion_approved": false,
+      "engine_tested": false,
+      "sha256": {
+        "shell.after.slow.gif": "912efcc70cae8fd9be69f94fec954a38389aaf191fcccd992aa9ac8f465c4133",
+        "shio-shellcast.v02.4x.png": "e7454d34d3c5ad271f829a434d52617bf3a151c8cf3fae9342064b1b97b2ba3e",
+        "shio-shellcast.v02.png": "053293e43fea196684abb62df5c264fae6628c15dc299711c121a1f7f8eda20b",
+        "shell.before.slow.gif": "eef59c2269eb4c6977208f27880ff1b6a740beb54671f316e0ffa57f8593f511",
+        "shell.before.normal.gif": "cbfbacf4adf135bfa7b88c95e4edef196b45946571831ef454ed8035224c68ac",
+        "shio-shellcast.review-4x.png": "4f7de2f0756ebc21a35a91d80fad8c169f3421ac87cb8f09482453947f084f85",
+        "shio-shellcast.v02.ora": "8102b40569155a6f38b45bdfee81bdea2bd8729872b676a47de73f3e1a78af0a",
+        "shell.after.normal.gif": "9494a0a00c32c3791af5386a40f48c46f6cd543ea8e21b8b44483a71dcf15767",
+        "hair-breaks.before-after.png": "369f947c63ce8e0d0be20fe6117d002a7da5df1ce9b8233e05fb2f8bf21336ac"
+      }
+    },
+    "repository": "tools/check.sh completed all stages;0errors,2existing QuickSong/Delay warnings, unrelated attachment advisories. Existing design drift tracked in implementation-status questions2/3."
+  },
+  "changes": "Four pixels added in PNG and existing ORA ink layer. Other pixels, frame count/order, timing, pivots and import layout unchanged. Actor-only v02; source preserved.",
+  "remaining_issues": [
+    "Full continuous motion approval incomplete; GIMP observations are playback samples.",
+    "Hand/hood contour and volume continuity, small anatomical-eye readability, and coarse recovery spacing need artistic cleanup.",
+    "Membrane compositing and target-engine integration unverified; actor-only review is not full action approval.",
+    "No matching Shell Library native source resolved; upstream PR64 remains a draft."
+  ],
+  "github": {
+    "branch": "animation-review/2026-11-28-shio-shell",
+    "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+    "draft": true,
+    "publication_record": "https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "output_links": {
+    "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-d1b045373ba08191b0fa3bb85749848e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-14bdd60da24c8191b3a79cdb9eb8c7a6_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "hair-breaks.before-after.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-0286c1ca1ba08191a6f99ff768eb938c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shell.after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-6ba307d346b48191a120230cc6ebc59d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shell.after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-4bff2c8d62f881919ef11a3f01f78740_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shell.before.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-822d5550ced48191887be35668a1a6a7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shell.before.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-1124a03f34248191a77da77cbf309371_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shio-shellcast.review-4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-37a2cbb3ddf48191afa4d76a1330c1cc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shio-shellcast.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-401d59d9290c81919cfdd98709ef21f8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shio-shellcast.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-c0d53a52b1cc81919f4809ff712a6199_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shio-shellcast.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-fe458bd5b2b081919e8e467434b63124_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "shio-shellcast.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-20368ecf97288191af8e1db651972999_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "source/shio-shellcast.v01.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-70ed1939d1908191a0752f8b26904cc8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "source/shio-shellcast.v01.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-9ca757ca7c448191882bbd9bee63111c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "source/timeline.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-d86ff80095208191b83897b0001a814d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-6be0de35e7e881919637426990352508_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  }
+}

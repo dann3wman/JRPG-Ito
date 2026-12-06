@@ -1,0 +1,448 @@
+{
+  "atlas": {
+    "file": "kuro-draincast.v02.png",
+    "size": [
+      384,
+      288
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "columns": 4,
+    "rows": 3,
+    "gutter": 0,
+    "outer_margin": 0,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      87,
+      87
+    ],
+    "palette": [
+      "#DDC3BB",
+      "#A38389",
+      "#8B6A80",
+      "#7A607A",
+      "#73556D",
+      "#704A66",
+      "#5C4761",
+      "#563E58",
+      "#57334F",
+      "#46344D",
+      "#3E3048",
+      "#3A2C44",
+      "#35283F",
+      "#362339",
+      "#2E2237",
+      "#291F31",
+      "#271B2C",
+      "#201928",
+      "#201524",
+      "#1A1420",
+      "#18121D",
+      "#17111C",
+      "#15101A",
+      "#120C16"
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "frames": [
+      {
+        "id": "KR01",
+        "row": 1,
+        "column": 1,
+        "rect": [
+          0,
+          0,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          67,
+          86
+        ],
+        "state": "ready",
+        "palm": [
+          36,
+          56
+        ]
+      },
+      {
+        "id": "KR02",
+        "row": 1,
+        "column": 2,
+        "rect": [
+          96,
+          0,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          69,
+          86
+        ],
+        "state": "inhale",
+        "palm": [
+          37,
+          58
+        ]
+      },
+      {
+        "id": "KR03",
+        "row": 1,
+        "column": 3,
+        "rect": [
+          192,
+          0,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          70,
+          86
+        ],
+        "state": "raise elbow",
+        "palm": [
+          37,
+          48
+        ]
+      },
+      {
+        "id": "KR04",
+        "row": 1,
+        "column": 4,
+        "rect": [
+          288,
+          0,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          28,
+          20,
+          72,
+          86
+        ],
+        "state": "open palm",
+        "palm": [
+          32,
+          42
+        ]
+      },
+      {
+        "id": "KR05",
+        "row": 2,
+        "column": 1,
+        "rect": [
+          0,
+          96,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          23,
+          20,
+          76,
+          86
+        ],
+        "state": "extend halfway",
+        "palm": [
+          28,
+          43
+        ]
+      },
+      {
+        "id": "KR06",
+        "row": 2,
+        "column": 2,
+        "rect": [
+          96,
+          96,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          19,
+          20,
+          77,
+          86
+        ],
+        "state": "extend full",
+        "palm": [
+          24,
+          42
+        ]
+      },
+      {
+        "id": "KR07",
+        "row": 2,
+        "column": 3,
+        "rect": [
+          192,
+          96,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          26,
+          20,
+          77,
+          86
+        ],
+        "state": "draw inward",
+        "palm": [
+          30,
+          42
+        ]
+      },
+      {
+        "id": "KR08",
+        "row": 2,
+        "column": 4,
+        "rect": [
+          288,
+          96,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          28,
+          20,
+          74,
+          86
+        ],
+        "state": "pull",
+        "palm": [
+          32,
+          44
+        ]
+      },
+      {
+        "id": "KR09",
+        "row": 3,
+        "column": 1,
+        "rect": [
+          0,
+          192,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          72,
+          86
+        ],
+        "state": "receive",
+        "palm": [
+          46,
+          44
+        ]
+      },
+      {
+        "id": "KR10",
+        "row": 3,
+        "column": 2,
+        "rect": [
+          96,
+          192,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          70,
+          86
+        ],
+        "state": "close palm",
+        "palm": [
+          46,
+          44
+        ]
+      },
+      {
+        "id": "KR11",
+        "row": 3,
+        "column": 3,
+        "rect": [
+          192,
+          192,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          71,
+          86
+        ],
+        "state": "lower hand",
+        "palm": [
+          37,
+          57
+        ]
+      },
+      {
+        "id": "KR12",
+        "row": 3,
+        "column": 4,
+        "rect": [
+          288,
+          192,
+          96,
+          96
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "bounds_exclusive": [
+          29,
+          20,
+          67,
+          86
+        ],
+        "state": "settle",
+        "palm": [
+          36,
+          56
+        ]
+      }
+    ]
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 200
+    },
+    {
+      "frame": 3,
+      "ms": 250
+    },
+    {
+      "frame": 4,
+      "ms": 150
+    },
+    {
+      "frame": 5,
+      "ms": 200
+    },
+    {
+      "frame": 6,
+      "ms": 200
+    },
+    {
+      "frame": 7,
+      "ms": 800
+    },
+    {
+      "frame": 8,
+      "ms": 300
+    },
+    {
+      "frame": 9,
+      "ms": 250
+    },
+    {
+      "frame": 10,
+      "ms": 250
+    },
+    {
+      "frame": 11,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1200
+    }
+  ],
+  "loop": false,
+  "duration_ms": 4600,
+  "timing_assumptions": [],
+  "terminal": "effects hidden; actors ready; no persistent HP or status mutation",
+  "source_cues": [
+    {
+      "name": "cast",
+      "ms": 900
+    },
+    {
+      "name": "drain_contact",
+      "ms": 1600
+    },
+    {
+      "name": "drain_heal",
+      "ms": 2700
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3400
+    },
+    {
+      "name": "action_complete",
+      "ms": 4600
+    }
+  ],
+  "integration": "Replace actor PNG only in source PR70 package. Other atlas, renderer, effects and importer unchanged."
+}

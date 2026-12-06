@@ -43,7 +43,7 @@ No HP phases: Disc 1 chapter bosses have none (design doc, *Boss mechanics*).
 2. If this is its 4th, 8th, 12th… turn: **Put On**: 0.8× ATK and +15 Stress to the lowest HP%; it wears them and takes damage until its next turn.
 3. Otherwise: **Empty Sleeve**: 1.3× ATK and +8 Stress.
 
-It takes no damage unless the hound holds it or it is wearing someone. The hold lasts 2 of its turns, and ends early if Goku falls.
+It takes no damage unless the hound holds it or it is wearing someone. The hold lasts 2 of its turns, and ends early if Goku falls. When that invalidates Thrash, the replacement uses the current action number: Put On on 4, 8, 12 and so on, Empty Sleeve otherwise. The preview names the replacement and its targeting rule before execution; reviving Goku in time preserves the hold.
 
 ## Fairness checks
 
@@ -76,3 +76,7 @@ In band for wins and length. Afflicted is low because the empty turns go on Stre
 ## Open questions
 
 - The design doc names Kiri *and* Miren as the strikers alongside Goku and Natsu: four characters, with three active. The prototype uses Kiri, with Miren as the reserve.
+
+## 2026-12-01 release refinement
+
+[Review and measured evidence](../bestiary/reviews/2026-12-01-pelt-release-cadence.md). The live-script regression covers 54 release states plus counterplay and target retention. Final 200-run advisor/attack/random summaries are unchanged, including one existing random timeout. Baseline and generated reference regenerated unchanged. Browser acceptance remains pending.

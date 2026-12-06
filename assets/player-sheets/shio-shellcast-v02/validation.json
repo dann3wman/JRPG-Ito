@@ -1,0 +1,53 @@
+{
+  "changed_pixels": 4,
+  "unchanged_frames": [
+    "SS01",
+    "SS05",
+    "SS07",
+    "SS08"
+  ],
+  "all_other_pixels_unchanged": true,
+  "binary_alpha": true,
+  "palette_colours": 24,
+  "palette_unchanged": true,
+  "bounds_pivots_padding_unchanged": true,
+  "all_actor_cells_single_connected_component": true,
+  "ora_recomposition_exact": true,
+  "nearest_4x_exact": true,
+  "previews": {
+    "shell.before.normal.gif": {
+      "pixel_exact": true,
+      "exposures": 12,
+      "duration_ms": 4200
+    },
+    "shell.before.slow.gif": {
+      "pixel_exact": true,
+      "exposures": 12,
+      "duration_ms": 8400
+    },
+    "shell.after.normal.gif": {
+      "pixel_exact": true,
+      "exposures": 12,
+      "duration_ms": 4200
+    },
+    "shell.after.slow.gif": {
+      "pixel_exact": true,
+      "exposures": 12,
+      "duration_ms": 8400
+    }
+  },
+  "timing_and_cues_unchanged": true,
+  "motion_approved": false,
+  "engine_tested": false,
+  "sha256": {
+    "shell.after.slow.gif": "912efcc70cae8fd9be69f94fec954a38389aaf191fcccd992aa9ac8f465c4133",
+    "shio-shellcast.v02.4x.png": "e7454d34d3c5ad271f829a434d52617bf3a151c8cf3fae9342064b1b97b2ba3e",
+    "shio-shellcast.v02.png": "053293e43fea196684abb62df5c264fae6628c15dc299711c121a1f7f8eda20b",
+    "shell.before.slow.gif": "eef59c2269eb4c6977208f27880ff1b6a740beb54671f316e0ffa57f8593f511",
+    "shell.before.normal.gif": "cbfbacf4adf135bfa7b88c95e4edef196b45946571831ef454ed8035224c68ac",
+    "shio-shellcast.review-4x.png": "4f7de2f0756ebc21a35a91d80fad8c169f3421ac87cb8f09482453947f084f85",
+    "shio-shellcast.v02.ora": "8102b40569155a6f38b45bdfee81bdea2bd8729872b676a47de73f3e1a78af0a",
+    "shell.after.normal.gif": "9494a0a00c32c3791af5386a40f48c46f6cd543ea8e21b8b44483a71dcf15767",
+    "hair-breaks.before-after.png": "369f947c63ce8e0d0be20fe6117d002a7da5df1ce9b8233e05fb2f8bf21336ac"
+  }
+}

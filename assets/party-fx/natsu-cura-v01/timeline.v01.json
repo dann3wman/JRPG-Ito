@@ -1,0 +1,781 @@
+{
+  "action": "Natsu: Cura",
+  "version": 1,
+  "duration_ms": 4600,
+  "fps": 60,
+  "loop": false,
+  "terminal": "All effects and light hidden; actors return to ready. No gameplay mutation.",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      302,
+      180
+    ],
+    "target_feet": [
+      104,
+      180
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "natsu-cast": {
+      "file": "natsu-cast.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#000000",
+        "#00000B",
+        "#030101",
+        "#050302",
+        "#070504",
+        "#170F0C",
+        "#3C2521",
+        "#473A31",
+        "#510000",
+        "#594F3B",
+        "#5C3C35",
+        "#71493E",
+        "#855C4D",
+        "#907156",
+        "#A87C67",
+        "#BD8665",
+        "#BF9680",
+        "#D09B79",
+        "#D3AC93",
+        "#E2B18C",
+        "#E5C1A8",
+        "#F7D1B3",
+        "#FCF0D7",
+        "#FDFBF5"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "NR01",
+          "state": "ready",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            31,
+            14,
+            80,
+            87
+          ]
+        },
+        {
+          "id": "NR02",
+          "state": "anticipation",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            29,
+            15,
+            78,
+            87
+          ]
+        },
+        {
+          "id": "NR03",
+          "state": "prayer",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            29,
+            15,
+            78,
+            87
+          ]
+        },
+        {
+          "id": "NR04",
+          "state": "charge",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            29,
+            15,
+            77,
+            87
+          ]
+        },
+        {
+          "id": "NR05",
+          "state": "release",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            14,
+            15,
+            81,
+            87
+          ]
+        },
+        {
+          "id": "NR06",
+          "state": "follow through",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            11,
+            15,
+            84,
+            87
+          ]
+        },
+        {
+          "id": "NR07",
+          "state": "recovery",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            19,
+            15,
+            79,
+            87
+          ]
+        },
+        {
+          "id": "NR08",
+          "state": "settle",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            31,
+            14,
+            80,
+            87
+          ]
+        }
+      ]
+    },
+    "cura-hands": {
+      "file": "cura-hands.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#E8E1D8",
+        "#E2D9D1",
+        "#DFD4CB",
+        "#D7CBC0",
+        "#CFC0B4",
+        "#C4B6AC",
+        "#BEADA4",
+        "#B4A9A6",
+        "#B2A29E",
+        "#AD9795",
+        "#A49A9D",
+        "#A09092",
+        "#A18688",
+        "#908388",
+        "#88767C",
+        "#71636C"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "RL01",
+          "state": "curled fingers",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            52,
+            109,
+            88
+          ]
+        },
+        {
+          "id": "RL02",
+          "state": "unfold",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            45,
+            109,
+            98
+          ]
+        },
+        {
+          "id": "RL03",
+          "state": "cradle",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            39,
+            108,
+            99
+          ]
+        },
+        {
+          "id": "RL04",
+          "state": "enclose",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            27,
+            111,
+            101
+          ]
+        },
+        {
+          "id": "RL05",
+          "state": "healing contact",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            37,
+            110,
+            102
+          ]
+        },
+        {
+          "id": "RL06",
+          "state": "release",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            25,
+            109,
+            101
+          ]
+        },
+        {
+          "id": "RL07",
+          "state": "ribbons",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            21,
+            24,
+            107,
+            100
+          ]
+        },
+        {
+          "id": "RL08",
+          "state": "residue",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            21,
+            26,
+            106,
+            95
+          ]
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 600
+    },
+    {
+      "frame": 3,
+      "ms": 900
+    },
+    {
+      "frame": 4,
+      "ms": 400
+    },
+    {
+      "frame": 5,
+      "ms": 400
+    },
+    {
+      "frame": 6,
+      "ms": 500
+    },
+    {
+      "frame": 7,
+      "ms": 1300
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 350
+    },
+    {
+      "frame": 2,
+      "ms": 450
+    },
+    {
+      "frame": 3,
+      "ms": 500
+    },
+    {
+      "frame": 4,
+      "ms": 200
+    },
+    {
+      "frame": 5,
+      "ms": 300
+    },
+    {
+      "frame": 6,
+      "ms": 400
+    },
+    {
+      "frame": 7,
+      "ms": 400
+    }
+  ],
+  "effect_start_ms": 800,
+  "effect_hide_ms": 3700,
+  "cues": [
+    {
+      "name": "cast",
+      "ms": 800
+    },
+    {
+      "name": "cura_activation",
+      "ms": 2400
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3700
+    },
+    {
+      "name": "action_complete",
+      "ms": 4600
+    }
+  ],
+  "gameplay_events": "Visual cues only. Canon Cura heals one ally about twice Cure. One visual healing contact only; no HP calculation or dispatch, status or balance changes.",
+  "motion": {
+    "target_x_keys": [
+      [
+        0,
+        104
+      ],
+      [
+        4600,
+        104
+      ]
+    ],
+    "target_y_keys": [
+      [
+        0,
+        180
+      ],
+      [
+        2400,
+        180
+      ],
+      [
+        2650,
+        179
+      ],
+      [
+        3150,
+        180
+      ],
+      [
+        4600,
+        180
+      ]
+    ],
+    "effect_center": [
+      104,
+      140
+    ],
+    "effect_light_center": [
+      104,
+      140
+    ],
+    "effect_transforms": [
+      {
+        "start_ms": 800,
+        "end_ms": 1100,
+        "scale": [
+          0.75,
+          0.85
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_ms": 1100,
+        "end_ms": 1450,
+        "scale": [
+          0.85,
+          0.9
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_ms": 1450,
+        "end_ms": 1900,
+        "scale": [
+          0.9,
+          1
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_ms": 1900,
+        "end_ms": 2400,
+        "scale": [
+          1,
+          0.88
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_ms": 2400,
+        "end_ms": 2600,
+        "scale": [
+          0.88,
+          1
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_ms": 2600,
+        "end_ms": 2900,
+        "scale": [
+          1,
+          1.02
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      },
+      {
+        "start_ms": 2900,
+        "end_ms": 3300,
+        "scale": [
+          1,
+          0.95
+        ],
+        "rotation_deg": [
+          0,
+          -8
+        ]
+      },
+      {
+        "start_ms": 3300,
+        "end_ms": 3700,
+        "scale": [
+          0.95,
+          1
+        ],
+        "rotation_deg": [
+          0,
+          0
+        ]
+      }
+    ],
+    "runtime_transforms": "Eight new spectral hand drawings. Centre pivot64,64; hands expand then gently compress for contact, open to ribbons, rise and dissolve by fixed Bayer mask. Ally breath lift1px and settle. Eight unchanged Natsu poses. No camera shake.",
+    "light_envelope_ms": [
+      1000,
+      1900,
+      2650,
+      3500
+    ]
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear ivory-rose light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "native shadow, hands, ally, actor; healing hands above ally",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "ivory-rose activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

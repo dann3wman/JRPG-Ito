@@ -1,0 +1,12 @@
+{
+  "new_art": "doom-hourglass.generated.png; eight new drawings",
+  "reused_actor": "PR72 3f2cd85128ddac476c92a3eda163f5826850f655 corrected casting atlas",
+  "utility_and_target": "PR70 f47650e47d62ab516e2b96acccde57068fb1df2a",
+  "source_hashes": {
+    "doom-hourglass.generated.png": "8c9dec782297dfc912059211031dec03554da71d7e6c5930acf7b59f2b4f9389",
+    "kuro-cast.review72.png": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+    "creation-prompt.txt": "56ac48d086f434f3eed175583469bfb2fba54da4b4b74c4a7ac8d5ce5aa9de95"
+  },
+  "continuous_visual_review": false,
+  "engine_tested": false
+}

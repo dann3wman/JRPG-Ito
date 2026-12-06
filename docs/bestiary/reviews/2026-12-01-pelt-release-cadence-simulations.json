@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-01",
+  "encounter": "pelt",
+  "seed": 1,
+  "runs_per_policy_per_revision": 200,
+  "before_source": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "after_source": "bestiary/2026-12-01-pelt-release-cadence",
+  "before": {
+    "advisor": [
+      {
+        "key": "pelt",
+        "party": [
+          "goku",
+          "natsu",
+          "kiri"
+        ],
+        "policy": "advisor",
+        "s": {
+          "n": 200,
+          "win": 1,
+          "timeout": 0,
+          "stalled": 0,
+          "turns": 33.46,
+          "winTurns": 33.46,
+          "foeTurns": 12.24,
+          "kos": 0,
+          "afflicted": 0,
+          "inspired": 0,
+          "fled": 0,
+          "lost": 0.045,
+          "limits": 1.035,
+          "phoenix": 0,
+          "stress": 7.681666666666664,
+          "danger": 27.94,
+          "hp": 0.8712621043133162
+        }
+      }
+    ],
+    "attack": [
+      {
+        "key": "pelt",
+        "party": [
+          "goku",
+          "natsu",
+          "kiri"
+        ],
+        "policy": "attack",
+        "s": {
+          "n": 200,
+          "win": 0,
+          "timeout": 0,
+          "stalled": 0,
+          "turns": 46.97,
+          "winTurns": 0,
+          "foeTurns": 18.06,
+          "kos": 3,
+          "afflicted": 0.04,
+          "inspired": 0.01,
+          "fled": 0,
+          "lost": 0.745,
+          "limits": 0,
+          "phoenix": 0,
+          "stress": 67.80500000000002,
+          "danger": 33.06,
+          "hp": 0
+        }
+      }
+    ],
+    "random": [
+      {
+        "key": "pelt",
+        "party": [
+          "goku",
+          "natsu",
+          "kiri"
+        ],
+        "policy": "random",
+        "s": {
+          "n": 200,
+          "win": 0.825,
+          "timeout": 0.005,
+          "stalled": 0,
+          "turns": 107.32,
+          "winTurns": 105.82424242424243,
+          "foeTurns": 40.54,
+          "kos": 3.23,
+          "afflicted": 5.83,
+          "inspired": 1.955,
+          "fled": 2.21,
+          "lost": 26.425,
+          "limits": 4.455,
+          "phoenix": 2.105,
+          "stress": 116.7815537518037,
+          "danger": 99.225,
+          "hp": 0.42214310433406677
+        }
+      }
+    ]
+  },
+  "after": {
+    "advisor": [
+      {
+        "key": "pelt",
+        "party": [
+          "goku",
+          "natsu",
+          "kiri"
+        ],
+        "policy": "advisor",
+        "s": {
+          "n": 200,
+          "win": 1,
+          "timeout": 0,
+          "stalled": 0,
+          "turns": 33.46,
+          "winTurns": 33.46,
+          "foeTurns": 12.24,
+          "kos": 0,
+          "afflicted": 0,
+          "inspired": 0,
+          "fled": 0,
+          "lost": 0.045,
+          "limits": 1.035,
+          "phoenix": 0,
+          "stress": 7.681666666666664,
+          "danger": 27.94,
+          "hp": 0.8712621043133162
+        }
+      }
+    ],
+    "attack": [
+      {
+        "key": "pelt",
+        "party": [
+          "goku",
+          "natsu",
+          "kiri"
+        ],
+        "policy": "attack",
+        "s": {
+          "n": 200,
+          "win": 0,
+          "timeout": 0,
+          "stalled": 0,
+          "turns": 46.97,
+          "winTurns": 0,
+          "foeTurns": 18.06,
+          "kos": 3,
+          "afflicted": 0.04,
+          "inspired": 0.01,
+          "fled": 0,
+          "lost": 0.745,
+          "limits": 0,
+          "phoenix": 0,
+          "stress": 67.80500000000002,
+          "danger": 33.06,
+          "hp": 0
+        }
+      }
+    ],
+    "random": [
+      {
+        "key": "pelt",
+        "party": [
+          "goku",
+          "natsu",
+          "kiri"
+        ],
+        "policy": "random",
+        "s": {
+          "n": 200,
+          "win": 0.825,
+          "timeout": 0.005,
+          "stalled": 0,
+          "turns": 107.32,
+          "winTurns": 105.82424242424243,
+          "foeTurns": 40.54,
+          "kos": 3.23,
+          "afflicted": 5.83,
+          "inspired": 1.955,
+          "fled": 2.21,
+          "lost": 26.425,
+          "limits": 4.455,
+          "phoenix": 2.105,
+          "stress": 116.7815537518037,
+          "danger": 99.225,
+          "hp": 0.42214310433406677
+        }
+      }
+    ]
+  }
+}

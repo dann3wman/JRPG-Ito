@@ -1,0 +1,36 @@
+# Natsu: Regen v01 implementation brief
+
+December 4, 2026, America/New_York. Exactly one new battle action: Regen application on one ally. Built as a standalone playable draft, not a Cure re-export. Current default branch ccr-d8829a5a-ays4x1, base b5d0e9f9ac45c21b2acf28784d75fd977d35eb91. New branch battle-animation/2026-12-04-natsu-regen.
+
+## Selection and scope
+Regen is canon White magic, rank4, one ally heals5% maxHP at the start of each of their next5turns. No matching existing action file, branch or PR was found. This new activation fills a useful missing visual without changing that rule. Eight new raster effects grow a hollow living lantern around Kuro, hold, open into a renewal bud and shed husks. Natsu's full prayer-to-release-to-recovery sequence accompanies the effect. No damage, immediate heal, five-turn simulation, status or balance change.
+
+Confirmed sources: current Natsu Cure v04 sheet and actual PR81 build/README, including304 boot-pixel corrections, retained halo-rim repair, remaining head/hair issues. The corrected eight-pose sheet is reused unchanged. Kuro ready artwork is a single unchanged crop of the corrected PR72 sheet preserved in PR76. The new motif, colour choices,4600 ms timing, effect layers and recipient breath lift are proposed artistic choices implemented in this draft, not approvals or measurements from reference footage.
+
+[Package, practical preview and reproduction instructions](../../assets/party-fx/natsu-regen-v01/README.md). [Timeline and import contract](../../assets/party-fx/natsu-regen-v01/timeline.v01.json). [Validation results](../../assets/party-fx/natsu-regen-v01/validation.v01.json). Source commits/hashes are pinned in the package provenance file. Review-task files and pending PRs are not edited.
+
+## Continuity inspected
+- [Miren recovery bridge v01](https://chatgpt.com/library?file_id=libfile_6bfe860bb62c8191afed0871b6e0e0c2&account_id=personal), still a specification, not proof of exported bridge art.
+- [Halo Glance v01](https://chatgpt.com/library?file_id=libfile_ba10f229c3608191af2cf0b314dc8e73&account_id=personal) and [repository v02](natsu-halo-glance-v02-2026-11-14.md). V02 supersedes source/masks. This action does not implement the gaze study or alter those masks.
+- [Review rotation v32](https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal), actual [PR81](https://github.com/dann3wman/JRPG-Ito/pull/81) changes. Source exists, exported and technically checked, but not production-approved. PR78 Kiri review, PR79 Darkga and PR80 bestiary changes remain separate.
+- Existing Spiral Cut/Cure choreography and past exports already exist. Neither action is recommissioned. Historical Spiral Cut Library package and validation were not retrieved because no Spiral Cut dependency is used.
+
+All five supplied clips are locally available. Their action-window samples were visually inspected this run, not continuously replayed. Motion-heavy clips guide separation of preparation and recovery; apparition/pillars guide actor/effect separation; motes/convergence guide deliberate hold; party light guides legibility beneath layered healing light. No source palette or ability is copied. Menu time is excluded and duration4600 ms is authored independently.
+
+| Reference | Window seconds |
+| --- | --- |
+| [20150430_3VYVy_-wuQ](https://chatgpt.com/library?file_id=libfile_3d08908cd9608191bfd139d2d53d011c&account_id=personal) | 8–14 |
+| [20150522_vNXuejzstyQ](https://chatgpt.com/library?file_id=libfile_bde1fc1da2408191baeb0cf4de9e3547&account_id=personal) | 8–14 |
+| [20150323_9h9tSnldEE8](https://chatgpt.com/library?file_id=libfile_5ea2416c3fc08191afb807b6f13ec63b&account_id=personal) | 12–17 |
+| [20150123_OIw2mFut1No](https://chatgpt.com/library?file_id=libfile_585af039e0708191996443e0c5c5bfc0&account_id=personal) | 8–11 |
+| [20150123_0qY82e8qugk](https://chatgpt.com/library?file_id=libfile_643cd8293c4c81918fee2fa51a3decf4&account_id=personal) | 13–15.5 |
+
+## Complete creation prompt
+Create one cohesive sprite effect sheet for FINAL FANTASY: THE HUMMING CRYSTAL, Natsu's REGEN activation. Exactly eight effect drawings in a perfectly regular four-column two-row grid, equal square cells, transparent background, no text, no guides, no characters. Crisp authored 16-bit pixel art, deliberate stepped pixel clusters, fine dark teal contours, ivory and tarnished verdigris with tiny muted amber cores, restricted palette, no blurry glows or antialiasing. Each drawing centred consistently with generous transparent padding. This is a quiet uncanny regenerative spell: an anatomical seed grows a ribbed ivory botanical lantern around an ally, opens to release a living renewal bud, then sheds empty husks. Read left to right. 1: small closed ivory seed with two hooked leaves; 2: seed splits and two curved shoots curl upwards; 3: tall open ribbed oval lantern of six curved ivory shoots, transparent hollow centre for ally silhouette, delicate vein details and small leaves; 4: same lantern at full size with tips meeting overhead, hollow centre still clear; 5: lantern opens gracefully outward into two sweeping curved fronds and a luminous seed centred between them, largest and brightest activation drawing; 6: two spiralling bands of small ivory leaves rising around a central bud, airy transparent negative space; 7: loosened broken fronds and seed husks drifting upward; 8: sparse recognisable leaf husks settling and dissolving. Visually substantial authored shapes, coherent material and morphology, controlled asymmetry, elegant unsettling growth, no generic starbursts, no weapon, no explosive attack. Rows must each contain exactly four separate drawings with zero overlap. The full lantern should occupy about 75 percent of its cell height, seed occupies 20 percent. Native-look pixels intended for later nearest-neighbour downsampling and 4x preview.
+
+## Implemented output contract
+Natsu384x192,4x2 cells96square, pivot48,87; new effect512x256,4x2 cells128square, pivot64,106; zero gutters/margins. Native scene384x216,4x1536x864nearest. Natsu feet302,180; ally104,180. Binary-alpha pixel layers,24-colour actor/16-colour effect, native-grid transforms. Independent768x432continuous-alpha light uses linear2x, source-over behind and screen at activation. Full layer order, safe bounds, rectangles, authored holds, runtime transforms and cues are machine-readable in timelineJSON and explained in README.
+
+Eight unique effect drawings and eight reused actor exposures; ready and settle share pixels. Effects start900, activation2400, clear3600, end4600 ms. One-shot gameplay; no immediate heal. Source PNGs, layered OpenRaster, native/4x atlases, labelled review, renderer/player code, timeline, self-contained HTML, MP4/APNG/GIF, separate pixel/light samples and actual validation included. Aseprite absent; ORA is the explicitly named editable alternative.
+
+Incomplete visual-review draft: live normal/half-speed inspection and engine testing remain unavailable. No artistic approval, smoothness pass or post-playback correction is claimed. Reopen/decode/logic checks and sampled light/dark stills do not replace those gates.

@@ -65,9 +65,10 @@ Hooks for fights that bend the usual rules. Each is optional; the Disc 1 chapter
 | `onPartyAct(e, u, act, target)` | Runs after every party command | Well-Rested (Lullaby puts copies to sleep) |
 | `onLand(e, u)` | Runs when an airborne ally lands | Lake Hen (the splash) |
 | `holds(e, u)` + `holdText(e, u)` | While `holds` is true, that ally's turns are spent, with `holdText` in the log | Pelt (Goku on the leash) |
+| `planOnPhase(e)` | Optional free phase-entry planner after the action counter increments. Use `planNext(e, e.count)` for current-turn cadence; ordinary `planNext(e)` defaults to `e.count + 1` | Engine, Whisperer |
 | `afterTurn(e)` | Runs after its action, before it plans the next. Use it for "for N of its turns" counters | Pelt hold, Lamp Hollow dark |
 | `hpOf(e)` | `{hp, max, text}` to show instead of its own HP | Well-Rested (the original's HP on every body), Dead Wolf, Grey Hound |
-| `planName(e)`, `planText(e)` | Override what the turn order and the card call its next action, when the action is decided live | Your Own Tracks |
+| `planName(e)`, `planText(e)` | Override the next-action display; return `null` to retain the normal stored-plan preview. Never roll RNG or mutate state in a preview | Your Own Tracks, Orlen, Engine and Pelt warnings |
 | `guestTurn(e, u)` | Drives the encounter's guest (below) on the guest's turns | Grey Hound |
 | `hint` | The Scan hint (a string). Disc 2 and later bosses need one | Every Disc 2 boss |
 | `noTurn` | `true`: it never takes a turn of its own (another foe acts for it) | Mirens' copies, Sleepers |
@@ -79,6 +80,8 @@ Hooks for fights that bend the usual rules. Each is optional; the Disc 1 chapter
 An enemy skill can inflict a status with `inflict(t, 'Silence' | 'Paralyze' | 'Confuse', turns, chancePercent)`. A whispered ally (`u.whisper = {text, …}`) gets a menu of Obey or Swap; a grabbed ally (`u.grabbed`) leaves the turn order. The Helper and the simulator can Swap with the command `{kind:'swap', id}`.
 
 A sleeping foe (`e.sleep > 0`) skips its turns and the turn order says so. A skill can set `rankOf(e)` to choose its Delay when it acts.
+
+`planNext(e)` selects action `e.count + 1`. To replace an invalid plan after execution has incremented the count, pass the current action explicitly, `planNext(e, e.count)`, as Pelt does on hound release. Preserve valid stored plans and targets.
 
 A **rule** is `{ label, phase?, when?(e, n), chance?, chanceText?, roll?, rollText?, skill?, target?, react? }`:
 

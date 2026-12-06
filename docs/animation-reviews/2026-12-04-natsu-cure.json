@@ -1,0 +1,133 @@
+{
+  "review_id": "2026-12-04-natsu-cure",
+  "date": "2026-12-04",
+  "character": "Natsu",
+  "action": "Cure",
+  "selected_sheet_count": 1,
+  "status": "boot_pixels_corrected_live_playback_and_artistic_review_incomplete",
+  "selection_reason": "Natsu last reviewed November14; least-recently reviewed eligible named character with known boot-volume defect. Open PRs through80 checked, no pending duplicate Natsu review.",
+  "source": {
+    "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+    "default_branch": "ccr-d8829a5a-ays4x1",
+    "path": "assets/player-sheets/natsu-cure-v03/natsu.cure.v03.png",
+    "version": "8pose_v03",
+    "sha256": "969be514f6825a6e36a927843f6fc9dc93f7ee9715acc4dd871afe4b0e26ca6b",
+    "library_id": "libfile_fde3_f-b1660d077ef48191a29a3a09dc9d0fcf_5857d73f1cec8191b4bdff001e4a3037",
+    "library_parity": "Fresh download byte-identical; no source conflict."
+  },
+  "sequences_inspected": [
+    "Cure: idle,anticipation,prayer,charge,release,follow-through,recovery,settle. All8 before/after poses and enlarged boot boundaries inspected as stills."
+  ],
+  "defects": [
+    "Planted boot soles widen and their highlight pixels vary across active casting poses."
+  ],
+  "changes": [
+    "304 pixels in frames1-6: copy canonical idle boot patches(34,83,47,87) and(54,83,66,87).",
+    "Outside-patch pixels, geometry, timing, palette, alpha, endpoints and prior corrections unchanged."
+  ],
+  "validation": {
+    "source_sha256": "969be514f6825a6e36a927843f6fc9dc93f7ee9715acc4dd871afe4b0e26ca6b",
+    "output_sha256": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "changed_pixels_per_frame": [
+      0,
+      53,
+      42,
+      52,
+      46,
+      57,
+      54,
+      0
+    ],
+    "total_changed_pixels": 304,
+    "outside_boot_boxes_identical": true,
+    "unchanged_frames": [
+      0,
+      7
+    ],
+    "palette_unchanged": true,
+    "opaque_palette_colors": 24,
+    "binary_alpha": true,
+    "frame_bounds": [
+      [
+        31,
+        14,
+        80,
+        87
+      ],
+      [
+        29,
+        15,
+        78,
+        87
+      ],
+      [
+        29,
+        15,
+        78,
+        87
+      ],
+      [
+        29,
+        15,
+        77,
+        87
+      ],
+      [
+        14,
+        15,
+        81,
+        87
+      ],
+      [
+        11,
+        15,
+        84,
+        87
+      ],
+      [
+        19,
+        15,
+        79,
+        87
+      ],
+      [
+        31,
+        14,
+        80,
+        87
+      ]
+    ],
+    "bounds_unchanged": true,
+    "all_boot_patches_identical": true,
+    "endpoint_identical": true,
+    "decoded_gifs_pixel_exact": true,
+    "normal_duration_ms": 1620,
+    "slow_duration_ms": 3240,
+    "live_playback_inspected": false,
+    "engine_tested": false,
+    "production_pass": false
+  },
+  "repository_checks": "tools/check.sh passed:22 rigs,88 clips,5368 sampled poses,6 battle rigs,authoring checks,all-encounter battle smoke. Existing2 drift warnings already documented; unrelated attachment art advisories remain.",
+  "remaining_issues": [
+    "Live playback unavailable in active environment; prior cloud player connection refusal/URL-policy denial not retried. GIF decode checks are not live visual inspection.",
+    "No reference-video rhythm comparison. Head/hair volume drift, upper-boot contour variation and quantized shading need artistic cleanup.",
+    "Standalone study not installed into54-frame engine contract; engine compatibility and target-contact synchronization unverified."
+  ],
+  "outputs": {
+    "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-aaab1f88f6588191a8a97c96c169cadd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-439148078f4c81919ba4ebd7920559a8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.before-after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-ef2dbc3eec2881918307cc532c3e99f3_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.before-after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-f163e13ad9ec81919cd31be905bd58b3_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-47d2579e343c8191a0e50d6e7cd50de1_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.labeled.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-14e168df1024819186dd9ed51e3b0f8a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-a69bec65b18c81919aed8411d4f857d7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-c6d3ee2911708191900be2a52440a24c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.review-4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-72801563da888191bf1141f1cb79c18c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "natsu.cure.v04.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-360d4ed81004819180264205d5168119_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-7b2b3fc535408191b2c248100d4cca57_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "branch": "animation-review/2026-12-04-natsu-cure",
+  "publication_status": "Draft required. Final commit SHA and PR URL recorded in persistent Library rotation after publication.",
+  "persistent_rotation_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+  "next_selection": "Rotate to next eligible character; do not repeat this boot-pixel repair or count this partial review as a pass."
+}
