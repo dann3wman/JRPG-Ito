@@ -1,0 +1,90 @@
+{
+  "purpose": "PR53 cadence plus PR59 hiding-count integration, 200 seeded battles per policy",
+  "seed": 1,
+  "results": [
+    {
+      "key": "whisperer",
+      "party": [
+        "kiri",
+        "natsu",
+        "hisui"
+      ],
+      "policy": "advisor",
+      "s": {
+        "n": 200,
+        "win": 0.98,
+        "timeout": 0.02,
+        "stalled": 0,
+        "turns": 69.835,
+        "winTurns": 65.11734693877551,
+        "foeTurns": 16.925,
+        "kos": 0,
+        "afflicted": 0.25,
+        "inspired": 0.07,
+        "fled": 0.21,
+        "lost": 4.315,
+        "limits": 0.02,
+        "phoenix": 0,
+        "stress": 27.065416666666682,
+        "danger": 49.395,
+        "hp": 0.9856313743060308
+      }
+    },
+    {
+      "key": "whisperer",
+      "party": [
+        "kiri",
+        "natsu",
+        "hisui"
+      ],
+      "policy": "attack",
+      "s": {
+        "n": 200,
+        "win": 0.055,
+        "timeout": 0.925,
+        "stalled": 0,
+        "turns": 290.27,
+        "winTurns": 127.27272727272727,
+        "foeTurns": 178.38,
+        "kos": 0.21,
+        "afflicted": 8.635,
+        "inspired": 2.96,
+        "fled": 9.82,
+        "lost": 127.67,
+        "limits": 0,
+        "phoenix": 0,
+        "stress": 191.45838167388172,
+        "danger": 98.06,
+        "hp": 0.4139405540283488
+      }
+    },
+    {
+      "key": "whisperer",
+      "party": [
+        "kiri",
+        "natsu",
+        "hisui"
+      ],
+      "policy": "random",
+      "s": {
+        "n": 200,
+        "win": 0.035,
+        "timeout": 0.895,
+        "stalled": 0,
+        "turns": 288.96,
+        "winTurns": 148.28571428571428,
+        "foeTurns": 193.03,
+        "kos": 0.745,
+        "afflicted": 9.045,
+        "inspired": 2.815,
+        "fled": 10.155,
+        "lost": 158.97,
+        "limits": 7.045,
+        "phoenix": 0.56,
+        "stress": 192.06256060606077,
+        "danger": 99.98,
+        "hp": 0.3056262341536796
+      }
+    }
+  ]
+}

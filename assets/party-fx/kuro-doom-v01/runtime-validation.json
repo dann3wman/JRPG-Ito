@@ -1,0 +1,11 @@
+{
+  "integer_states": 4601,
+  "event_count": 4,
+  "activation_count": 1,
+  "replay_reset": true,
+  "seek_no_events": true,
+  "pause": true,
+  "half_speed_logic": true,
+  "terminal_seal_held": true,
+  "live_browser_controls": false
+}

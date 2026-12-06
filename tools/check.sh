@@ -13,6 +13,21 @@ node tools/data-check/check.js --quiet
 echo "== bestiary behaviour"
 node tools/bestiary-check/tongue-rescue.js
 node tools/bestiary-check/tongue-grab-count.js
+node tools/bestiary-check/widow-pacing.js
+node tools/bestiary-check/tongue-swallow.js
+node tools/bestiary-check/orlen-phase.js
+node tools/bestiary-check/ruri-jealousy.js
+node tools/bestiary-check/engine-phase.js
+node tools/bestiary-check/congregation-split.js
+node tools/bestiary-check/engine-cadence.js
+node tools/bestiary-check/whisperer-cadence.js
+node tools/bestiary-check/taste-phase-warning.js
+node tools/bestiary-check/whisperer-hiding.js
+node tools/bestiary-check/facethief-warning.js
+node tools/bestiary-check/mirens-preview.js
+node tools/bestiary-check/abbot-warning.js
+node tools/bestiary-check/abbot-reopening.js
+node tools/bestiary-check/pelt-release.js
 
 echo "== game data reference"
 node tools/data-export/export.js --check

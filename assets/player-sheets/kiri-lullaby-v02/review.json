@@ -1,0 +1,167 @@
+{
+  "review_id": "2026-12-02-kiri-lullaby",
+  "date": "2026-12-02",
+  "character": "Kiri Haldane",
+  "action": "Lullaby",
+  "status": "registration_corrected_live_playback_and_artistic_review_incomplete",
+  "selected_sheet_count": 1,
+  "selection_reason": "Least recently reviewed named character (November13), unreviewed standalone Lullaby actor package; recent Kuro and Miren pending work preserved.",
+  "source": {
+    "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+    "default_branch": "ccr-d8829a5a-ays4x1",
+    "path": "assets/party-fx/kiri-lullaby-v01/actors.png",
+    "sha256": "23b0166a9ff584d1d4d3c2e8191c6b379526479668c9a65800d2507596c0eb04",
+    "library_id": "libfile_77e2101aeb808191a29c506409cb509e",
+    "library_sha256": "368c1829ae640e49723dc2e168c00f8d518af79fa50bd0fcf1e550c13147a270",
+    "library_parity": "Freshly downloaded full Kiri sheet cells0,27,28,29 exactly match all selected actor cells in decoded RGBA; separate Library Lullaby package unresolved."
+  },
+  "sequences_inspected": [
+    "Lullaby: idle1,limit1,limit2,limit3,limit2,limit1,idle1; all four keys inspected as stills"
+  ],
+  "defects": [
+    "Stationary hum cels displaced left with no step; boot-span centres48.5,40,36.5,38.5px."
+  ],
+  "changes": [
+    "Translate limit1 +8px, limit2 +12px, limit3 +10px horizontally; resulting centres48.5,48,48.5,48.5px. Idle1 unchanged.",
+    "No visible pixel, palette, scale, frame count, geometry, pivot or timing changes beyond integer registration."
+  ],
+  "validation": {
+    "source_sha256": "23b0166a9ff584d1d4d3c2e8191c6b379526479668c9a65800d2507596c0eb04",
+    "output_sha256": "3dc01f1d4b48e6b48c5d546a0f90c52a9565533827d53713f952f8dfe0cac7e7",
+    "layout_unchanged": true,
+    "frames": [
+      {
+        "id": "idle1",
+        "dx": 0,
+        "bounds": [
+          23,
+          32,
+          74,
+          88
+        ],
+        "visible_pixels": 1570,
+        "opaque_colors": 1505,
+        "all_visible_pixels_preserved": true,
+        "clipping": false
+      },
+      {
+        "id": "limit1",
+        "dx": 8,
+        "bounds": [
+          32,
+          23,
+          81,
+          88
+        ],
+        "visible_pixels": 1733,
+        "opaque_colors": 1640,
+        "all_visible_pixels_preserved": true,
+        "clipping": false
+      },
+      {
+        "id": "limit2",
+        "dx": 12,
+        "bounds": [
+          35,
+          22,
+          81,
+          88
+        ],
+        "visible_pixels": 1699,
+        "opaque_colors": 1587,
+        "all_visible_pixels_preserved": true,
+        "clipping": false
+      },
+      {
+        "id": "limit3",
+        "dx": 10,
+        "bounds": [
+          34,
+          21,
+          82,
+          88
+        ],
+        "visible_pixels": 1745,
+        "opaque_colors": 1662,
+        "all_visible_pixels_preserved": true,
+        "clipping": false
+      }
+    ],
+    "previews": {
+      "before.normal.apng": {
+        "duration_ms": 3200,
+        "decoded_pixels_exact": true,
+        "decoded_delays_exact": true,
+        "diagnostic_repeat": true
+      },
+      "before.slow.apng": {
+        "duration_ms": 6400,
+        "decoded_pixels_exact": true,
+        "decoded_delays_exact": true,
+        "diagnostic_repeat": true
+      },
+      "after.normal.apng": {
+        "duration_ms": 3200,
+        "decoded_pixels_exact": true,
+        "decoded_delays_exact": true,
+        "diagnostic_repeat": true
+      },
+      "after.slow.apng": {
+        "duration_ms": 6400,
+        "decoded_pixels_exact": true,
+        "decoded_delays_exact": true,
+        "diagnostic_repeat": true
+      }
+    },
+    "live_playback_inspected": false,
+    "artistic_approval": false,
+    "engine_tested": false,
+    "exact_nearest_4x": true,
+    "sole_centres_before": [
+      48.5,
+      40,
+      36.5,
+      38.5
+    ],
+    "sole_centres_after": [
+      48.5,
+      48,
+      48.5,
+      48.5
+    ],
+    "max_sole_centre_deviation_before_px": 12,
+    "max_sole_centre_deviation_after_px": 0.5,
+    "padding_minimum_px": 8,
+    "source_style_limitation": "5994 opaque colours and baked shaded/antialiased clusters retained; not strict 20-colour FFVI production art.",
+    "playback_blocker": "Cloud browser returned ERR_CONNECTION_REFUSED for local player; failed-page inspection denied by URL policy. No live playback verification.",
+    "source_opaque_colors": 5994,
+    "output_opaque_colors": 5994
+  },
+  "repository_checks": "tools/check.sh passed; existing2 drift warnings and unrelated creature art advisories.",
+  "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12\u201315.5s; not live playback or measured rhythm.",
+  "remaining_issues": [
+    "Live before/after playback unavailable: cloud player ERR_CONNECTION_REFUSED, failed-page observation denied by URL policy.",
+    "5994-colour source shading and head/hair/hand/boot volume drift remain; no professional-animation pass.",
+    "Sword-stowing/recovery transition lacks a drawn bridge; intentional humming holds retained.",
+    "Original action thread roots require per-pose reattachment before full-action integration. Engine compatibility untested."
+  ],
+  "outputs": {
+    "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-9a6e2b37e2e081919c1b04efa86b6807_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "after.normal.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-ac1df89fc2dc8191bb5b7a1ac1b256f9_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "after.slow.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-5fbc7d8f97888191b5ce85f67c33431d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "before.normal.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-25ec957d9d0081919ddd63887a7eb6b1_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "before.slow.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-8ee7bd549ba481919151d8c29e210908_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-6704f99a13d081919fa324ea8d033c12_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "kiri-lullaby.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-6e7df6ca44dc81919019e358a02ef653_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "kiri-lullaby.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-0d4875f6c06c819187ed2ac136e97357_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "playback.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-262f51bd657c8191bec9994765354472_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "registration-review.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-1a8e7c2d9bf4819186cad698ecc3385c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "repository-check.txt": "https://chatgpt.com/library?file_id=libfile_fde3_f-654f083297c88191b8aaeeadf3e11825_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timing.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-57c476f856d48191a776d6c3975dd24d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-27ee805ed2f0819184a7c2c0b0267abd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "branch": "animation-review/2026-12-02-kiri-lullaby",
+  "commit_sha": null,
+  "pr_url": null,
+  "publication_status": "Prepared; final publication identifiers recorded in persistent rotation after success."
+}

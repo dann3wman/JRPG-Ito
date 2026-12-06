@@ -1,0 +1,12 @@
+{
+  "base": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "source_commit": "28a2c94d039ddc49e2afb37f63269827f01816de",
+  "natsu_review_commit": "fedc673a2ba486f8a6c210b3504b552502fc9f53",
+  "new_effect_drawings": 8,
+  "source_hashes": {
+    "source/cura-hands.generated.png": "11869c07608feb689c33dbd4aadfcadd70ed87f1f88a1ad9ff8a563206885782",
+    "source/creation-prompt.txt": "3f5a213d3a8644ac96355b1191e12681aac5cc3b15b702d451c0c3ca5b68f944",
+    "source/natsu-cast.review81.png": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+    "kuro-ally.v01.png": "7460ab84c2ef1f42d81bf08459207401d633f8729fdaa533c941a9eb39a3aa46"
+  }
+}

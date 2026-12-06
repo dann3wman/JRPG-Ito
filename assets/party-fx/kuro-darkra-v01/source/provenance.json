@@ -1,0 +1,24 @@
+{
+  "new_generated_source": {
+    "file": "darkra-glass.generated.png",
+    "dimensions": [
+      1774,
+      887
+    ],
+    "method": "built-in image generation",
+    "prompt": "creation-prompt.txt",
+    "date": "2026-12-02"
+  },
+  "reused_actor": {
+    "file": "kuro-cast.review72.png",
+    "review_pr": 72,
+    "review_commit": "3f2cd85128ddac476c92a3eda163f5826850f655",
+    "retrieval_pr": 73,
+    "sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2"
+  },
+  "target": "Reused secondary context training target, not approved enemy art",
+  "live_review": {
+    "completed": false,
+    "reason": "Cloud browser could not reach local player (ERR_CONNECTION_REFUSED); failed-page observation denied by browser URL policy; native computer APIs disabled."
+  }
+}

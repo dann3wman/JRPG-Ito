@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-06",
+  "repository": "dann3wman/JRPG-Ito",
+  "default_branch": "ccr-d8829a5a-ays4x1",
+  "base_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "purpose": "User-authorized integration of all 59 pending PRs",
+  "original_head_checks": "All 59 GitHub check runs succeeded; no submitted reviews; all heads rechecked unchanged before publication",
+  "original_prs": [
+    {
+      "number": 29,
+      "title": "Shorten Tide-Widow fight and sharpen phase-two Lullaby",
+      "head": "bestiary/2026-11-16-widow-pacing",
+      "head_sha": "8f7682e409ccb821117a48cf69898be06e33bfed",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 30,
+      "title": "Tetsugi Chakra: reconcile source and document incomplete motion review",
+      "head": "animation-review/2026-11-16-tetsugi-chakra",
+      "head_sha": "0d4d962fcdc2d94b6a6f7adfb5b124886940386a",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 31,
+      "title": "Add Kugai Provoke battle-action draft with new generated art",
+      "head": "battle-animation/2026-11-17-kugai-provoke",
+      "head_sha": "f5908e1639759fb94df71d8dafda710afc2f0c4f",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 32,
+      "title": "Align The Well-Rested lore with its Lullaby reveal",
+      "head": "bestiary/2026-11-17-well-rested-lore",
+      "head_sha": "23b8247bf8d38965ef0a726931707586005ed8b9",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": false
+    },
+    {
+      "number": 33,
+      "title": "Kugai Provoke: remove detached boot pixels during impact and rebound",
+      "head": "animation-review/2026-11-18-kugai-provoke-fringe",
+      "head_sha": "46658c555aef8547da6333ac93bfcd16945ffc85",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 34,
+      "title": "Add Hisui Blood Strike playable action draft",
+      "head": "battle-animation/2026-11-18-hisui-blood-strike",
+      "head_sha": "3b4de70765373e63560d9d591617ba968de46dcb",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 35,
+      "title": "Show the Tongue's swallow-turn Grab before execution",
+      "head": "bestiary/2026-11-18-tongue-swallow-warning",
+      "head_sha": "75795e55a915aafce48f38ff181b5a1e05bb3cff",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 36,
+      "title": "Hisui Blood Strike: add partial frame and playback review",
+      "head": "animation-review/2026-11-19-hisui-blood-strike",
+      "head_sha": "78719921a112c2b1614e8c5bea406280108b19d0",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 37,
+      "title": "Add Ren Fire playable battle-action draft",
+      "head": "battle-animation/2026-11-19-ren-fire",
+      "head_sha": "258b2bb256ae3fcbbdc06868c3ce33487e124396",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 38,
+      "title": "Warn before Orlen changes his planned action at half HP",
+      "head": "bestiary/2026-11-19-orlen-phase-warning",
+      "head_sha": "89d7e70b2130cbddfb74ad231eebc61c7d3de22e",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 39,
+      "title": "Ren Fire: add partial frame and playback review, no sprite edits",
+      "head": "animation-review/2026-11-20-ren-fire",
+      "head_sha": "6c6d48291775205202e3294fa14b1c91d89e010d",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 40,
+      "title": "Add Fuyori Acid playable battle-action draft",
+      "head": "battle-animation/2026-11-20-fuyori-acid",
+      "head_sha": "e27f658ecbb5555f47c0fc89714eeb64a99fafd1",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 41,
+      "title": "Reveal Ruri's party attack when copy losses invalidate Jealousy",
+      "head": "bestiary/2026-11-20-ruri-jealousy-warning",
+      "head_sha": "53ff7bb7fbef678e11e27f5183603bc9f830d745",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 42,
+      "title": "Fuyori Acid: remove detached ground fragments from recovery frames",
+      "head": "animation-review/2026-11-20-fuyori-acid",
+      "head_sha": "2823963e6540baaf3ffb710231725fa6c05cb48a",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 43,
+      "title": "Add Shio Blink battle-action animation draft",
+      "head": "battle-animation/2026-11-21-shio-blink",
+      "head_sha": "b0fffb3e56143d9cf337c652790280662cc57af5",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 44,
+      "title": "Warn before the Resonance Engine replaces its planned attack",
+      "head": "bestiary/2026-11-21-engine-phase-warning",
+      "head_sha": "cbabb2a28f298a0f1a7a1ac5993186b180adc9fe",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 45,
+      "title": "Shio Blink: stabilize planted boot soles during casting",
+      "head": "animation-review/2026-11-21-shio-blink",
+      "head_sha": "8b187eb8e6a39ea4177a20b77669e2d8252b1d98",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 46,
+      "title": "Add Hisui Water battle-action animation draft",
+      "head": "battle-animation/2026-11-22-hisui-water",
+      "head_sha": "b6ebeee6f0bf0d2cf8eb08490c5c53b444587649",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 47,
+      "title": "Warn before the Congregation split replaces its planned attack",
+      "head": "bestiary/2026-11-22-congregation-split-warning",
+      "head_sha": "64ae716096af3892a939bcaa6d6ebc4483ba6495",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 48,
+      "title": "Hisui Water: stabilize planted boot contours and remove stray settling pixel",
+      "head": "animation-review/2026-11-22-hisui-water",
+      "head_sha": "ea13ff45e34446e98ea31f02284167f06c50e663",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 49,
+      "title": "Build Sayo Silence with new raster art and playable draft",
+      "head": "battle-animation/2026-11-23-sayo-silence",
+      "head_sha": "7b53d172e72c896fd2d1a85132664a4c30500a06",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 50,
+      "title": "Keep Engine Resonance on its three-turn cadence",
+      "head": "bestiary/2026-11-23-engine-resonance-cadence",
+      "head_sha": "17ff9a5ed29734bc2ffab5006ef0a25cf58fe23d",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 51,
+      "title": "Sayo Silence: add hand-return beat before hush (draft timing review)",
+      "head": "animation-review/2026-11-24-sayo-silence",
+      "head_sha": "5105817ff32526e42c07e365e76db3c49e80b344",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 52,
+      "title": "Add Goku Quake battle action with generated art and playable draft",
+      "head": "battle-animation/2026-11-24-goku-quake",
+      "head_sha": "465f560628aa3a0d32a339bb3d18bddcf144826c",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 53,
+      "title": "Keep Whisperer Read Aloud on its documented cadence",
+      "head": "bestiary/2026-11-24-whisperer-cadence",
+      "head_sha": "9089f0d34e794ef933a8bbc86c9e238df07911f4",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 54,
+      "title": "Goku Quake: record actor playback and unresolved shape continuity",
+      "head": "animation-review/2026-11-24-goku-quake",
+      "head_sha": "dfadf7b183f72d5cedad1eee802c003a5d0b6aa0",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 55,
+      "title": "Add Ren Delay Shot with new action art and playable draft",
+      "head": "battle-animation/2026-11-25-ren-delay-shot",
+      "head_sha": "cdac700d3ab33e464abe08e51ab089312cfcc61b",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 56,
+      "title": "Warn before Taste of Ostrel changes its planned action",
+      "head": "bestiary/2026-11-25-taste-phase-warning",
+      "head_sha": "667c4543f8bbd9c1a07235516452f907dfc01ca7",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 57,
+      "title": "Ren Delay Shot: anchor muzzle flash to recoil barrel",
+      "head": "animation-review/2026-11-26-ren-delay-shot",
+      "head_sha": "67be348e6cb68a60f0f1a5231444035c2f64a073",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 58,
+      "title": "Build Kugai Protect self-cast animation with new art and playable exports",
+      "head": "battle-animation/2026-11-26-kugai-protect",
+      "head_sha": "b91a11056c8456316e39fe9d554c5650810db9e5",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 59,
+      "title": "Fix The Whisperer's hiding count on the half-health turn",
+      "head": "bestiary/2026-11-26-whisperer-hiding-count",
+      "head_sha": "816f9bca41f66d07b5c0a9ea8b0e354b3b20b36e",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 60,
+      "title": "Fix Kugai Protect KP06 detached cape pixels",
+      "head": "animation-review/2026-11-27-kugai-protect",
+      "head_sha": "3f9e6cfa46b0a900c71fa7ee74b496d8c7756b4f",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 61,
+      "title": "Build Fuyori Mix with new vial-handling art and playable exports",
+      "head": "battle-animation/2026-11-27-fuyori-mix",
+      "head_sha": "b3b1a47c6f77e6386100dc9a79f19001d6b1e9e0",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 62,
+      "title": "Reveal The Face Thief's phase-entry target change",
+      "head": "bestiary/2026-11-27-facethief-target-warning",
+      "head_sha": "01d5d693c09db3bd1112a9ebc52890194895f3c2",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 63,
+      "title": "Fuyori Mix: record playback and unresolved vial continuity",
+      "head": "animation-review/2026-11-28-fuyori-mix",
+      "head_sha": "a790edba92677fb47bf66d92ae5cf1063ae7efd3",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 64,
+      "title": "Build Shio Shell with new casting art and playable exports",
+      "head": "battle-animation/2026-11-28-shio-shell",
+      "head_sha": "11ffd750e67021a75507326cd2fcb597d1855253",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 65,
+      "title": "Show the Mirens' Jump before phase-entry execution",
+      "head": "bestiary/2026-11-28-mirens-jump-preview",
+      "head_sha": "a287f874c383559c974ec4da68805e93b4277cfe",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 66,
+      "title": "Shio Shell: reconnect four broken hair contours",
+      "head": "animation-review/2026-11-28-shio-shell",
+      "head_sha": "84ffa6ca0217e9a4108b1f4f830349d6f174e99e",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 67,
+      "title": "Build Sayo Haste with new singing art and articulated pendulums",
+      "head": "battle-animation/2026-11-29-sayo-haste",
+      "head_sha": "4858245dab205622f4e796f79faccd1b453a0fc6",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 68,
+      "title": "Warn before the Abbot's phase change replaces its action",
+      "head": "bestiary/2026-11-29-abbot-phase-warning",
+      "head_sha": "b6900dc5e5dea59c1e6ffa865eb85c02b5dfcfbb",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 69,
+      "title": "Sayo Haste: record frame review and unresolved fork continuity",
+      "head": "animation-review/2026-11-29-sayo-haste",
+      "head_sha": "fa5132eae40818cdc8bb159ca901e88039a360e4",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 70,
+      "title": "Build Kuro Drain v01 battle-action animation draft",
+      "head": "battle-animation/2026-11-30-kuro-drain",
+      "head_sha": "f47650e47d62ab516e2b96acccde57068fb1df2a",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 71,
+      "title": "Count the Abbot's phase-entry action toward coffin reopening",
+      "head": "bestiary/2026-11-30-abbot-reopening-count",
+      "head_sha": "98ea7ee8a88949b211aadc80fbe317c7e887c7c8",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 72,
+      "title": "Kuro Drain: remove detached sleeve pixel in KR04",
+      "head": "animation-review/2026-12-01-kuro-drain",
+      "head_sha": "3f2cd85128ddac476c92a3eda163f5826850f655",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 73,
+      "title": "Build Kuro Doom activation animation draft",
+      "head": "battle-animation/2026-12-01-kuro-doom",
+      "head_sha": "bc5d5176f63b3e36788db7e7f94652e49457d20d",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 74,
+      "title": "Keep the Pelt's Put On cadence when its hound hold breaks",
+      "head": "bestiary/2026-12-01-pelt-release-cadence",
+      "head_sha": "84aaa6e209d366f225eddebf95cf0214a5cc43d4",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 75,
+      "title": "Miren Jump: document unresolved recoil-to-hover transition",
+      "head": "animation-review/2026-12-01-miren-jump",
+      "head_sha": "8bf136c4291b22916626cb30afd3f23a8373fb8f",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 76,
+      "title": "Add Kuro Darkra battle-action draft with new black-glass FX",
+      "head": "battle-animation/2026-12-02-kuro-darkra",
+      "head_sha": "650fef368d36072976abf4b445cbd9534bba34d2",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 77,
+      "title": "Record bestiary audit with no new justified refinement",
+      "head": "bestiary/2026-12-02-bestiary-audit",
+      "head_sha": "55ee15f18209af786bb87f42d52e4171b3638c71",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 78,
+      "title": "Kiri Lullaby: stabilize planted humming poses",
+      "head": "animation-review/2026-12-02-kiri-lullaby",
+      "head_sha": "ab41143482b6f4ecf551afaa3571d65bea12bfc2",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 79,
+      "title": "Build Kuro Darkga apparition and three-target pillar animation draft",
+      "head": "battle-animation/2026-12-03-kuro-darkga",
+      "head_sha": "214a977c3e4f031fe9c31fa2663b703c9c0de2ef",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 80,
+      "title": "Correct Archbishop Orlen's Lament target description",
+      "head": "bestiary/2026-12-03-orlen-lament-description",
+      "head_sha": "cf8ac9c1bdff8754828b7592042f45e92b937728",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 81,
+      "title": "Natsu Cure: stabilize planted boot soles and highlights",
+      "head": "animation-review/2026-12-04-natsu-cure",
+      "head_sha": "fedc673a2ba486f8a6c210b3504b552502fc9f53",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 82,
+      "title": "Build Natsu Regen v01 battle action with new living-lantern effects",
+      "head": "battle-animation/2026-12-04-natsu-regen",
+      "head_sha": "28a2c94d039ddc49e2afb37f63269827f01816de",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 83,
+      "title": "Record December 4 bestiary audit; preserve outstanding refinements",
+      "head": "bestiary/2026-12-04-bestiary-audit",
+      "head_sha": "39bc5ffbd193478e2786c89d3d436e52cca47205",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 84,
+      "title": "Build Natsu Arise v01 revival battle-action draft",
+      "head": "battle-animation/2026-12-05-natsu-arise",
+      "head_sha": "bf1dcc2c3d3cb408e56f7ad30708c787e55ef45b",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 85,
+      "title": "Record December 5 bestiary audit and preserve outstanding work",
+      "head": "bestiary/2026-12-05-bestiary-audit",
+      "head_sha": "15466e8bc38a711c758ef89df2553eaa2fc54a7e",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 86,
+      "title": "Build Natsu Cura v01 battle action with playable preview",
+      "head": "battle-animation/2026-12-06-natsu-cura",
+      "head_sha": "d1438e09e9e1fa6f6f992d013c17b4ae7faec94f",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    },
+    {
+      "number": 87,
+      "title": "Record December 6 bestiary audit; preserve delivered work",
+      "head": "bestiary/2026-12-06-bestiary-audit",
+      "head_sha": "8a3416846d9bfdb1488de11a925f8db27fb1623c",
+      "base": "ccr-d8829a5a-ays4x1",
+      "draft": true
+    }
+  ],
+  "preservation": {
+    "original_prs": 59,
+    "single_owner_files_unchanged": 1052,
+    "unexpected_file_changes": [],
+    "intentional_test_updates": [
+      {
+        "path": "tools/bestiary-check/engine-phase.js",
+        "reason": "Update legacy cadence assertion to the PR50 fix"
+      }
+    ],
+    "review_entries": 34,
+    "missing_review_records": [],
+    "duplicate_review_ids": [],
+    "bestiary_tasks": 25,
+    "bestiary_check_commands": [
+      "node tools/bestiary-check/tongue-rescue.js",
+      "node tools/bestiary-check/tongue-grab-count.js",
+      "node tools/bestiary-check/widow-pacing.js",
+      "node tools/bestiary-check/tongue-swallow.js",
+      "node tools/bestiary-check/orlen-phase.js",
+      "node tools/bestiary-check/ruri-jealousy.js",
+      "node tools/bestiary-check/engine-phase.js",
+      "node tools/bestiary-check/congregation-split.js",
+      "node tools/bestiary-check/engine-cadence.js",
+      "node tools/bestiary-check/whisperer-cadence.js",
+      "node tools/bestiary-check/taste-phase-warning.js",
+      "node tools/bestiary-check/whisperer-hiding.js",
+      "node tools/bestiary-check/facethief-warning.js",
+      "node tools/bestiary-check/mirens-preview.js",
+      "node tools/bestiary-check/abbot-warning.js",
+      "node tools/bestiary-check/abbot-reopening.js",
+      "node tools/bestiary-check/pelt-release.js"
+    ],
+    "all_original_heads_ancestors": true
+  },
+  "visual_approval": "Unchanged. Merging does not supply missing continuous-playback or engine verification."
+}

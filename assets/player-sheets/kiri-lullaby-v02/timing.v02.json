@@ -1,0 +1,135 @@
+{
+  "action": "Kiri Lullaby",
+  "version": 2,
+  "atlas": "kiri-lullaby.v02.png",
+  "size": [
+    384,
+    96
+  ],
+  "cell": [
+    96,
+    96
+  ],
+  "columns": 4,
+  "rows": 1,
+  "margin": 0,
+  "spacing": 0,
+  "pivot": [
+    48,
+    88
+  ],
+  "world_pivot": [
+    264,
+    148
+  ],
+  "frames": [
+    {
+      "id": "idle1",
+      "source_index": 0,
+      "rect": [
+        0,
+        0,
+        96,
+        96
+      ]
+    },
+    {
+      "id": "limit1",
+      "source_index": 27,
+      "rect": [
+        96,
+        0,
+        96,
+        96
+      ]
+    },
+    {
+      "id": "limit2",
+      "source_index": 28,
+      "rect": [
+        192,
+        0,
+        96,
+        96
+      ]
+    },
+    {
+      "id": "limit3",
+      "source_index": 29,
+      "rect": [
+        288,
+        0,
+        96,
+        96
+      ]
+    }
+  ],
+  "track": [
+    {
+      "frame": "idle1",
+      "start_ms": 0,
+      "end_ms": 320
+    },
+    {
+      "frame": "limit1",
+      "start_ms": 320,
+      "end_ms": 720
+    },
+    {
+      "frame": "limit2",
+      "start_ms": 720,
+      "end_ms": 1520
+    },
+    {
+      "frame": "limit3",
+      "start_ms": 1520,
+      "end_ms": 2320
+    },
+    {
+      "frame": "limit2",
+      "start_ms": 2320,
+      "end_ms": 2560
+    },
+    {
+      "frame": "limit1",
+      "start_ms": 2560,
+      "end_ms": 2800
+    },
+    {
+      "frame": "idle1",
+      "start_ms": 2800,
+      "end_ms": 3200
+    }
+  ],
+  "duration_ms": 3200,
+  "loop": false,
+  "hold_last": true,
+  "timing_assumptions": [],
+  "timing_changed": false,
+  "registration_offsets": [
+    {
+      "frame": "idle1",
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "frame": "limit1",
+      "dx": 8,
+      "dy": 0
+    },
+    {
+      "frame": "limit2",
+      "dx": 12,
+      "dy": 0
+    },
+    {
+      "frame": "limit3",
+      "dx": 10,
+      "dy": 0
+    }
+  ],
+  "filter": "nearest",
+  "alpha": "binary",
+  "source_sha256": "23b0166a9ff584d1d4d3c2e8191c6b379526479668c9a65800d2507596c0eb04",
+  "import_note": "Standalone four-cel Lullaby replacement, not a 54-frame party sheet. Original effect roots need reattachment before full-action use. Engine integration not performed."
+}

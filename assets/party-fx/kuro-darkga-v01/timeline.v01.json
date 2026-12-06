@@ -1,0 +1,868 @@
+{
+  "action": "Kuro: Darkga",
+  "version": 1,
+  "duration_ms": 4600,
+  "fps": 60,
+  "loop": false,
+  "terminal": "All effects and light hidden; actors return to ready. No gameplay mutation.",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      302,
+      180
+    ],
+    "target_feet": [
+      60,
+      180
+    ],
+    "facing": "left",
+    "targets": [
+      [
+        60,
+        180
+      ],
+      [
+        135,
+        180
+      ],
+      [
+        210,
+        180
+      ]
+    ]
+  },
+  "atlases": {
+    "kuro-cast": {
+      "file": "kuro-cast.v01.png",
+      "size": [
+        384,
+        288
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 3,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#120C16",
+        "#15101A",
+        "#17111C",
+        "#18121D",
+        "#1A1420",
+        "#201524",
+        "#201928",
+        "#271B2C",
+        "#291F31",
+        "#2E2237",
+        "#35283F",
+        "#362339",
+        "#3A2C44",
+        "#3E3048",
+        "#46344D",
+        "#563E58",
+        "#57334F",
+        "#5C4761",
+        "#704A66",
+        "#73556D",
+        "#7A607A",
+        "#8B6A80",
+        "#A38389",
+        "#DDC3BB"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "KR01",
+          "state": "ready",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            67,
+            86
+          ]
+        },
+        {
+          "id": "KR02",
+          "state": "inhale",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            69,
+            86
+          ]
+        },
+        {
+          "id": "KR03",
+          "state": "raise elbow",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            70,
+            86
+          ]
+        },
+        {
+          "id": "KR04",
+          "state": "open palm",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            20,
+            72,
+            86
+          ]
+        },
+        {
+          "id": "KR05",
+          "state": "extend halfway",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            23,
+            20,
+            76,
+            86
+          ]
+        },
+        {
+          "id": "KR06",
+          "state": "extend full",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            19,
+            20,
+            77,
+            86
+          ]
+        },
+        {
+          "id": "KR07",
+          "state": "draw inward",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            26,
+            20,
+            77,
+            86
+          ]
+        },
+        {
+          "id": "KR08",
+          "state": "cast hold",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            20,
+            74,
+            86
+          ]
+        },
+        {
+          "id": "KR09",
+          "state": "release",
+          "row": 3,
+          "column": 1,
+          "rect": [
+            0,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            72,
+            86
+          ]
+        },
+        {
+          "id": "KR10",
+          "state": "close palm",
+          "row": 3,
+          "column": 2,
+          "rect": [
+            96,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            70,
+            86
+          ]
+        },
+        {
+          "id": "KR11",
+          "state": "lower hand",
+          "row": 3,
+          "column": 3,
+          "rect": [
+            192,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            71,
+            86
+          ]
+        },
+        {
+          "id": "KR12",
+          "state": "settle",
+          "row": 3,
+          "column": 4,
+          "rect": [
+            288,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            67,
+            86
+          ]
+        }
+      ]
+    },
+    "darkga-veil": {
+      "file": "darkga-veil.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#CACCC2",
+        "#7F929F",
+        "#60748F",
+        "#4E6388",
+        "#46547F",
+        "#3E4C79",
+        "#3C4373",
+        "#363E6E",
+        "#343667",
+        "#2F3161",
+        "#2C2A59",
+        "#27264F",
+        "#221F44",
+        "#1C1A38",
+        "#151228",
+        "#0E0B1B"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "DF01",
+          "state": "wisp",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            53,
+            40,
+            77,
+            93
+          ]
+        },
+        {
+          "id": "DF02",
+          "state": "ribs",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            29,
+            36,
+            101,
+            93
+          ]
+        },
+        {
+          "id": "DF03",
+          "state": "forming veil",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            20,
+            26,
+            104,
+            98
+          ]
+        },
+        {
+          "id": "DF04",
+          "state": "open veil",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            21,
+            107,
+            102
+          ]
+        },
+        {
+          "id": "DF05",
+          "state": "pillar",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            48,
+            24,
+            81,
+            101
+          ]
+        },
+        {
+          "id": "DF06",
+          "state": "pillar impact",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            24,
+            21,
+            106,
+            104
+          ]
+        },
+        {
+          "id": "DF07",
+          "state": "peeling ribbons",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            26,
+            22,
+            102,
+            103
+          ]
+        },
+        {
+          "id": "DF08",
+          "state": "scraps",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            25,
+            36,
+            100,
+            101
+          ]
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 200
+    },
+    {
+      "frame": 3,
+      "ms": 250
+    },
+    {
+      "frame": 4,
+      "ms": 150
+    },
+    {
+      "frame": 5,
+      "ms": 200
+    },
+    {
+      "frame": 6,
+      "ms": 200
+    },
+    {
+      "frame": 7,
+      "ms": 800
+    },
+    {
+      "frame": 8,
+      "ms": 300
+    },
+    {
+      "frame": 9,
+      "ms": 250
+    },
+    {
+      "frame": 10,
+      "ms": 250
+    },
+    {
+      "frame": 11,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1200
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 200
+    },
+    {
+      "frame": 1,
+      "ms": 300
+    },
+    {
+      "frame": 2,
+      "ms": 500
+    },
+    {
+      "frame": 3,
+      "ms": 500
+    },
+    {
+      "frame": 4,
+      "ms": 150
+    },
+    {
+      "frame": 5,
+      "ms": 250
+    },
+    {
+      "frame": 6,
+      "ms": 400
+    },
+    {
+      "frame": 7,
+      "ms": 700
+    }
+  ],
+  "effect_start_ms": 900,
+  "effect_hide_ms": 3900,
+  "cues": [
+    {
+      "name": "cast",
+      "ms": 900
+    },
+    {
+      "name": "darkga_contact",
+      "ms": 2550
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3900
+    },
+    {
+      "name": "action_complete",
+      "ms": 4600
+    }
+  ],
+  "gameplay_events": "One visual all-enemy contact cue at2550ms, three target reactions. No HP/status dispatch or balance changes.",
+  "motion": {
+    "targets": [
+      [
+        60,
+        180
+      ],
+      [
+        135,
+        180
+      ],
+      [
+        210,
+        180
+      ]
+    ],
+    "canopy_center": [
+      135,
+      72
+    ],
+    "target_x_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        2550,
+        0
+      ],
+      [
+        2660,
+        -4
+      ],
+      [
+        3000,
+        0
+      ],
+      [
+        4600,
+        0
+      ]
+    ],
+    "target_y_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        2550,
+        0
+      ],
+      [
+        2660,
+        2
+      ],
+      [
+        3000,
+        0
+      ],
+      [
+        4600,
+        0
+      ]
+    ],
+    "canopy_track": [
+      {
+        "frame": 0,
+        "ms": 200
+      },
+      {
+        "frame": 1,
+        "ms": 300
+      },
+      {
+        "frame": 2,
+        "ms": 500
+      },
+      {
+        "frame": 3,
+        "ms": 1100
+      }
+    ],
+    "canopy_start_ms": 900,
+    "canopy_hide_ms": 3000,
+    "pillar_track": [
+      {
+        "frame": 4,
+        "ms": 150
+      },
+      {
+        "frame": 5,
+        "ms": 250
+      },
+      {
+        "frame": 6,
+        "ms": 400
+      },
+      {
+        "frame": 7,
+        "ms": 700
+      }
+    ],
+    "pillar_start_ms": 2400,
+    "pillar_pivot": [
+      64,
+      104
+    ],
+    "canopy_pivot": [
+      64,
+      64
+    ],
+    "runtime_transforms": "Veil rises from y90 to72 during900-1400. Three pillars reveal top-to-bottom together over150ms; impact expands then peeling ribbons rise4px; fixed Bayer dissolution removes canopy2600-3000 and scraps3200-3900. All native pixel transforms use nearest sampling. Targets recoil together once; actor feet fixed."
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear cold light at three targets",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "canopy behind targets, actor, pillars above targets",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "cold contact accent",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

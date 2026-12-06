@@ -1409,7 +1409,7 @@ const INSP = {
   Reraise: 'Revives once at 25% HP if KO\'d.',
 };
 const FOES = {
-  widow:  { name:'Tide-Widow',      hp:3200, atk:105, def:7,  mdef:6,  agi:11, art:'widow',  ai:'script' },
+  widow:  { name:'Tide-Widow',      hp:2225, atk:105, def:7,  mdef:6,  agi:11, art:'widow',  ai:'script' },
   sailor: { name:'Drowned Sailor',  hp:390,  atk:45, def:4,  mdef:4,  agi:9,  art:'sailor', ai:'script', parentKey:'widow' },
   orlen:  { name:'Archbishop Orlen',hp:3550, atk:115, def:15, mdef:18, agi:10, art:'orlen',  ai:'script' },
   organ:  { name:'Great Organ',     hp:2370, atk:65, def:21, mdef:9,  agi:13, art:'organ',  ai:'script', parentKey:'orlen' },
@@ -2311,7 +2311,7 @@ const shuffled = a => a.map(x=>[Math.random(), x]).sort((p,q)=>p[0]-q[0]).map(p=
 const namesOf = ids => ids.map(id=>byId(id).name).join(' and ');
 // The Whisperer stands behind one ally (two in phase 2) and can't be targeted while any of them is still fighting.
 function standBehind(e){
-  e.behind = shuffled(targetsForFoes()).slice(0, p2(e) ? 2 : 1).map(t=>t.id);
+  e.behind = shuffled(targetsForFoes()).slice(0, phaseOf(e)==='p2' ? 2 : 1).map(t=>t.id);
   if (e.behind.length) log(`The Whisperer stands behind ${namesOf(e.behind)}.`, 'foe');
 }
 function whisperTo(e, t){
@@ -2355,7 +2355,7 @@ const notFocus = e => e.key==='sleeper' || e.key==='mirenslot' || (e.key==='list
 const SCRIPTS = {
   widow:{
     phases:[ {id:'p1', label:'Above 50% HP'},
-             {id:'p2', label:'50% HP or below', when:e=>e.hp<=e.maxhp/2, enter:'release'} ],
+             {id:'p2', label:'50% HP or below: Lullaby +28 Stress', when:e=>e.hp<=e.maxhp/2, enter:'release'} ],
     parts:[ {key:'sailor', respawn:3, label:'Drowned Sailor ×2 (from Release)'} ],
     rules:[ {phase:'p1', label:'Phase 1', roll:[[25,'lullaby'],[25,'undertow'],[50,'attack']]},
             {phase:'p2', label:'Phase 2', roll:[[20,'lullaby'],[45,'undertow'],[35,'attack']]} ],
@@ -2363,8 +2363,8 @@ const SCRIPTS = {
       attack:{name:'Attack', rank:3, tags:['Physical'], target:'random', power:'1.4× ATK', desc:'15% crit chance.', run:(e,t)=>hitParty(t, e.atk*1.4, {crit:Math.random()<.15, src:e})},
       undertow:{name:'Undertow', rank:4, tags:['Physical','Delay'], target:'next', late:true, power:'0.6× ATK', desc:'Pushes the ally about to act back 3 slots (+12 Stress).',
         run:(e,t)=>{ const b = t.blink; hitParty(t, e.atk*.6, {src:e}); if (t.alive && !b) delayUnit(t, 3); }},
-      lullaby:{name:'Lullaby', rank:5, tags:['Sound','Stress'], sound:true, target:'all', power:'—', desc:'+14 Stress to each ally. +6 Danger.',
-        run:()=>{ targetsForFoes().forEach(t=>addStress(t, 14, 'Lullaby', {sound:true})); addHum(6); }},
+      lullaby:{name:'Lullaby', rank:5, tags:['Sound','Stress'], sound:true, target:'all', power:'—', desc:'+14 Stress to each ally (28 in phase 2). +6 Danger.',
+        run:e=>{ targetsForFoes().forEach(t=>addStress(t, e.phase==='p2' ? 28 : 14, 'Lullaby', {sound:true})); addHum(6); }},
       release:{name:'Release', rank:4, tags:['Summon','Phase'], target:'none', power:'—', desc:'Phase 2 entry. 2 Drowned Sailors crawl out of her body. Each re-forms 3 of her turns after it is defeated.',
         run:e=>{ for (let i=0;i<2;i++) spawnPart(e, 'sailor', SLOT*(2+i*2)); }} } },
   sailor:{
@@ -2375,6 +2375,10 @@ const SCRIPTS = {
       stench:{name:'Stench', rank:3, tags:['Physical','Stress'], target:'brink', power:'0.4× ATK', desc:'+8 Stress to the ally closest to a Stress Check or fleeing.', run:(e,t)=>{ hitParty(t, e.atk*.4, {src:e}); if (t.alive) addStress(t, 8, 'Stench'); }} } },
   orlen:{
     overdrive:true,
+    // The free phase entry replans on his turn. Do not promise the stale action
+    // or roll a replacement early: Counter-Melody and the Organ can still change it.
+    planName:e=>e.phase && phaseOf(e)!==e.phase ? 'Phase change' : null,
+    planText:e=>e.phase && phaseOf(e)!==e.phase ? 'Phase change → action will be chosen when it acts' : null,
     phases:[ {id:'p1', label:'Above 50% HP'},
              {id:'p2', label:'50% HP or below: the ancestors wake (Sermon +30 Stress)', when:e=>e.hp<=e.maxhp/2, free:true} ],
     parts:[ {key:'organ', respawn:4, hpPct:.5, label:'Great Organ (rebuilt at 50% HP)'} ],
@@ -2391,7 +2395,7 @@ const SCRIPTS = {
         run:e=>{ const o = foeOf('organ'); targetsForFoes().forEach(t=>{ hitParty(t, e.atk*1.0, {src:e}); if (t.alive && !soundImmune(t)){ addStress(t, 20, 'Requiem', {sound:true}); delayUnit(t, 2); } });
           if (o){ o.ct = 6*tickOf(e); o.plan = planNext(o); log('The Great Organ\'s next turn is synced to Orlen\'s.'); } }},
       lament:{name:'Lament', rank:4, tags:['Sound','Stress'], sound:true, odReset:true, target:'stress', noProvoke:true, power:'—',
-        desc:'With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally with the most Stress.', run:(e,t)=>{ if (t) addStress(t, 35, 'Lament', {sound:true}); }},
+        desc:'With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally closest to a Stress Check or fleeing who can hear it.', run:(e,t)=>{ if (t) addStress(t, 35, 'Lament', {sound:true}); }},
       benediction:{name:'Benediction', rank:4, tags:['Heal'], target:'none', power:'—', desc:'Restores up to 300 HP to the Great Organ.',
         run:()=>{ const o = foeOf('organ'); if (!o) return; const n = Math.min(300, o.maxhp-o.hp); o.hp += n; fx(o.id, `+${n}`, 'heal'); log(`Great Organ +${n} HP.`); }},
       sermon:{name:'Sermon', rank:4, tags:['Sound','Stress'], sound:true, target:'stress', noProvoke:true, power:'—', desc:'+20 Stress (+30 in phase 2). +4 Danger.',
@@ -2405,6 +2409,12 @@ const SCRIPTS = {
         run:()=>{ targetsForFoes().forEach(t=>{ if (soundImmune(t)){ log(`${t.name} is immune to sound attacks.`); return; } addStress(t, 15, 'Chord', {sound:true}); delayUnit(t, 2); }); addHum(5); }},
       drone:{name:'Drone', rank:3, tags:['Physical'], target:'all', power:'0.8× ATK', desc:'Hits the whole party.', run:e=>targetsForFoes().forEach(t=>hitParty(t, e.atk*.8, {src:e}))} } },
   ruri:{
+    // Copy losses can invalidate Jealousy or trigger Spite's free replan.
+    // Preview the possible attacks without consuming their execution-time roll.
+    replanPending:e=>!!e.plan && ((e.hadPair && !otherRuri(e) && e.phase==='p1') ||
+      (e.plan.skill==='jealousy' && (!otherRuri(e) || ruriTruce()))),
+    planName:e=>SCRIPTS.ruri.replanPending(e) ? 'Charm or Slap' : null,
+    planText:e=>SCRIPTS.ruri.replanPending(e) ? 'Charm or Slap → chosen when she acts' : null,
     phases:[ {id:'p1', label:'Another Ruri is alive (or she came alone)'},
              {id:'p2', label:'Last Ruri standing: Spite, ATK +30%', when:e=>e.hadPair && !otherRuri(e), free:true, enterFn:e=>{ e.atk = Math.round(e.atk*1.3); }} ],
     rules:[ {label:'Another Ruri is alive, and fewer than half of a crowd of 5 or more are down', when:e=>otherRuri(e) && !ruriTruce(), chance:e=>15 + Math.round(60*(1 - weakestRuri(e).hp/weakestRuri(e).maxhp)),
@@ -2610,6 +2620,8 @@ const SCRIPTS = {
       peep:{name:'Peep', rank:3, tags:['Physical'], target:'random', power:'1.0× ATK', desc:'A light, wet peck.', run:(e,t)=>hitParty(t, e.atk, {src:e})},
       hum:{name:'Hum', rank:3, tags:['Sound','Stress'], sound:true, target:'stress', noProvoke:true, power:'—', desc:'+8 Stress to the ally closest to a Stress Check who can hear it.', run:(e,t)=>{ if (t) addStress(t, 8, 'Hum', {sound:true}); }} } },
   pelt:{
+    planName:e=>e.plan && e.plan.skill==='thrash' && !gokuUp() ? ((e.count + 1)%4===0 ? 'Put On' : 'Empty Sleeve') : null,
+    planText:e=>e.plan && e.plan.skill==='thrash' && !gokuUp() ? `The hound lets go: ${(e.count + 1)%4===0 ? 'Put On → lowest-HP% ally' : 'Empty Sleeve → random ally'} (target chosen when it acts)` : null,
     notes:['Empty, it takes no damage.','Summon Hound bites in and holds it open for 2 of its turns: every hit lands, Goku can\'t act, and it thrashes at her. The hold ends early if Goku falls.','On its 4th, 8th… turn it puts on the ally with the lowest HP%, and can be hurt until its next turn.'],
     init:e=>{ e.hold = 0; e.worn = null; },
     status:e=>e.hold > 0 && gokuUp() ? `Held open by the hound for ${e.hold} more of its turns` : e.worn ? `Wearing ${e.worn.name}: takes damage until its next turn` : 'Empty: takes no damage',
@@ -2621,7 +2633,7 @@ const SCRIPTS = {
     holdText:()=>'Goku holds the hound\'s leash and can\'t act.',
     onTurn:e=>{
       if (e.worn){ log(`The Pelt slips off ${e.worn.name}.`, 'foe'); e.worn = null; }
-      if (e.hold > 0 && !gokuUp()){ e.hold = 0; log('With Goku down, the hound lets go.', 'foe'); } },
+      if (e.hold > 0 && !gokuUp()){ e.hold = 0; log('With Goku down, the hound lets go.', 'foe'); if (e.plan && e.plan.skill==='thrash') e.plan = planNext(e, e.count); } },
     afterTurn:e=>{ if (e.hold > 0 && --e.hold === 0) log('The hound lets go. The Pelt is empty again.', 'foe'); },
     rules:[ {label:'The hound holds it open (it thrashes at Goku)', react:true, when:e=>e.hold > 0 && gokuUp(), skill:'thrash'},
             {label:'This is its 4th, 8th, 12th… turn', when:(e,n)=>n%4===0, skill:'wear'},
@@ -2747,6 +2759,7 @@ const SCRIPTS = {
         run:(e,t)=>{ const held = t.defending; hitParty(t, e.atk*2.0, {src:e}); addStress(byId('goku'), held ? 10 : 20, held ? 'the hound, held back' : 'the hound'); }} } },
   /* ---------- Disc 2 chapter bosses ---------- */
   whisperer:{
+    planOnPhase:e=>planNext(e, e.count),
     hint:'Give her no one to stand behind.',
     notes:['She can\'t be targeted while anyone she stands behind is still fighting.','A whispered ally can only carry out the whisper or Swap out. Swapping them out leaves her exposed until her next turn, when she moves behind someone else.','Half of her whispers are to attack an ally (1.6× the ally\'s ATK); the rest are to stand still.'],
     phases:[ {id:'p1', label:'Above 50% HP: she stands behind one ally'},
@@ -2765,6 +2778,11 @@ const SCRIPTS = {
       whisper:{name:'Whisper', rank:3, tags:['Stress','Silence'], target:'none', power:'—', desc:'Whispers the next command of each ally she stands behind: +12 Stress, a 20% chance of Silence for 2 turns, and a 50% chance the command is to attack an ally.',
       run:e=>e.behind.forEach(id=>whisperTo(e, byId(id)))} } },
   engine:{
+    // The free phase entry can replace a single-target plan with a party attack.
+    // Warn without rolling early; phase-entry planning uses the current action count.
+    planOnPhase:e=>planNext(e, e.count),
+    planName:e=>e.phase && phaseOf(e)!==e.phase ? 'Phase change' : null,
+    planText:e=>e.phase && phaseOf(e)!==e.phase ? 'Phase change → action will be chosen when it acts' : null,
     hint:'It runs faster when it is hurt.',
     notes:['Below 50% HP each of its turns comes 2 slots sooner. Delay attacks and Break still work.'],
     phases:[ {id:'p1', label:'Above 50% HP: slow'},
@@ -2781,6 +2799,8 @@ const SCRIPTS = {
         run:()=>{ targetsForFoes().forEach(t=>addStress(t, 16, 'Resonance', {sound:true})); addHum(5); }},
       trample:{name:'Trample', rank:3, tags:['Physical'], target:'all', power:'1.0× ATK', desc:'Walks over everyone.', run:e=>targetsForFoes().forEach(t=>hitParty(t, e.atk*1.0, {src:e}))} } },
   abbot:{
+    planName:e=>abbotPhasePending(e) ? 'Phase change' : null,
+    planText:e=>abbotPhasePending(e) ? 'Phase change → Chant or Prayer Staff chosen when it acts' : null,
     hint:'Put them back to rest.',
     notes:['He can\'t be targeted while any of his Lead Listeners is standing (not in its coffin).','At the start of each of his turns, every coffin that wasn\'t sealed opens and its Listener climbs out at full HP.','In phase 2, every 2nd turn he reopens a sealed coffin.'],
     phases:[ {id:'p1', label:'Above 50% HP'},
@@ -2789,7 +2809,7 @@ const SCRIPTS = {
     targetable:()=>!G.enemies.some(x=>x.key==='listener' && x.alive && !x.coffin), hidden:()=>'behind his Listeners',
     onTurn:e=>{
       G.enemies.filter(x=>x.key==='listener' && x.alive && x.coffin).forEach(x=>{ x.coffin = false; x.knockedBy = null; x.hp = x.maxhp; x.plan = planNext(x); log(`${x.name} climbs back out of its coffin.`, 'foe'); });
-      if (p2(e) && (e.reopen = (e.reopen||0) + 1) % 2 === 0){ const x = G.enemies.find(y=>y.key==='listener' && !y.alive); if (x){ x.sealed = false; reviveFoe(x, 1); log(`The Abbot opens a sealed coffin. ${x.name} gets up.`, 'foe'); } } },
+      if (phaseOf(e)==='p2' && (e.reopen = (e.reopen||0) + 1) % 2 === 0){ const x = G.enemies.find(y=>y.key==='listener' && !y.alive); if (x){ x.sealed = false; reviveFoe(x, 1); log(`The Abbot opens a sealed coffin. ${x.name} gets up.`, 'foe'); } } },
     rules:[ {label:'Every turn', roll:[[50,'chant'],[50,'staff']]} ],
     skills:{
       chant:{name:'Chant', rank:4, tags:['Sound','Stress'], sound:true, target:'all', power:'—', desc:'+12 Stress to each ally who can hear it.', run:()=>targetsForFoes().forEach(t=>addStress(t, 12, 'Chant', {sound:true}))},
@@ -2821,8 +2841,8 @@ const SCRIPTS = {
     init:e=>{ e.rot = 0; e.leap = Math.random() < .4; },
     targetable:()=>false, hidden:()=>'it is a turn, not a body',
     hpOf:()=>({ hp:mirenCopies().length, max:4, text:`${mirenCopies().length} Mirens left` }),
-    planName:e=>{ const c = nextCopy(e); return !c ? '' : c.air ? 'Land' : (p2(e) || e.leap) ? 'Jump' : 'Spear'; },
-    planText:e=>{ const c = nextCopy(e); if (!c) return ''; return `${c.name} ${c.id.slice(1)}: ${c.air ? `Land → ${c.landOn ? c.landOn.name : 'random ally'}` : (p2(e) || e.leap) ? 'Jump' : 'Spear → random ally'}`; },
+    planName:e=>{ const c = nextCopy(e); return !c ? '' : c.air ? 'Land' : (phaseOf(e)==='p2' || e.leap) ? 'Jump' : 'Spear'; },
+    planText:e=>{ const c = nextCopy(e); if (!c) return ''; return `${c.name} ${c.id.slice(1)}: ${c.air ? `Land → ${c.landOn ? c.landOn.name : 'random ally'}` : (phaseOf(e)==='p2' || e.leap) ? 'Jump' : 'Spear → random ally'}`; },
     onPartyAct:(e,u)=>{ if (u.id==='miren' && !u.airborne && mirenCopies().length) e.ct = Math.min(e.ct, 1); },
     afterTurn:e=>{ e.rot++; e.leap = Math.random() < .4; },
     rules:[ {label:'Every turn', skill:'turn'} ],
@@ -2841,6 +2861,8 @@ const SCRIPTS = {
     rules:[ {label:'Every turn', skill:'wait'} ],
     skills:{ wait:{name:'Argue', rank:3, tags:[], target:'none', power:'—', desc:'It acts only through The Mirens\' Turn.', run:()=>{}} } },
   facethief:{
+    planName:e=>faceThiefPhasePending(e) ? 'Stare (phase change)' : null,
+    planText:e=>faceThiefPhasePending(e) ? `Stare → ${phaseOf(e)==='p2' && targetsForFoes().some(t=>t.id==='kiri') ? 'Kiri' : 'random available ally chosen when it acts'} (phase change)` : null,
     hint:'Give them back their faces.',
     notes:['Each missing feature: −20% ATK, DEF and MAG. Missing all three: KO\'d (the face comes back with them), and she heals 25%.','A round is the time between two of her turns. A feature comes back when, in the same round, an ally heals its owner and anyone hits her.','In this fight Tetsugi\'s Chakra can be aimed at an ally.'],
     phases:[ {id:'p1', label:'Above 50% HP'},
@@ -2866,6 +2888,10 @@ const SCRIPTS = {
              {id:'p2', label:'50% HP or below: it grabs two at once', when:e=>e.hp<=e.maxhp/2, free:true} ],
     init:e=>{ e.tasted = new Set(); },
     status:e=>heldBy().length ? `Holding ${namesOf(heldBy().map(t=>t.id))}: tasted by ${e.tasted.size} of 3` : '',
+    previewPlan:e=>{ const held = heldBy();
+      // Preview the deterministic fallback after the last captive's deadline, without replanning.
+      return e.plan && ['lick','savour'].includes(e.plan.skill) && held.length && held.every(t=>t.grabbed.left<=1)
+        ? {skill:'grab', target:null, prefix:'Swallow, then '} : e.plan; },
     onTurn:e=>heldBy().forEach(t=>{ t.grabbed.left--; addStress(t, 5, 'in its mouth'); if (t.grabbed.left <= 0){ t.grabbed = null; log(`The Tongue swallows ${t.name}.`, 'foe'); ko(t); } }),
     onDamage:(e,d,src)=>{ const a = src.attacker; if (a && heldBy().length && !e.tasted.has(a.id)){ e.tasted.add(a.id); log(`The Tongue tastes ${a.name} (${e.tasted.size} of 3).`, 'foe'); if (e.tasted.size >= 3) releaseAll(e); } return d; },
     rules:[ {label:'It is holding someone', when:()=>heldBy().length>0, roll:[[60,'lick'],[40,'savour']]},
@@ -2879,6 +2905,10 @@ const SCRIPTS = {
       lick:{name:'Lick', rank:4, tags:['Physical'], target:'random', power:'1.3× ATK', desc:'10% crit chance.', run:(e,t)=>hitParty(t, e.atk*1.3, {crit:Math.random()<e.crit, src:e})},
       savour:{name:'Savour', rank:4, tags:['Stress'], target:'all', power:'—', desc:'+8 Stress to each ally it isn\'t holding.', run:()=>targetsForFoes().forEach(t=>addStress(t, 8, 'Savour'))} } },
   congregation:{
+    // The split and spawned Faces can replan at phase entry. Do not promise
+    // the stored attack or consume RNG to preview its replacement.
+    planName:e=>e.phase && phaseOf(e)!==e.phase ? 'Phase change' : null,
+    planText:e=>e.phase && phaseOf(e)!==e.phase ? 'Phase change → action will be chosen when it acts' : null,
     hint:'Look where it isn\'t looking.',
     notes:['It takes no damage from the ally it is staring at, and the stare adds 10 Stress to them at the start of each of its turns.','Above 50% HP, a critical hit or a Limit Break pulls the stare onto whoever landed it.','At 50% HP it splits into 3 Faces, each staring at a different active ally. Each Face can be hurt only by the other two.'],
     phases:[ {id:'p1', label:'Above 50% HP'},
@@ -2902,6 +2932,8 @@ const SCRIPTS = {
         run:(e,t)=>{ hitParty(t, e.atk*1.4, {crit:Math.random()<e.crit, src:e}); inflict(t, 'Confuse', 2, 30); }},
       murmur:{name:'Murmur', rank:3, tags:['Sound','Stress'], sound:true, target:'all', power:'—', desc:'+8 Stress to each ally who can hear it.', run:()=>targetsForFoes().forEach(t=>addStress(t, 8, 'Murmur', {sound:true}))} } },
   taste:{
+    planName:e=>tastePhasePending(e) ? 'Phase change' : null,
+    planText:e=>tastePhasePending(e) ? 'Phase change → action will be chosen when it acts' : null,
     hint:'Wake them all at once.',
     notes:['At the start of each of its turns it heals 5% for each Sleeper still humming. A Sleeper woken four times stays awake for good.','In phase 2, every other turn Kiri\'s sleeping body hums a Lullaby that puts every Sleeper back to sleep. It is a sound attack: Counter-Melody cancels it.'],
     phases:[ {id:'p1', label:'Above 50% HP'},
@@ -2930,6 +2962,16 @@ const SCRIPTS = {
     rules:[ {label:'Every turn', skill:'hum'} ],
     skills:{ hum:{name:'Hum', rank:3, tags:[], target:'none', power:'—', desc:'It never acts. While it hums, Taste of Ostrel heals 5% a turn. A hit wakes it for 2 of the boss\'s turns: no damage, and +10 Stress to the ally who woke it (once per action, however many wake). Woken a fourth time, it stays awake for good.', run:()=>{}} } },
 };
+// Taste heals before the phase gate; preview that boundary without changing battle state.
+function tastePhasePending(e){
+  const n = sleepers().filter(x=>!x.awake).length;
+  const hp = Math.min(e.maxhp, e.hp + Math.round(e.maxhp*.05*n));
+  return !!e.phase && phaseOf({...e, hp}) !== e.phase;
+}
+// The phase gate replaces the stored target; preview the rule without rolling a new target.
+function faceThiefPhasePending(e){ return !!e.phase && phaseOf(e) !== e.phase; }
+// The phase gate rerolls the Abbot's action; disclose it without consuming that roll.
+function abbotPhasePending(e){ return !!e.phase && phaseOf(e) !== e.phase; }
 function phaseOf(e){ const S = SCRIPTS[e.key]; if (!S.phases) return null; let id = S.phases[0].id; S.phases.forEach(p=>{ if (p.when && p.when(e)) id = p.id; }); return id; }
 function aiTarget(type, e){
   const ts = targetsForFoes(); if (!ts.length) return null;
@@ -2952,8 +2994,8 @@ function aiTarget(type, e){
     default: return null;
   }
 }
-function planNext(e){
-  const S = SCRIPTS[e.key], n = e.count + 1;
+function planNext(e, n = e.count + 1){
+  const S = SCRIPTS[e.key];
   for (const r of S.rules){
     if (r.phase && r.phase !== e.phase) continue;
     if (r.when && !r.when(e, n)) continue;
@@ -2971,16 +3013,20 @@ function planNext(e){
 function planName(e){
   const S = SCRIPTS[e.key];
   if (e.sleep > 0) return 'Asleep';
-  if (S.planName) return S.planName(e);
-  return e.plan ? S.skills[e.plan.skill].name : '';
+  const custom = S.planName ? S.planName(e) : null;
+  if (custom!=null) return custom;
+  const plan = S.previewPlan ? S.previewPlan(e) : e.plan;
+  return plan ? (plan.prefix || '') + S.skills[plan.skill].name : '';
 }
 function planText(e){
   if (e.sleep > 0) return `Next: Asleep (${e.sleep} more of its turns)`;
-  if (SCRIPTS[e.key].planText) return 'Next: ' + SCRIPTS[e.key].planText(e);
-  if (!e.plan) return '';
-  const sk = SCRIPTS[e.key].skills[e.plan.skill];
-  const who = sk.late ? ` → ${sk.lateText ? sk.lateText(e) : LATE_TEXT[sk.target]}` : (e.plan.target ? ` → ${e.plan.target.name}` : (sk.target==='all' ? ' → all' : ''));
-  return `Next: ${sk.name}${who}`;
+  const S = SCRIPTS[e.key], custom = S.planText ? S.planText(e) : null;
+  if (custom!=null) return 'Next: ' + custom;
+  const plan = S.previewPlan ? S.previewPlan(e) : e.plan;
+  if (!plan) return '';
+  const sk = S.skills[plan.skill];
+  const who = sk.late ? ` → ${sk.lateText ? sk.lateText(e) : LATE_TEXT[sk.target]}` : (plan.target ? ` → ${plan.target.name}` : (sk.target==='all' ? ' → all' : ''));
+  return `Next: ${plan.prefix || ''}${sk.name}${who}`;
 }
 function spawnPart(parent, key, ct){
   const p = makeFoe(key); p.parentId = parent.id; p.ct = ct; G.enemies.push(p); p.plan = planNext(p);
@@ -3037,7 +3083,7 @@ function execScripted(e){
     log(`${e.name} enters ${ph==='p2'?'phase 2':'a new phase'}: ${P.label}.`, 'foe');
     if (P.enterFn) P.enterFn(e);
     if (P.enter && !P.free){ runSkill(e, P.enter, null); e.plan = planNext(e); return; }
-    e.plan = planNext(e);
+    e.plan = S.planOnPhase ? S.planOnPhase(e) : planNext(e);
   }
   // 3. interrupts (re-checked at execution)
   for (const r of (S.interrupts||[])){ if (r.when(e, e.count)){ runSkill(e, r.skill, null); e.plan = planNext(e); return; } }

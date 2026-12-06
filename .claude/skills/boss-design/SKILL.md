@@ -58,6 +58,74 @@ Answer as a designer: the verdict, the precedent behind it, and the trade-off. B
 
 Newest first. Each entry: the fight, what the numbers or a playtest showed, the cause, what changed (exact values), and the rule it suggests.
 
+### 2026-12-03 · Orlen Lament description
+
+- **Seen:** Kiri95 receives Lament ahead of Natsu150 despite the description saying most Stress. **Cause:** the shared stress selector measures distance to100/200, not absolute Stress. **Changed:** description and generated reference now name the nearest Stress Check or flee among listeners. Six live-script scenarios and200 before/after battles per policy confirm unchanged mechanics. **Rule:** check target prose on both sides of the Stress Check threshold; the info panel must agree with the selector. Browser acceptance remains outstanding.
+
+### 2026-12-01 · Pelt hound release
+
+- **A replacement action still belongs to this turn.** With Thrash queued and Goku down, Put On occurred on 3/7 and was missed on 4/8 because execution had already incremented the counter. Pelt now replaces stale Thrash with an explicit current count and previews the replacement without RNG. Do not replan valid actions merely because the hold clears: that changes stored targets and random outcomes. Final 200-run advisor/attack/random summaries match baseline; 54 boundary states pass. Browser acceptance pending. Test invalidated plans around cadence boundaries as well as normal turns.
+
+### 2026-11-30 · Abbot reopening counter
+
+The pre-phase hook skipped the crossing action, delaying a sealed coffin revival from the second phase-two action to the third. Read the HP-derived phase for this counter only; preserve lifecycle order. Eighteen boundary/coffin cases pass. Helper wins 96.5% →91%, winning commands 46.49 →56.83. Baseline refreshed; balance and browser acceptance pending. Test counters on the crossing action as well as within an established phase.
+
+### 2026-11-29 · Abbot phase-entry warning
+
+At half health, stored Chant may become Prayer Staff during the phase gate. Disclose the pending choice without consuming its random roll, so Counter-Melody is an informed choice. Eighteen boundary/coffin cases and real Sound cancellation pass; 600 before/after battles have identical summaries. Also inspect pre-gate counters: the Abbot's separate reopening delay is queued, not changed here. Browser acceptance remains pending.
+
+### 2026-11-28 · Mirens phase-entry preview
+
+At two copies, the preview read the old phase and advertised Spear before execution forced Jump. Use the current phase predicate in both preview hooks; retain airborne Land precedence. Forty combinations pass, and 600 before/after simulated battles have identical summaries. For deterministic phase changes, preview current conditions without mutating the stored combat phase. Browser acceptance remains pending.
+
+### 2026-11-27 · Face Thief target replacement
+
+A phase gate can invalidate the target even when the skill name stays the same. At half health, Stare advertised Natsu but took Kiri's eyes. Preview the deterministic target rule without rolling a replacement; disclose random selection when Kiri is unavailable. Thirty boundary/availability cases pass; all600 seeded before/after outcomes match. Never consume RNG to improve a preview. Browser acceptance remains pending.
+
+### 2026-11-26 · The Whisperer transition hiding count
+
+At 950/1900 HP, the phase-entry action still stood behind one ally because `onTurn` ran before the stored phase changed. Select the one/two target count from `phaseOf(e)` at current HP; preserve the lifecycle, probabilities and Swap exposure. Twelve HP/availability cases and combined PR53 regressions pass. Advisor wins 95.5% → 99.5%; attack/random timeouts remain 93%/87% after the isolated fix. For hooks before a phase gate, test the crossing turn itself, not only already-entered phases. This follows FFX's readable state/counterplay principle: the half-health escalation must match the rule the player learned. Browser and balance acceptance remain pending.
+
+### 2026-11-25 · Taste healing before phase entry
+
+A pending phase can disappear when start-of-turn healing crosses half HP. Preview the state at the actual phase gate without consuming RNG or mutating battle data. Taste now discloses the replan after projecting Sleeper healing; execution and all seeded summaries remain unchanged (100 per policy). Browser rendering remains unverified because the Chromium executable is missing.
+
+### 2026-11-24 · Whisperer cadence
+
+Free phase entry used next-turn count after incrementing the current count, replacing turn-2 Whisper with Read Aloud. Whisperer now opts into current-turn phase planning. Since her rules are deterministic and phase-independent, fixing execution also restores the existing preview; no extra warning is needed. Test all modulo residues and actual Swap exposure. Helper wins rose 95.5% to 99.5% and Afflicted fell 0.565 to 0.140 in 200 seeded runs; retain these tuning limitations for review. Browser play remains outstanding.
+
+### 2026-11-23 · Engine phase-entry cadence
+
+A free phase transition replanned after `e.count++` using `count+1`, so turn 2 borrowed turn 3 Resonance. Engine now opts into current-turn phase planning; other scripts retain their existing behavior. Test transitions at every modulo residue, not just a fight's usual transition turn. Keep the PR44 phase-warning support so a stored Stomp does not promise a target before the new phase roll. In 200 seeded runs per policy, Helper wins remained 100%, Attack 1.5% → 2%; Helper end Stress rose 8.70 → 23.42 and Lost Turns 0.355 → 1.055. Correct cadence can change balance without changing stats. Browser play remains outstanding.
+
+### 2026-11-22 · Congregation split previews
+
+The free split can replace Verdict with Murmur. Spawned full-HP Faces start p2 but resolve p1 next turn, which also replans. Warn about both transitions without implying another split. Preview calls must not roll RNG or mutate the fight. Split/stare tests pass and 300 before/after simulations match. Browser layout remains pending.
+
+### 2026-11-21 · Engine phase previews
+
+A stored single-target Stomp can become party-wide Trample at the free half-HP phase entry. Warn of the replan rather than rolling early. Tests cover thresholds, current execution-time cadence, sleep and Delay/Break. No combat numbers changed; 300 before/after simulations match. Browser layout remains pending.
+
+### 2026-11-20 · Ruri copy-loss previews
+
+A stored Jealousy survived the crowd truce until execution replaced it with a party attack. Preview the remaining Charm/Slap alternatives without rolling early. Last-copy Spite can also replace an already party-directed plan. Threshold tests must cover both five/eight-copy truces and the two-to-one transition; preserve solo encounters. No probabilities or combat values changed.
+
+### 2026-11-19 · Orlen's half-HP warning (B012)
+
+- **Seen:** at 1775/3550 HP, stored Sermon showed Kiri as its target, then the free phase entry replanned into Crozier. **Changed:** the turn-order label and card now warn of the pending phase change, without rolling a replacement early. Custom preview hooks can return `null` to retain ordinary target text. No stats, probabilities, timing or phase effects changed. Live-script boundary/counterplay tests pass; 100 advisor, 100 attack and 100 random simulations match their before summaries. Browser layout remains unverified because Chromium cannot launch. **Rule:** when retaining an existing execution-time replan, disclose that uncertainty before the party acts; a preview must not consume RNG or mutate the fight.
+
+### 2026-11-18 · Tongue swallow warning
+
+- **Preview deterministic turn-start changes without rolling another plan.** The last captive expired before the holding rule was checked, so Savour could display while Grab executed. Project Swallow then Grab only when all held deadlines expire next turn. Keep the stored plan, RNG and late targets untouched; test staggered captives and rescue before the deadline. The new preview leaves 300 seeded battle results unchanged.
+
+### 2026-11-17 · The Well-Rested lore
+
+- **Check prose against the active reveal.** The viewer called the original tired and said a copy slept for him; chapter seven and `SCRIPTS.rested.onPartyAct` instead reveal an original that stays awake among sleeping copies. Describe the repeated rests, crowd and observable Lullaby reveal. Keep the two-body rig's lag timings in a source comment, and record its visual limitations separately. Correcting lore does not certify the art or animation.
+
+### 2026-11-16 · Tide-Widow pacing draft
+
+- **An HP cut can erase the lesson before it fixes the slog.** Fresh 300-run Helper results: 3200 HP gave 83.63 commands and 1.64 Afflicted; HP-only 2300 gave 59.17 and 0.16. Testing stronger phase-two Lullaby separately restored some pressure. The review candidate uses 2225 HP and +28 phase-two Stress (phase 1 remains +14): 59.76 commands, 0.62 Afflicted, 100% Helper wins. Attack-only is 27%, above the 25% target; browser play is blocked. Keep it a draft. Preserve those failed trials and the faster viable no-Natsu route in the review. Check multiple policies before accepting a shorter fight, and do not call near-target simulation numbers playtest approval.
+
 ### 2026-10-25 · Building the ten Disc 2 chapter bosses
 
 - **"Same round" needs a wide round.** *Seen:* the Hundred Listeners at 25%: coffins reopened before a second ally could seal them. *Cause:* the Abbot's turn came about one party action after the knock. *Changed:* Abbot Speed 9 → 7 and Rank 4 actions, Listeners Speed 11 → 9. → 97%. The Tongue's three tastes had the same problem inside its 3-turn countdown: Speed 11 → 9, Rank 4 Lick and Savour, 65% → 89%. *Rule:* for any "in the same round" or "within N of its turns" mechanic, check that two to three party actions fit in the window at the real Speeds.

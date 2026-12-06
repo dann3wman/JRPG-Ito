@@ -1,0 +1,112 @@
+{
+  "source_sha256": "23b0166a9ff584d1d4d3c2e8191c6b379526479668c9a65800d2507596c0eb04",
+  "output_sha256": "3dc01f1d4b48e6b48c5d546a0f90c52a9565533827d53713f952f8dfe0cac7e7",
+  "layout_unchanged": true,
+  "frames": [
+    {
+      "id": "idle1",
+      "dx": 0,
+      "bounds": [
+        23,
+        32,
+        74,
+        88
+      ],
+      "visible_pixels": 1570,
+      "opaque_colors": 1505,
+      "all_visible_pixels_preserved": true,
+      "clipping": false
+    },
+    {
+      "id": "limit1",
+      "dx": 8,
+      "bounds": [
+        32,
+        23,
+        81,
+        88
+      ],
+      "visible_pixels": 1733,
+      "opaque_colors": 1640,
+      "all_visible_pixels_preserved": true,
+      "clipping": false
+    },
+    {
+      "id": "limit2",
+      "dx": 12,
+      "bounds": [
+        35,
+        22,
+        81,
+        88
+      ],
+      "visible_pixels": 1699,
+      "opaque_colors": 1587,
+      "all_visible_pixels_preserved": true,
+      "clipping": false
+    },
+    {
+      "id": "limit3",
+      "dx": 10,
+      "bounds": [
+        34,
+        21,
+        82,
+        88
+      ],
+      "visible_pixels": 1745,
+      "opaque_colors": 1662,
+      "all_visible_pixels_preserved": true,
+      "clipping": false
+    }
+  ],
+  "previews": {
+    "before.normal.apng": {
+      "duration_ms": 3200,
+      "decoded_pixels_exact": true,
+      "decoded_delays_exact": true,
+      "diagnostic_repeat": true
+    },
+    "before.slow.apng": {
+      "duration_ms": 6400,
+      "decoded_pixels_exact": true,
+      "decoded_delays_exact": true,
+      "diagnostic_repeat": true
+    },
+    "after.normal.apng": {
+      "duration_ms": 3200,
+      "decoded_pixels_exact": true,
+      "decoded_delays_exact": true,
+      "diagnostic_repeat": true
+    },
+    "after.slow.apng": {
+      "duration_ms": 6400,
+      "decoded_pixels_exact": true,
+      "decoded_delays_exact": true,
+      "diagnostic_repeat": true
+    }
+  },
+  "live_playback_inspected": false,
+  "artistic_approval": false,
+  "engine_tested": false,
+  "exact_nearest_4x": true,
+  "sole_centres_before": [
+    48.5,
+    40,
+    36.5,
+    38.5
+  ],
+  "sole_centres_after": [
+    48.5,
+    48,
+    48.5,
+    48.5
+  ],
+  "max_sole_centre_deviation_before_px": 12,
+  "max_sole_centre_deviation_after_px": 0.5,
+  "padding_minimum_px": 8,
+  "source_style_limitation": "5994 opaque colours and baked shaded/antialiased clusters retained; not strict 20-colour FFVI production art.",
+  "playback_blocker": "Cloud browser returned ERR_CONNECTION_REFUSED for local player; failed-page inspection denied by URL policy. No live playback verification.",
+  "source_opaque_colors": 5994,
+  "output_opaque_colors": 5994
+}

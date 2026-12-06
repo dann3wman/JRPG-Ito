@@ -1,0 +1,82 @@
+{
+  "source_sha256": "969be514f6825a6e36a927843f6fc9dc93f7ee9715acc4dd871afe4b0e26ca6b",
+  "output_sha256": "a3e800679b736199edb990ba161e213a59425994366c35540a6125ecc509bf7a",
+  "changed_pixels_per_frame": [
+    0,
+    53,
+    42,
+    52,
+    46,
+    57,
+    54,
+    0
+  ],
+  "total_changed_pixels": 304,
+  "outside_boot_boxes_identical": true,
+  "unchanged_frames": [
+    0,
+    7
+  ],
+  "palette_unchanged": true,
+  "opaque_palette_colors": 24,
+  "binary_alpha": true,
+  "frame_bounds": [
+    [
+      31,
+      14,
+      80,
+      87
+    ],
+    [
+      29,
+      15,
+      78,
+      87
+    ],
+    [
+      29,
+      15,
+      78,
+      87
+    ],
+    [
+      29,
+      15,
+      77,
+      87
+    ],
+    [
+      14,
+      15,
+      81,
+      87
+    ],
+    [
+      11,
+      15,
+      84,
+      87
+    ],
+    [
+      19,
+      15,
+      79,
+      87
+    ],
+    [
+      31,
+      14,
+      80,
+      87
+    ]
+  ],
+  "bounds_unchanged": true,
+  "all_boot_patches_identical": true,
+  "endpoint_identical": true,
+  "decoded_gifs_pixel_exact": true,
+  "normal_duration_ms": 1620,
+  "slow_duration_ms": 3240,
+  "live_playback_inspected": false,
+  "engine_tested": false,
+  "production_pass": false
+}
