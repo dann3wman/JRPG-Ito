@@ -20,6 +20,12 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-06 · Natsu Cura · torso registration and alpha haze
+- **Problem:** generated hands have translucent haze; inherited ground pivot would misplace torso contact.
+- **Solution:** alpha220 threshold, shared16-colour palette, full-cell registration and pivot64,64 at world104,140. Preserve PR81 actor pixels.
+- **Verification:** bounds/alpha/ORA/4x and decoder/control tests; static light/dark review only. Live review unverified.
+- **Rule:** choose the attachment anchor for the new effect, not the previous spell; do not equate decode checks with artistic approval.
+
 ### 2026-11-16 · Tetsugi · Chakra registration and grounded pivot
 - **Problem:** new generated keys carried alpha haze and slightly varying shoes. A reused actor pivot(48,88) left a one-pixel gap above the ground despite the native shoe edge ending at row86.
 - **Cause:** generated raster variation and an inherited anchor that did not match the newly measured source, not an intended levitation.
