@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-06 · Hisui · Water planted boot contours
+- **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
+- **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
+- **Root cause:** inconsistent sheet art in local rows82..85, separate from entry/settling registration shifts.
+- **Solution implemented:** copy HW02 rows82..85 into HW03..HW07 in PNG and matching ORA layers. Exactly203 pixels change; preserve all other pixels, v02 fringe repair, palette, pivots and exposure timing.
+- **Verification:** all eight still frame pairs and lower-leg joins inspected; decoded GIF pixels/delays, bounds, alpha, palette, ORA,4x and repository checks pass. Live playback unavailable, entry/settling shifts and broader artistic continuity unresolved, engine untested. Draft remains required.
+- **Rule for next time:** constrain canonical boot patches to a verified held phase and inspect the ankle join; do not flatten intended whole-body pose changes or call static evidence motion approval.
+
 ### 2026-11-22 · Hisui · Water HW08 fringe
 - **Reported problem:** a detached dark pixel appears beside the upper torso in the350ms settling pose; see the before/after frame sheet.
 - **Original generation:** PR46 commit `b6ebeee6f0bf0d2cf8eb08490c5c53b444587649`, HW08 local(37,49), RGBA(36,27,30,255).
