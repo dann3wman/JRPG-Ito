@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-07",
+  "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+  "default_branch": "ccr-d8829a5a-ays4x1",
+  "queue_source": {
+    "generation": 22,
+    "revision": 47,
+    "location": "default",
+    "integration_pr": 88
+  },
+  "counts": {
+    "enemies": 45,
+    "encounters": 37,
+    "rigs": 22,
+    "clips": 88,
+    "battle_rigs": 6
+  },
+  "sheets": {
+    "ainsel": {
+      "size": [
+        1024,
+        908
+      ],
+      "mode": "RGBA",
+      "sha256": "087f7b1721ab3d2476882e63eedb6cc367935800bd608b56a9fa827f0b132d13"
+    },
+    "amigara": {
+      "size": [
+        1024,
+        1221
+      ],
+      "mode": "RGBA",
+      "sha256": "a7a9e01064eda4206c772cb671aa4b318cf32a8ffd18d99e24831cd5b499a564"
+    },
+    "organ": {
+      "size": [
+        1024,
+        731
+      ],
+      "mode": "RGBA",
+      "sha256": "6fa33aea88d63ae4480a456606774d584217dc28f9cf69852abcbf8245cbac7c"
+    },
+    "orlen": {
+      "size": [
+        1024,
+        727
+      ],
+      "mode": "RGBA",
+      "sha256": "ebec12ad05c419676e7b32cc8700cdce1efa6383831abdfe88c528d490acb196"
+    },
+    "widow": {
+      "size": [
+        1024,
+        898
+      ],
+      "mode": "RGBA",
+      "sha256": "fbc8ae90c245b317f1df95f1dd0776706f09ffc38525e8bdcb689b23ff06280e"
+    },
+    "tongue": {
+      "size": [
+        1024,
+        1291
+      ],
+      "mode": "RGBA",
+      "sha256": "140d10c9d8a36731edb062a93d2d5ced2b0bf0c7f289601fe9540dd49c924e46"
+    },
+    "neighbour": {
+      "size": [
+        1024,
+        1476
+      ],
+      "mode": "RGBA",
+      "sha256": "036c4fb53118eb33e26b56ce0a06e5ee964a78de91d00f004905ce9d4c6dabb9"
+    },
+    "congregation": {
+      "size": [
+        1024,
+        1357
+      ],
+      "mode": "RGBA",
+      "sha256": "cf5993a80d7c88ebba92d383479eba839b5c218dcbb5647a7dbac6d04663b19f"
+    },
+    "facethief": {
+      "size": [
+        1024,
+        803
+      ],
+      "mode": "RGBA",
+      "sha256": "6aa9976470e54c4e31c7ca9528fe1ed885f0155b8fc0a8d5d3cd84ca26c36e56"
+    },
+    "ostrel": {
+      "size": [
+        1024,
+        1073
+      ],
+      "mode": "RGBA",
+      "sha256": "5374680cb029625c141d9cf7603d0ad64b182da610cd3c2505ac69fe19b8c1df"
+    },
+    "pipes": {
+      "size": [
+        1024,
+        1950
+      ],
+      "mode": "RGBA",
+      "sha256": "28a7b777f8324ebdae753942933ec06f5a82b210fdcdde16130809941e43e887"
+    },
+    "puppeteers": {
+      "size": [
+        1024,
+        667
+      ],
+      "mode": "RGBA",
+      "sha256": "cb16ca4565d6fb9cd90895e51257d3d5b58e9ab745a934a984cad446c45fa786"
+    },
+    "fourheard": {
+      "size": [
+        1024,
+        3342
+      ],
+      "mode": "RGBA",
+      "sha256": "60a8d8b908ccd58d7aca4f50f2d690696a87b5f59853db36edeca54a64e1c8ed"
+    },
+    "lastnote": {
+      "size": [
+        1024,
+        416
+      ],
+      "mode": "RGBA",
+      "sha256": "1633991c3b7e266ba1a6c3649bd5c7e2392eaeed85e136b72a1f9a6b5ecf9192"
+    },
+    "pelt": {
+      "size": [
+        1024,
+        363
+      ],
+      "mode": "RGBA",
+      "sha256": "1a1a4bdd786d187e7332719e6a5e77761e010226a4ec3bfcb949e5c7156559d5"
+    },
+    "wellrested": {
+      "size": [
+        1024,
+        864
+      ],
+      "mode": "RGBA",
+      "sha256": "5476ab86ad85a833e1d17faca6f075a8d6a78e6760e487e15c86e2872263fc10"
+    },
+    "lamp": {
+      "size": [
+        1024,
+        926
+      ],
+      "mode": "RGBA",
+      "sha256": "5616d8b4275fef65923253fe9df2d42ed296593890d0c4cccbebb624c1c2fe47"
+    },
+    "lakehen": {
+      "size": [
+        1024,
+        1381
+      ],
+      "mode": "RGBA",
+      "sha256": "1fc8b7e348c87056e24b6454bf7c9ad4ef66644491e4c2b094cb7c077873af12"
+    },
+    "fortyyears": {
+      "size": [
+        1024,
+        1128
+      ],
+      "mode": "RGBA",
+      "sha256": "5aa65fe5789516cb657817ec0b350274a15d8f449f11c31799b19df2b8103de1"
+    },
+    "listeners": {
+      "size": [
+        1024,
+        1198
+      ],
+      "mode": "RGBA",
+      "sha256": "ec31f5ec60ac385bad6e3ef8ed6428398674178b69bc50110d64c046d4b32c21"
+    },
+    "greyhound": {
+      "size": [
+        1024,
+        1146
+      ],
+      "mode": "RGBA",
+      "sha256": "1fede5571a561b601c0210d7f34feefab5f3eaac3514710000c9033a002c6cf9"
+    },
+    "whisperer": {
+      "size": [
+        1024,
+        1525
+      ],
+      "mode": "RGBA",
+      "sha256": "aa44629c827bc946606f1adba141e6eaaf3452f60bb61f1b5a1d645242c2d376"
+    }
+  },
+  "comparison_to_2026_12_05": {
+    "viewer": [
+      "wellrested"
+    ],
+    "scripts": [
+      "orlen",
+      "widow"
+    ],
+    "sheets": []
+  },
+  "new_tasks": [],
+  "assessment": {
+    "image_assets": "All22 sheets decode as RGBA; dimensions and SHA256 unchanged. Attachment warnings alone do not establish broken art. No new raster defect confirmed.",
+    "animation": "88 clips across22 rigs pass sampled continuity and bounds checks. Normal/slow playback not observed.",
+    "skeleton_rigging": "5368 poses and six battle mappings pass numerical parity and authoring tests. Sixteen attachment notices still require visual judgment.",
+    "enemy_ai": "All17 bestiary regressions now execute together on integrated default; every37 encounter completes five smoke battles. Existing phase, target and cadence fixes remain delivered. Inspected Pelt release and Lamp/Wick mechanics; no new confirmed independent defect.",
+    "lore": "Well-Rested viewer change is the expected B007 canon alignment. Orlen Lament and Tide-Widow script descriptions are expected B025/B003 changes. No new contradiction established."
+  },
+  "validation": {
+    "tools/check.sh": "passed, exit0",
+    "simulation_smoke_battles": 185,
+    "drift_warnings": 2,
+    "attachment_notices": 16,
+    "browser": "chromium launch failed: /usr/lib/chromium/chromium not found",
+    "balance_changes": false
+  },
+  "limits": [
+    "Bounded source and numerical audit, not proof of defect-free gameplay or art.",
+    "No normal/slow visual playback or browser layout acceptance.",
+    "Prior balance/visual limitations preserved despite integration.",
+    "No new entry implementation or baseline changes."
+  ],
+  "open_prs_checked": [
+    89,
+    90
+  ],
+  "open_pr_files": {
+    "89": [
+      "docs/animation-reviews/2026-12-06-goku-quake/README.md",
+      "docs/animation-reviews/2026-12-06-goku-quake/build-inspector.py",
+      "docs/animation-reviews/2026-12-06-goku-quake/goku-frame-review.html",
+      "docs/animation-reviews/2026-12-06-goku-quake/goku-head-continuity.6x.png",
+      "docs/animation-reviews/2026-12-06-goku-quake/repository-checks.txt",
+      "docs/animation-reviews/2026-12-06-goku-quake/review.json",
+      "docs/animation-reviews/2026-12-06-goku-quake/test-player.cjs",
+      "docs/animation-reviews/2026-12-06-goku-quake/validation.json",
+      "docs/animation-reviews/rotation.json"
+    ],
+    "90": [
+      "assets/party-fx/fuyori-esuna-v01/README.md",
+      "assets/party-fx/fuyori-esuna-v01/build.py",
+      "assets/party-fx/fuyori-esuna-v01/check-render.cjs",
+      "assets/party-fx/fuyori-esuna-v01/encode.py",
+      "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.4x.png",
+      "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.ora",
+      "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/export.cjs",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.4x.png",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.ora",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.apng",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.gif",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.html",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.mp4",
+      "assets/party-fx/fuyori-esuna-v01/kuro-ally.reused.png",
+      "assets/party-fx/fuyori-esuna-v01/layer.light.activation.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/layer.pixel.activation.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/player.template.html",
+      "assets/party-fx/fuyori-esuna-v01/render-validation.json",
+      "assets/party-fx/fuyori-esuna-v01/render.js",
+      "assets/party-fx/fuyori-esuna-v01/repository-checks.txt",
+      "assets/party-fx/fuyori-esuna-v01/review.v01.4x.png",
+      "assets/party-fx/fuyori-esuna-v01/review.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/runtime-validation.json",
+      "assets/party-fx/fuyori-esuna-v01/scene.dark.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/scene.light.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/scene.pixel-4x.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/scene.pixel-native.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/source/creation-prompt.txt",
+      "assets/party-fx/fuyori-esuna-v01/source/esuna-unbinding.generated.png",
+      "assets/party-fx/fuyori-esuna-v01/source/fuyori-esuna-cast.generated.png",
+      "assets/party-fx/fuyori-esuna-v01/test.cjs",
+      "assets/party-fx/fuyori-esuna-v01/timeline.v01.json",
+      "assets/party-fx/fuyori-esuna-v01/validate.py",
+      "assets/party-fx/fuyori-esuna-v01/validation.v01.json",
+      "docs/sprite-requests/README.md",
+      "docs/sprite-requests/fuyori-esuna-action-2026-12-07.md"
+    ]
+  }
+}
