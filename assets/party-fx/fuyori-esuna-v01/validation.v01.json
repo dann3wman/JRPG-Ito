@@ -1,0 +1,134 @@
+{
+  "fuyori-esuna-cast": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "planted_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "esuna-unbinding": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "planted_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "separate_layers": {
+    "pixel": [
+      384,
+      216
+    ],
+    "smooth_light": [
+      768,
+      432
+    ]
+  },
+  "reused_target_sha256_exact": true,
+  "apng": {
+    "decoded_frames": 83,
+    "expanded_render_slots": 264,
+    "duration_ms": 4399.999999999996,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 83,
+    "duration_ms": 4400,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 264,
+    "fps": 60,
+    "duration_ms": 4400
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 4400,
+    "integer_states": 4401,
+    "event_count": 4,
+    "gameplay_event_count": 1,
+    "status_clear_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "playback_evidence": "MP4 decoded and eight temporal samples inspected at normal timeline spacing. Native live player and continuous 1x/0.5x playback were unavailable.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "fresh_reference_inspection": "Five supplied clips materialized and four frames per stated action window inspected. This is sampled-frame inspection, not continuous playback or measured timing.",
+  "status": "built and technically checked; incomplete continuous visual review; draft",
+  "missing_formats": [],
+  "rendered_layers": {
+    "frames": 264,
+    "fps": 60,
+    "duration_ms": 4400,
+    "light_dark_stills": true,
+    "pixel_native_and_4x": true,
+    "separate_pixel_layer": [
+      384,
+      216
+    ],
+    "separate_light_layer": [
+      768,
+      432
+    ]
+  },
+  "sha256": {
+    "README.md": "5b6346d7419c0ddac05070a51857e02a4bb77ebd0b816ffa2cb7cc16c86f81df",
+    "build.py": "38b9c8bfa3e24817ab8faa03b46481c885e955723b353a3d9d7e95625250c40a",
+    "check-render.cjs": "f5309f251b8a7dd3519306d70b11d7314c5fb7c2eacb340502d7397aeecd3fcc",
+    "encode.py": "6b3c73fa02146196fccaa66c8f26358106025c02659174126bbe4c55f47316e7",
+    "esuna-unbinding.v01.4x.png": "a9ac28e66c29bf8d3e9d3786ff2f6db79e1ef8572258674b3e3a8428f6271971",
+    "esuna-unbinding.v01.ora": "364d8caea79d94dbba3719eeec0916c2e1a974b8d59ffebeaca63852864865ce",
+    "esuna-unbinding.v01.png": "ee66ab736f1d77da9a8f4a0c3ec933b6eae033757fb61b540c672798a83b0105",
+    "export.cjs": "d57d32f5763ca63f1754ce42af66f96ef9ca3691670813ef5643e42af04d2cf6",
+    "fuyori-esuna-cast.v01.4x.png": "e6f72f8410939a0b69318d6aed9723eac42b122d98b8bb311cffc6ec2942e492",
+    "fuyori-esuna-cast.v01.ora": "6dfcc5c0db29ab4481620e98aa658cda4e2f327bc3ccea8433303c4995665960",
+    "fuyori-esuna-cast.v01.png": "92ea43c36d70fe73ec66e08e4e356b225ebfcac9e0903ecd92eeac61068698f8",
+    "fuyori-esuna.v01.apng": "6f2fda514f47107da5405c6ea4c1aa52f0cb1bf8de3fdeab48b8c337da7734a6",
+    "fuyori-esuna.v01.gif": "61e301ed61ba09d76ef18c70548f4d49b7dd5c19c5e3dc5dc57022ca7a4401ad",
+    "fuyori-esuna.v01.html": "f308abc51903060a84410c3a9ce839ab31dcc484b928ff47af112bf979530947",
+    "fuyori-esuna.v01.mp4": "e1366b2c207c85f2c27a62595984ff62e6f1980269e8554af3290ad69d3d808a",
+    "kuro-ally.reused.png": "7460ab84c2ef1f42d81bf08459207401d633f8729fdaa533c941a9eb39a3aa46",
+    "layer.light.activation.v01.png": "a8b35dc0d882684269b5395c7d9a2b457f103cafe4357f812927922ea2689570",
+    "layer.pixel.activation.v01.png": "85c7ed5a7801cf03a5b166d479f4ca5ecd2d6b887767c4da1f21a7369df03518",
+    "player.template.html": "51612adba4fa94d32b4edc68afffb334a7b1687131570466c3ff27338fa85304",
+    "render-validation.json": "a7893ce111d816e829e2bba05e33edaa6378ac5be80df9dfe457b21310d9a916",
+    "render.js": "39523a32948afbf7e1a3b842474d08c15ed9ebd6138bf4fa2477ed64df8a1dfc",
+    "repository-checks.txt": "e157cd1ce71e04f214d04128f65d398e6496a2aaf48099410beee6cc1dafe270",
+    "review.v01.4x.png": "58195a282948e2cd16f5569334d4b6fb0031ea383e0ebefaf149221f54c9a804",
+    "review.v01.png": "32274408293a114a66336be17afafd5b796f0a8975b7b548be2957513d5f4245",
+    "runtime-validation.json": "08ad839ecaf1b37808d85a06ce23a9a9f965352dd206f2c110a2e0f276295a1a",
+    "scene.dark.v01.png": "2f56519edbfc6689721175a897db44fe8b916e9555405d003f9213d52eceed92",
+    "scene.light.v01.png": "6699f0111db2446939287e76971ba1a3260b87b67325fe81120284b55b878728",
+    "scene.pixel-4x.v01.png": "c429f9c3c269710f5c77acf335a13153402571e6c32c5d117a66e7a1f8e91a8f",
+    "scene.pixel-native.v01.png": "7ae631d612aa0048621f15d69f26c3f853bd58625346223329912dfe7d92027f",
+    "source/creation-prompt.txt": "1429fec1a9840ba0202b04a648d56065c4b5adec6ad3036d9a0788b77c93db3b",
+    "source/esuna-unbinding.generated.png": "8a166bc95c4963eb4e62ff98f39be86707321edea788457ffdf7928a4e3900a6",
+    "source/fuyori-esuna-cast.generated.png": "91c80e79595e7af477c51aef7232171275969a879a27700d5735412be398e573",
+    "test.cjs": "b8137ba88175799c08ef5b1fc835bcdf855dfc469173e22ee27c8ee09d168679",
+    "timeline.v01.json": "dfdbf78f35f7f14aff50e6fcbbeb4b05b2fe59dec0191e1f5c185e8206e1e995",
+    "validate.py": "247a42ecce834c69f44af2f7ad74a2af57677eff707fc8e92563e9ecd83a436c"
+  }
+}
