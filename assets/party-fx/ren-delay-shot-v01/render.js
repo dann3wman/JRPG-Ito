@@ -8,7 +8,7 @@ const env=(t,a,b,c,d)=>t<a||t>=d?0:t<b?ease((t-a)/(b-a)):t<c?1:1-ease((t-c)/(d-c
 function state(t,m){
  t=clamp(t,0,m.duration_ms);
  return {t,pose:Math.max(0,track(t,m.actor_track)),fx:track(t,m.effect_track,m.effect_start_ms),ax:280,
- tx:Math.round(keys(t,m.motion.target_x_keys)),ty:Math.round(keys(t,m.motion.target_y_keys)),ex:Math.round(t<1600?keys(t,[[1500,246],[1600,104]]):keys(t,m.motion.target_x_keys)),ey:Math.round(keys(t,[[1500,139],[1600,150]])),
+ tx:Math.round(keys(t,m.motion.target_x_keys)),ty:Math.round(keys(t,m.motion.target_y_keys)),ex:Math.round(t<1600?keys(t,[[1550,250],[1600,104]]):keys(t,m.motion.target_x_keys)),ey:Math.round(keys(t,[[1550,135],[1600,150]])),
  close:1,
  light:env(t,1490,1500,1540,1630),
  phase:t<900?'DRAW':t<1500?'AIM':t<1600?'DISCHARGE':t<1900?'CONTACT':t<2600?'RESIDUE':'RECOVERY'};
@@ -26,7 +26,7 @@ function create(make,images,m){const px=make(384,216),light=make(768,432),back=m
   if(s.fx>=0)sprite(p,images.fx,128,s.fx,s.ex,s.ey,[64,64]);
   l.clearRect(0,0,768,432);l.save();l.scale(2,2);
   function glow(x,y,r,a){if(a<=0)return;const g=l.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(219,199,160,${a})`);g.addColorStop(.4,`rgba(130,100,70,${a*.3})`);g.addColorStop(1,'rgba(40,40,60,0)');l.fillStyle=g;l.fillRect(x-r,y-r,r*2,r*2);}
-  glow(246,139,18,s.light*.35);l.restore();
+  glow(t<1500?249:250,t<1500?139:135,18,s.light*.35);l.restore();
   o.clearRect(0,0,out.width,out.height);o.imageSmoothingEnabled=false;o.drawImage(back,0,0,out.width,out.height);
   if(!pixelOnly){o.imageSmoothingEnabled=true;o.drawImage(light,0,0,out.width,out.height);}
   o.imageSmoothingEnabled=false;o.drawImage(px,0,0,out.width,out.height);

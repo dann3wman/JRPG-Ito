@@ -104,7 +104,7 @@
       "reviewed_at_utc": "2026-11-06T04:45:26.892342+00:00",
       "character": "Natsu",
       "source_library_file_id": "libfile_e687144b34488191bac515e07c4176f7",
-      "source_name": "Natsu’s Haloed Healer Sprite Sheet.png",
+      "source_name": "Natsu\u2019s Haloed Healer Sprite Sheet.png",
       "source_version": "Exact source SHA256 retained; numeric source revision unavailable",
       "source_sha256": "2bffcf6cd43b1fe6baa7b8700c9b9d1479a24efd0a935e83c609e6992f363d8c",
       "selection_reason": "Unreviewed full 54-pose sheet distinct from earlier Cure prototype; prior character Kiri. Other resolved candidates mixed-character or enemy rig sheets.",
@@ -4738,7 +4738,7 @@
         "output_opaque_colors": 5994
       },
       "repository_checks": "tools/check.sh passed; existing2 drift warnings and unrelated creature art advisories.",
-      "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12–15.5s; not live playback or measured rhythm.",
+      "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12\u201315.5s; not live playback or measured rhythm.",
       "remaining_issues": [
         "Live before/after playback unavailable: cloud player ERR_CONNECTION_REFUSED, failed-page observation denied by URL policy.",
         "5994-colour source shading and head/hair/hand/boot volume drift remain; no professional-animation pass.",
@@ -4897,6 +4897,141 @@
       "publication_status": "Draft required. Final commit SHA and PR URL recorded in persistent Library rotation after publication.",
       "persistent_rotation_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
       "next_selection": "Rotate to next eligible character; do not repeat this boot-pixel repair or count this partial review as a pass."
+    },
+    {
+      "review_id": "2026-12-08-ren-delay-shot",
+      "date": "2026-12-08",
+      "character": "Ren",
+      "action": "Delay Shot",
+      "selected_sheet_count": 1,
+      "status": "canonical_integration_corrected_live_playback_and_artistic_review_incomplete",
+      "selection": "Ren last reviewed November26; next least-recent eligible named character after Goku December6. Known canonical renderer defect prioritized. Open PRs89,90,91 inspected; no duplicate Ren review.",
+      "source": {
+        "default_branch": "ccr-d8829a5a-ays4x1",
+        "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "path": "assets/party-fx/ren-delay-shot-v01/ren-shooting.v01.png",
+        "sha256": "dfab49ce1b1041b39570bb423d01dd7f4df0286ace1f381af9fb31aabc30d661",
+        "library_id": "libfile_fde3_f-7f03f5d9b2d4819190acead8427ab564_5857d73f1cec8191b4bdff001e4a3037",
+        "parity": "Fresh Library v02 sheet, repository v02 and canonical v01 are byte-identical. v02 renderer correction is merged but missing from canonical player. No newer art overwritten.",
+        "rotation_reconciliation": "Library v35 contains35 historical entries; repository contains34 with differing publication fields. Each history retained; append this review separately rather than silently replace either history."
+      },
+      "sequences": [
+        "Delay Shot: RD01 ready, RD02 grip, RD03 raise, RD04 aim, RD05 recoil, RD06 re-aim, RD07 lower, RD08 settle, RD01 terminal"
+      ],
+      "geometry": {
+        "atlas": [
+          384,
+          192
+        ],
+        "cell": [
+          96,
+          96
+        ],
+        "grid": [
+          4,
+          2
+        ],
+        "order": "row-major",
+        "pivot": [
+          48,
+          86
+        ],
+        "safe_padding": 8,
+        "opaque_colors": 24,
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "actor_exposures_ms": [
+        [
+          0,
+          400
+        ],
+        [
+          1,
+          250
+        ],
+        [
+          2,
+          250
+        ],
+        [
+          3,
+          600
+        ],
+        [
+          4,
+          100
+        ],
+        [
+          5,
+          300
+        ],
+        [
+          6,
+          350
+        ],
+        [
+          7,
+          350
+        ],
+        [
+          0,
+          1000
+        ]
+      ],
+      "duration_ms": 3600,
+      "loop": false,
+      "timing_assumptions": [],
+      "defects": [
+        "Merged muzzle attachment correction not propagated to canonical renderer, embedded HTML or baked exports."
+      ],
+      "changes": [
+        "Apply existing v02 renderer: flash stays at recoil muzzle(250,135) for1500..1550ms; projectile travels during1550..1600ms; soft light follows aim/recoil muzzle.",
+        "Update timeline and builder motion metadata. Rebuild canonical HTML, APNG, GIF, MP4. Add renderer-parity and muzzle/contact regression checks."
+      ],
+      "actor_pixels_changed": false,
+      "actor_timing_changed": false,
+      "event_timing_changed": false,
+      "validation": [
+        "All eight actor cells visually inspected at4x; final discharge frames90..95 inspected as stills.",
+        "3601 canonical renderer states equal merged v02; explicit muzzle hold and1600ms contact checks pass.",
+        "Builder motion/review metadata equals delivered timeline; renderer bytes equal v02.",
+        "Native sheet hash equal across fresh Library and both repository versions.",
+        "Bounds, pivots, binary alpha,24-color actor palette, fixed boots, exact4x and ORA recomposition pass.",
+        "216 decoded APNG render slots equal canonical exports; GIF exposure total3600ms and MP4 216 frames at60fps validated.",
+        "tools/check.sh exit0; two existing Quick Song/Delay drift warnings and16 unrelated art notices remain documented.",
+        "git diff --check passes."
+      ],
+      "live_playback_inspected": false,
+      "engine_tested": false,
+      "artistically_approved": false,
+      "remaining_issues": [
+        "Native playback surface unavailable; prior cloud-local denial not bypassed. Normal and half-speed playback not visually inspected this run.",
+        "Pistol/hand cluster, hat/face/coat continuity and perceived weight/arcs require artistic review; not a professional-animation pass.",
+        "No fresh continuous reference-video rhythm comparison completed.",
+        "Standalone8-pose action; engine integration and54-frame importer compatibility not verified."
+      ],
+      "outputs": {
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-a423344b11788191be25be8f3427f509_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-30db28f8a4f88191bd65e7fe06d0fe98_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-75591d7fbfec8191bdf122b55777c4b0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-8cb20e08b20c8191a1df8e6c92d76aa1_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "assets/party-fx/ren-delay-shot-v01/timeline.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-48fbd88da6048191bc80e4ddf4e06973_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "assets/party-fx/ren-delay-shot-v01/validation.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-f223e339d370819187a1d30d4df0079e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "docs/animation-reviews/2026-12-08-ren-delay-shot/canonical-discharge.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-5cca3c5c49c48191b7a81a3fb46a8e0a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-1a170f01b514819192c18a20b86c1d1a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "review.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-d60aeef097788191a8cd066e538b4f8d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "reused_evidence": "assets/player-sheets/ren-delay-shot-v02 contains unchanged native PNG, ORA,4x sheet and before/after normal3600ms/slow7200ms pixel-only previews; all retained with existing Library links in November26 README.",
+      "publication": {
+        "branch": "animation-review/2026-12-08-ren-delay-shot",
+        "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "commit_sha": "b72282723024da492186a088d55d06d86afde72b",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/92",
+        "draft": true
+      }
     }
   ]
 }
