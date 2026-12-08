@@ -27,14 +27,14 @@
   },
   "review_and_scene_exact_4x": true,
   "apng": {
-    "decoded_frames": 33,
+    "decoded_frames": 31,
     "expanded_render_slots": 216,
     "duration_ms": 3600.000000000001,
     "all_rgba_matches_renderer": true,
     "num_plays": 1
   },
   "gif": {
-    "decoded_frames": 33,
+    "decoded_frames": 31,
     "duration_ms": 3600,
     "role": "quantised 2x viewing derivative; not palette authority"
   },
@@ -74,20 +74,20 @@
   },
   "sha256": {
     "README.md": "14c52c8e2d740569cf9774808800b00f03d5ee4f2ed04b3bbb0a42b83a67fe39",
-    "build.py": "9ca28de0afd52ad7c3271e9007af5c0865663837545be32e9528ab915cec9f1b",
+    "build.py": "a6f45210773b40b2cb53dd3e999a5da2793ee1fd7b938d343254c1013bd05c4a",
     "check-render.cjs": "c82c444e868020ff7c6cb2ee751309c1d23bb722f423c103c60308cac2275d1c",
     "encode.py": "3a21231051ca2c1e795752b66ae1e77022acf0a353972e31dc2a87953d2e05a9",
     "export.cjs": "99190f569970054c2dd28734b9d3aa80da81965e65a835cf3a4d92681752ba9a",
     "player.template.html": "958d0d50d2b4a7c83d74dcef5e517452c2a884d4bec0d461e688eeb28f98071c",
-    "ren-delay-shot.v01.apng": "d8883b9d0e47ae7a3ef288945049af6b703babbe6abc7614bbf5ceac9c93b01a",
-    "ren-delay-shot.v01.gif": "e5c68e2f7dbca92ab4f24c8f71cdd26913b50fb9ed05b8926b5b9c9d74536f38",
-    "ren-delay-shot.v01.html": "b28b37ab773290fc2a835063ab4bea1d178871015e8592a6f3f722dc20e7fb25",
-    "ren-delay-shot.v01.mp4": "f0e2cffa8f955751c7d2d52e1e085c1016d5053cf6fced6c82f74e2fe13c4c5f",
+    "ren-delay-shot.v01.apng": "1877f09608044da6804f107e2aa09df29d43e81e80e0c97a06da14e13f1e23ae",
+    "ren-delay-shot.v01.gif": "509518ce3e4dbf228e47d646963d4e15e6f3df8177915f00649b843f84f408d7",
+    "ren-delay-shot.v01.html": "49f6d6c7a61812ac47a0a1ae600e2e9682894fb34aaf97978ea43961c008b28b",
+    "ren-delay-shot.v01.mp4": "e441b90003d20972f1de9c6a6351b34851de8f2bd59166610aa0e81a258751ed",
     "ren-shooting.v01.4x.png": "934c67d56a3d996e00548f727035f04ac1a806b0bde18f7c45dfe3a385ad57b9",
     "ren-shooting.v01.ora": "dd90ab2509e28bf7f84112ea2de1504fd713daa94895f6247d4d8b661131831f",
     "ren-shooting.v01.png": "dfab49ce1b1041b39570bb423d01dd7f4df0286ace1f381af9fb31aabc30d661",
     "render-validation.json": "8da4a3d32e9c398b381dc2d1b6b70fa2c73505b5e258723c3b0d14215d2db6a5",
-    "render.js": "ba26439bd658951df0fbd51dc673a6a1cdac5e180f9ca2e8ed8ddfe68198c617",
+    "render.js": "ce31b035a403e73d3cdd7dcaa47b29ec6248b0fcaeb52234a40e9512b5c05f51",
     "repository-checks.txt": "c8a3cf65394b77d14c170ff19e2b2ab141e9f1522da6debaea9b6a779ec42ab3",
     "review.v01.4x.png": "8fceb8e0307fcd979f4961e767a0c538172567610c304aa108eb12f059520efa",
     "review.v01.png": "47c0b943c19bebd1ccce64951bfb4eb54f2e51f9ace6da803fef69aeaae584e8",
@@ -103,8 +103,8 @@
     "source/ren-shooting.generated.png": "51d3639763c161cf11827c9adb5bad2f96b827bed4dd770678c43ba87b145118",
     "source/shot-impact.generated.png": "d6975d5160879f89359bc9e8ca4808a0e17d458b515e83f86d75c5393d571f0b",
     "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
-    "test.cjs": "062285329f7c57f15466ae41bd99ad44e7e232c8b12c6de4dedea252439e4576",
-    "timeline.v01.json": "bb4797749ebee819953c1006346a757399a3965c2ee0a6277960e33f5f957165",
+    "test.cjs": "8e6abde46dee19dfd09f08d98a9c15e41b33f4c81329ee78327bf19ee9083aa0",
+    "timeline.v01.json": "82b3ef9266bc21f4083c29d61a0167dec4b7d1fd5db36eae4ccd1e06fabb8412",
     "validate.py": "af266242c75c0f55388819b6a05678d2f0c9c687807040affa4e530cb0055e09"
   }
 }

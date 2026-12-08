@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-08 · Ren · Delay Shot canonical player integration
+- **Reported problem:** the merged v02 review fixed muzzle attachment, but the canonical v01 player and exports still used the old renderer.
+- **Original generation:** canonical flash drifted from (246,139) toward the target during1500..1600ms instead of staying on recoil muzzle (250,135) during its50ms exposure.
+- **Root cause:** tooling; correction remained in a review-only package after merge.
+- **Solution implemented:** adopt the existing v02 renderer in the canonical package; synchronize timeline and builder metadata; regenerate HTML, APNG, GIF and MP4. Actor PNG/ORA, pose holds and1600ms impact unchanged.
+- **Verification:** 3601 integer-time states match v02; explicit muzzle hold/contact assertions, builder metadata parity, decoded exports and repository checks pass. All eight actor cells and rebuilt discharge samples inspected as stills. Live playback and engine inspection incomplete; draft, no artistic pass.
+- **Rule for next time:** verify the active player and baked exports contain the correction, not only a review package. Keep a renderer-parity regression check when integrating an existing fix.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
