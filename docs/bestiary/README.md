@@ -1,10 +1,12 @@
 # Bestiary refinement queue
 
-Updated 2026-12-06. Generation22, revision47. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-08. Generation24, revision50. [Tracker](refinement-queue.json).
 
-No entry changed: the refreshed bounded audit found no new confirmed refinement. **Actionable pending:0. Blocked:6.** Next: outstanding visual checks when feasible, otherwise a fresh source audit. All25 prior task records and delivery states preserved.
+No entry changed: no new confirmed, feasible refinement emerged. **Actionable pending: 0. Blocked: 6.** Next: outstanding visual checks when feasible, otherwise a fresh source audit.
 
-[Review](reviews/2026-12-06-audit.md) · [Audit evidence](reviews/2026-12-06-audit.json) · [Checks](reviews/2026-12-06-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/87). Commit: `a82ea73d7a5acdefc1607a642f765fef7d4f0e2a`.
+[Review](reviews/2026-12-08-audit.md) · [Evidence](reviews/2026-12-08-audit.json) · [Checks](reviews/2026-12-08-checks.txt) · [Draft PR](PENDING_PR). Audit commit: `PENDING_COMMIT`.
+
+Default remains `98dd195aeba2c73e7c2726251a20ee7966f413a1`. PR91 generation23/revision49 is the newest queue. All25 historical task records are preserved; these statuses are not a new assertion of merge or visual acceptance. PR88 integration context remains documented in the previous audit. PR89/90/92/93 have no bestiary overlap.
 
 | ID | Entry | Task | Status | Delivery |
 | --- | --- | --- | --- | --- |
@@ -36,10 +38,6 @@ No entry changed: the refreshed bounded audit found no new confirmed refinement.
 
 ## Audit and workflow
 
-Current default: `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`. Incoming tracker: PR85 generation21/revision45. New PR86 concerns Natsu Cura party art without bestiary overlap. Historical evidence absent from default remains in its linked delivery PRs. No unmerged implementation copied.
+Fresh counts:45 enemies,37 encounters,22 rigs,88 clips and6 battle mappings. All22 sheets decode and match December7 hashes. Repository checks pass, including17 bestiary regressions,5368 sampled poses and185 encounter smoke battles. Two existing drift warnings and16 attachment notices remain.
 
-Fresh counts:45 enemy records,37 encounters,22 rigs,88 clips,6 battle mappings. All22 sheet hashes and viewer/script metadata match December5. tools/check.sh passed with two existing drift warnings and16 attachment notices. This does not certify artwork visually.
-
-B004/5/6/8 need normal/slow playback and visual validation; Chromium remains missing. B010 needs the finale design decision; B011 needs encounter capabilities. Original blocker history is preserved.
-
-Each run reconciles current default and bestiary heads, checks overlapping work, and selects one justified independent task. An empty queue triggers a new audit. Do not reimplement delivered tasks, manufacture changes, merge, or count draft work as accepted.
+Local Chromium is missing its executable. B004/B005/B006/B008 still need visual validation; B010 its finale decision; B011 encounter capabilities. No new tasks manufactured, no prior implementation repeated. Each run reconciles queue sources and reevaluates all five categories when no actionable tasks remain.
