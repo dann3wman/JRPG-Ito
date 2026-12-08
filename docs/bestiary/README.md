@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-08. Generation24, revision50. [Tracker](refinement-queue.json).
+Updated 2026-12-08. Generation24, revision51. [Tracker](refinement-queue.json).
 
 No entry changed: no new confirmed, feasible refinement emerged. **Actionable pending: 0. Blocked: 6.** Next: outstanding visual checks when feasible, otherwise a fresh source audit.
 
-[Review](reviews/2026-12-08-audit.md) · [Evidence](reviews/2026-12-08-audit.json) · [Checks](reviews/2026-12-08-checks.txt) · [Draft PR](PENDING_PR). Audit commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-08-audit.md) · [Evidence](reviews/2026-12-08-audit.json) · [Checks](reviews/2026-12-08-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/94). Audit commit: `3843c911ac4559e8cd62c204fbfae091d89ebc3e`.
 
 Default remains `98dd195aeba2c73e7c2726251a20ee7966f413a1`. PR91 generation23/revision49 is the newest queue. All25 historical task records are preserved; these statuses are not a new assertion of merge or visual acceptance. PR88 integration context remains documented in the previous audit. PR89/90/92/93 have no bestiary overlap.
 
