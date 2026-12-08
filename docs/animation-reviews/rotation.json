@@ -5020,14 +5020,16 @@
         "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-8cb20e08b20c8191a1df8e6c92d76aa1_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
         "assets/party-fx/ren-delay-shot-v01/timeline.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-48fbd88da6048191bc80e4ddf4e06973_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
         "assets/party-fx/ren-delay-shot-v01/validation.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-f223e339d370819187a1d30d4df0079e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
-        "docs/animation-reviews/2026-12-08-ren-delay-shot/canonical-discharge.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-5cca3c5c49c48191b7a81a3fb46a8e0a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+        "docs/animation-reviews/2026-12-08-ren-delay-shot/canonical-discharge.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-5cca3c5c49c48191b7a81a3fb46a8e0a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "README.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-1a170f01b514819192c18a20b86c1d1a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "review.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-d60aeef097788191a8cd066e538b4f8d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
       },
       "reused_evidence": "assets/player-sheets/ren-delay-shot-v02 contains unchanged native PNG, ORA,4x sheet and before/after normal3600ms/slow7200ms pixel-only previews; all retained with existing Library links in November26 README.",
       "publication": {
         "branch": "animation-review/2026-12-08-ren-delay-shot",
         "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
-        "commit_sha": null,
-        "pr_url": null,
+        "commit_sha": "b72282723024da492186a088d55d06d86afde72b",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/92",
         "draft": true
       }
     }

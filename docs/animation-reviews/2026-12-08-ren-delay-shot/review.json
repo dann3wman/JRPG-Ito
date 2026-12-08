@@ -126,8 +126,8 @@
   "publication": {
     "branch": "animation-review/2026-12-08-ren-delay-shot",
     "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
-    "commit_sha": null,
-    "pr_url": null,
+    "commit_sha": "b72282723024da492186a088d55d06d86afde72b",
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/92",
     "draft": true
   }
 }

@@ -59,3 +59,7 @@ The [existing native PNG, editable ORA,4x sheet and before/after normal/slow pre
 - [timeline.v01(1).json](https://chatgpt.com/library?file_id=libfile_fde3_f-48fbd88da6048191bc80e4ddf4e06973_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [validation.v01.json](https://chatgpt.com/library?file_id=libfile_fde3_f-f223e339d370819187a1d30d4df0079e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [canonical-discharge.4x.png](https://chatgpt.com/library?file_id=libfile_fde3_f-5cca3c5c49c48191b7a81a3fb46a8e0a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
+
+## Publication
+
+[Draft PR92](https://github.com/dann3wman/JRPG-Ito/pull/92), branch `animation-review/2026-12-08-ren-delay-shot`, asset commit `b72282723024da492186a088d55d06d86afde72b`. The following publication-record commit changes only review records. No merge or auto-merge.
