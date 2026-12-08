@@ -1,0 +1,10 @@
+Use case: stylized-concept
+Asset type: production 16-bit JRPG battle-animation source sheets
+Primary request: Build exactly one Sayo Counter-Melody action with eight coherent full-body actor keys and eight substantial unbinding effect drawings. Preserve Sayo's silver hair, pale blue and ivory choir dress, charcoal boots, tuning fork, and exactly two following choir faces. The motion progresses from listening and guarded anticipation through a sharp tuning-fork strike, sung counter-note, sustained ward, and recovery. The effect progresses from an incoming black-violet waveform through widening ivory counter-arcs, a crossed tuning-fork lattice, a closed-mouth seal, fracture, hollow ward, and residue.
+Composition: each source sheet is four columns by two rows, row-major, transparent, with equal isolated cells and generous clear margins. Actor feet and body centre stay registered. Effects share a consistent centre anchor.
+Style: crisp hand-placed-looking 16-bit pixel art with controlled ivory, silver, slate-blue, pale-violet, charcoal, and near-black colours. Dark one-native-pixel-style contours, deliberate clusters, clean negative space, restrained dithering only inside broad effect forms.
+Constraints: no background, shadow, labels, dividers, musical-note symbols, generic magic circles, explosion, blur, antialiased haze, random particle cloud, character redesign, added faces, or missing tuning fork. Smooth light is rendered separately at runtime.
+
+Actor source sequence: ready; listening with hand near ear; compressed anticipation with fork across chest; crossed-arm throat guard; tuning-fork strike; counter-note apex with fork upright and palm extended; sustained ward with choir mouths open; controlled recovery.
+
+Effect source sequence: incoming dark waveform; waveform folding around two ivory arcs; twin arcs around a voice slit; crossed tuning-fork lattice; closed-mouth seal with three staff bars; trapped waveform fracture; hollow ward ring; three ivory residues and a dark curl.

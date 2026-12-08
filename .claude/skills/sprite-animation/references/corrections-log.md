@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-08 · Sayo · Counter-Melody source scale
+- **Reported problem:** the initial cleaned actor keys reached local rows 6 and 7, inside the required eight-pixel safety margin.
+- **Original generation:** proportional 4 x 2 source slices were fitted into 96-pixel cells with inset 8 and fixed bottom y=86.
+- **Root cause:** the generated hair and choir silhouette height plus the fixed baseline left only six to seven pixels of top clearance.
+- **Solution implemented:** increase the common actor fit inset from 8 to 10 while preserving bottom y=86, the planted-boot patch, proportions, pivots, and timing; rebuild every derivative.
+- **ChatGPT revision:** none; the original generated raster was retained.
+- **Rule for next time:** validate every cell's actual occupied bounds after registration, not only the requested fit box.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
