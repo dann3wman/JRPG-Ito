@@ -1,0 +1,131 @@
+{
+  "tetsugi-counter": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "counter-ward": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "actor_common_baseline": {
+    "lowest_occupied_row": 85,
+    "pivot_y": 87,
+    "all_frames_match": true
+  },
+  "review_and_scene_exact_4x": true,
+  "separated_layers": {
+    "pixel": [
+      384,
+      216
+    ],
+    "smooth_light": [
+      768,
+      432
+    ]
+  },
+  "apng": {
+    "decoded_frames": 139,
+    "expanded_render_slots": 240,
+    "duration_ms": 3999.999999999994,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 139,
+    "duration_ms": 4000,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 240,
+    "fps": 60,
+    "duration_ms": 4000
+  },
+  "terminal_matches_initial_pixels": true,
+  "self_contained_player_controls_present": true,
+  "gameplay_event_count": 1,
+  "runtime": {
+    "track_totals": true,
+    "integer_states": 4001,
+    "event_count": 4,
+    "gameplay_event_count": 1,
+    "counter_pose_and_effect_sync": true,
+    "seek_dispatches_events": false,
+    "replay_resets": true,
+    "pause_holds": true,
+    "normal_half_speed_logic": true,
+    "terminal_cleanup": true,
+    "ui_interactions_live_verified": false
+  },
+  "rendered_layers": {
+    "samples": 401,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "matched_reference_continuous_playback": false,
+    "generated_sources_and_contact_sheet_inspected": true,
+    "sampled_video_frames_inspected": true,
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistic_approval": false,
+    "engine_tested": false,
+    "live_playback": "Unavailable in this workspace; rendered frames and sampled reference windows were inspected, so package remains a playable draft",
+    "browser_controls_live_verified": false
+  },
+  "status": "built, exported, and technically checked; incomplete continuous visual review; draft",
+  "missing_formats": [],
+  "sha256": {
+    "README.md": "897678be312a5c5928b4b4291acf47b0c7cf18f23e8069b2fb612a760f38eb58",
+    "build.py": "bacad88cd245866bb56e64e84805f5fbc46a2a7812bc7a215a6f4949658f9e4b",
+    "check-render.cjs": "83910a35511139df0d86b2b0a7977a41a03d09caa032e171ec954f74b202ee09",
+    "counter-ward.v01.4x.png": "a5ccfa25701abb1065eae22c90f1bb2170ebea7c4765a86e8b55ee2d0acee515",
+    "counter-ward.v01.ora": "090f19b858f4c16c02435db4df8d79c04f93504ecd20ac98013831efe1f4f258",
+    "counter-ward.v01.png": "f2ab8b01da8b847f316bff2ebd5810ea661cbdfc2f497bc3d4bf08d7cf63399e",
+    "encode.py": "5542e32ad07ade92bae085bbe87d5f6a7b67e5f50e73b9671144704690201f32",
+    "export.cjs": "075f9c758b378cc22bebfc2b86afff77993a8775449fa654712b860dd27f83b4",
+    "player.template.html": "20296fbe85215248233e83af9442d6842fede85afcbce80ecd17a1aa68a05484",
+    "render-validation.json": "5b4292e387cf92a64e31103121643d1df9c41abab196ed7ce6b24cafcf955b71",
+    "render.js": "15e58a75762237c10e953228b1a453c390f46a0f229a8a5c292d2fd58f7f462c",
+    "repository-checks.txt": "841286a863c8d2042e6b440a207d1fdc7675476038828ee18cc3d0a65c742229",
+    "review.v01.4x.png": "a109f6f9f81b5da29f00719519be34a343d15ac520c41d43f17bf9f182d87ecf",
+    "review.v01.png": "b87c4e10b06ad8f3f26231c22e93ba5dc7b0b0907caec13074d8319b8450549a",
+    "runtime-validation.json": "f86b446d640dbfd57b71f7056795887aabf38a4d1b75d4199a8ba8e665e13fbc",
+    "scene.dark.v01.png": "728522f5cc5d39b86d39736bf2a49910eecfdae2f0655d184b619fc962bf0e26",
+    "scene.light-layer.v01.png": "8c783683176c2f01c7ea963013ee95904169aed7b3961a2b154a55514b01c4c1",
+    "scene.light.v01.png": "42b8c5fa11b259770ee76da3ac73b2671fe293339bccb52b0103f25db5a94789",
+    "scene.pixel-4x.v01.png": "b390c7f790a8a251461c23d6551a76c5dff3da3c2d08b4a4d8390d9eca62d057",
+    "scene.pixel-layer.v01.png": "284c3dd54157622d6785667bdee60d3f0e8951a633f5958ffdd078955f47f220",
+    "scene.pixel-native.v01.png": "d35dfebcfc929a1c7a42100d80add40507906b9e18ef6e1459f0aff8e08dc749",
+    "source/counter-ward.generated.png": "88fbe1c7ec609349b8808088cffe5dfcbb9740e726e0d4f30950649b6e17643f",
+    "source/generation-prompts.txt": "d2da3fd2cd942dae830f66a1309c6d66caecf8d91d7d5333d88ef21cb3fa3c26",
+    "source/tetsugi-counter.generated.png": "a2ef513dbfe6887749edacc2eadbbbe0476d3198293ff1c1684abe605c9fcabf",
+    "test.cjs": "4aad370490b4d350fcbad9b2e10e31ad2f04036886c83839bbca05e54fa62280",
+    "tetsugi-counter.v01.4x.png": "66bd85aa67b11b7d80e7e6b19a028842f2dc0d4bcf257ac87e7ef6897132dd16",
+    "tetsugi-counter.v01.apng": "1c785fe584f3e2d9995639034830d90e251474fde11ea67b077746f711b3b3dd",
+    "tetsugi-counter.v01.gif": "b9cc13ab3635bfc4a2ea2b8c4efb81ced64ce82e9eceffaa5b73bddff7bed325",
+    "tetsugi-counter.v01.html": "2223eaa18df0c5a384cff6034281942c94cf3a0bdf08fd4220fa8e8500346173",
+    "tetsugi-counter.v01.mp4": "a1bd826385e8b8f387426b4f4319bd2878705a00830143fd544cec42190cb730",
+    "tetsugi-counter.v01.ora": "601da6b3afdc2ad66d196066815bcacc213be7dc821d3f397469be15b118dd2e",
+    "tetsugi-counter.v01.png": "28a22a7c4ca7af86593d7f98bfdf4b8d98f3a89b55686ee1813105df8befb60f",
+    "timeline.v01.json": "1163c51ebc47058d91ea95e871c832e44e3055902376d79021c725a4ec7004fa",
+    "validate.py": "350713e83f89a040191190d542282fcf3985611dee57cde83a674f6fa9185748"
+  }
+}

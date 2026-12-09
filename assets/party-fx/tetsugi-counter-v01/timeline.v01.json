@@ -1,0 +1,637 @@
+{
+  "action": "Tetsugi: Counter",
+  "version": 1,
+  "duration_ms": 4000,
+  "fps": 60,
+  "loop": false,
+  "terminal": "ward hidden; actor returned to ready; persistent Counter state remains engine-owned",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      236,
+      180
+    ],
+    "effect_pivot": [
+      236,
+      137
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "tetsugi-counter": {
+      "file": "tetsugi-counter.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#EBCDB1",
+        "#E7BD9B",
+        "#DDB291",
+        "#B69071",
+        "#AD896A",
+        "#A78869",
+        "#A68063",
+        "#8C725E",
+        "#8D5B46",
+        "#645347",
+        "#644635",
+        "#524336",
+        "#543D2F",
+        "#593124",
+        "#43372E",
+        "#3B2E26",
+        "#2E211B",
+        "#16100E",
+        "#0B0807",
+        "#080505",
+        "#050404",
+        "#040202",
+        "#020101",
+        "#000000"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "TC01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            34,
+            19,
+            62,
+            86
+          ]
+        },
+        {
+          "id": "TC02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            33,
+            22,
+            64,
+            86
+          ]
+        },
+        {
+          "id": "TC03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            29,
+            20,
+            58,
+            86
+          ]
+        },
+        {
+          "id": "TC04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            29,
+            19,
+            58,
+            86
+          ]
+        },
+        {
+          "id": "TC05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            34,
+            20,
+            62,
+            86
+          ]
+        },
+        {
+          "id": "TC06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            25,
+            20,
+            65,
+            86
+          ]
+        },
+        {
+          "id": "TC07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            26,
+            20,
+            59,
+            86
+          ]
+        },
+        {
+          "id": "TC08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            28,
+            20,
+            59,
+            86
+          ]
+        }
+      ]
+    },
+    "counter-ward": {
+      "file": "counter-ward.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#FCF9EE",
+        "#F7EDDB",
+        "#ECDECB",
+        "#DDCDB9",
+        "#CDBBA7",
+        "#BBAB98",
+        "#AF9A86",
+        "#9A8A7A",
+        "#8C7767",
+        "#8D543D",
+        "#63584D",
+        "#4A3A31",
+        "#49251A",
+        "#2D241F",
+        "#221D19",
+        "#191311"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "CW01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            58,
+            55,
+            68,
+            65
+          ]
+        },
+        {
+          "id": "CW02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            31,
+            47,
+            96,
+            74
+          ]
+        },
+        {
+          "id": "CW03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            32,
+            36,
+            94,
+            85
+          ]
+        },
+        {
+          "id": "CW04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            34,
+            28,
+            93,
+            92
+          ]
+        },
+        {
+          "id": "CW05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            32,
+            23,
+            95,
+            95
+          ]
+        },
+        {
+          "id": "CW06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            33,
+            31,
+            99,
+            87
+          ]
+        },
+        {
+          "id": "CW07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            36,
+            32,
+            90,
+            86
+          ]
+        },
+        {
+          "id": "CW08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            42,
+            31,
+            92,
+            100
+          ]
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 250
+    },
+    {
+      "frame": 2,
+      "ms": 300
+    },
+    {
+      "frame": 3,
+      "ms": 450
+    },
+    {
+      "frame": 4,
+      "ms": 500
+    },
+    {
+      "frame": 5,
+      "ms": 550
+    },
+    {
+      "frame": 6,
+      "ms": 350
+    },
+    {
+      "frame": 7,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1000
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 200
+    },
+    {
+      "frame": 1,
+      "ms": 250
+    },
+    {
+      "frame": 2,
+      "ms": 300
+    },
+    {
+      "frame": 3,
+      "ms": 400
+    },
+    {
+      "frame": 4,
+      "ms": 450
+    },
+    {
+      "frame": 5,
+      "ms": 350
+    },
+    {
+      "frame": 6,
+      "ms": 300
+    },
+    {
+      "frame": 7,
+      "ms": 200
+    }
+  ],
+  "effect_start_ms": 700,
+  "effect_hide_ms": 3150,
+  "cues": [
+    {
+      "name": "brace",
+      "ms": 850,
+      "kind": "visual"
+    },
+    {
+      "name": "counter_armed",
+      "ms": 1900,
+      "kind": "gameplay"
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3150,
+      "kind": "visual"
+    },
+    {
+      "name": "action_complete",
+      "ms": 4000,
+      "kind": "visual"
+    }
+  ],
+  "gameplay_events": [
+    {
+      "name": "counter_armed",
+      "ms": 1900,
+      "policy": "arms existing Counter-until-next-turn rule; retaliation remains engine-owned"
+    }
+  ],
+  "motion": {
+    "caster": "fixed feet; eight distinct drawn keys and nine exposures; no runtime actor transform",
+    "ward": "eight distinct drawn keys at fixed integer pivot; no runtime scale, rotation, or random offset",
+    "smooth_light": "deterministic opacity envelopes only"
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear ward light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "actor and counter ward",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "activation glint",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

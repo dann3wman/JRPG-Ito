@@ -1,0 +1,13 @@
+{
+  "track_totals": true,
+  "integer_states": 4001,
+  "event_count": 4,
+  "gameplay_event_count": 1,
+  "counter_pose_and_effect_sync": true,
+  "seek_dispatches_events": false,
+  "replay_resets": true,
+  "pause_holds": true,
+  "normal_half_speed_logic": true,
+  "terminal_cleanup": true,
+  "ui_interactions_live_verified": false
+}
