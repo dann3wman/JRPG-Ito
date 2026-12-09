@@ -5,9 +5,9 @@
   "default_branch_at_audit": "ccr-d8829a5a-ays4x1",
   "source_commit": "c1840737fef12061165ef6bb553e7bfa166b717b",
   "created_at": "2026-11-14",
-  "updated_at": "2026-12-06",
-  "generation": 22,
-  "revision": 47,
+  "updated_at": "2026-12-09",
+  "generation": 25,
+  "revision": 52,
   "tracker_path": "docs/bestiary/refinement-queue.json",
   "initial_branch": "bestiary/2026-11-14-tongue-rescue-telegraph",
   "selection_policy": "Confirmed correctness/readability defects first, then measured encounter problems, existing asset integration, canon alignment, and evidence-led visual review. Prefer one feasible entry per run; notices alone are not proven defects.",
@@ -875,82 +875,70 @@
         "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/80",
         "implementation_commit": "a38b2d1ca28445d997c1e158e5d52b1c5488bb05"
       }
+    },
+    {
+      "id": "B026",
+      "rank": 26,
+      "entry": "Lamp Hollow",
+      "category": "lore",
+      "title": "Replace visible rig terminology with the canonical hair-wick premise",
+      "status": "delivered_for_review",
+      "scope": "RIGS.lamp.lore plus preservation of rig note in a source comment.",
+      "evidence": [
+        "Viewer displays RIGS.lamp.lore through textContent; current prose describes a two-bone chain.",
+        "Design Chapter6 places the lamps on Kuro's street; docs/bosses/lamp.md identifies the wicks as hair.",
+        "Existing lamp sheet contains a sleeping face in its glass, retained in the new text."
+      ],
+      "rationale": "An early story boss gets readable canon-based lore without waiting for rig integration; no established origin or mechanic is invented.",
+      "depends_on": [],
+      "acceptance": [
+        "Visible lore contains Kuro's street and hair wicks, retains the sleeping face, and omits bone/rig terminology.",
+        "No new origin explanation, outcome, combat rule, asset or animation change.",
+        "Real viewer loader returns new prose; runtime checks and exact source diff recorded."
+      ],
+      "implemented_at": "2026-12-09",
+      "branch": "bestiary/2026-12-09-lamp-lore",
+      "review": "docs/bestiary/reviews/2026-12-09-lamp-lore.md",
+      "validation": {
+        "canon": "Compared design Chapter6, Lamp spec, active script, house voice and glossary.",
+        "visual": "Existing lamp.webp inspected. No playback, browser layout or art approval claimed. B004 remains blocked.",
+        "checks": "Viewer loader passes. Full tools/check.sh attempted; incomplete checkout creates missing-document links. Separate runtime suite results recorded in review.",
+        "remaining": "Editorial/browser layout review and full-check rerun on complete checkout."
+      },
+      "delivery": {
+        "pr_url": "PENDING_PR",
+        "implementation_commit": "PENDING_COMMIT",
+        "state": "draft",
+        "merged": false
+      }
     }
   ],
-  "last_run_source_commit": "b5d0e9f9ac45c21b2acf28784d75fd977d35eb91",
+  "last_run_source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
   "last_run_open_prs_checked": [
-    86,
-    85,
-    84,
-    83,
-    82,
-    81,
-    80,
-    79,
-    78,
-    77,
-    76,
-    75,
-    74,
-    73,
-    72,
-    71,
-    70,
-    69,
-    68,
-    67,
-    66,
-    65,
-    64,
-    63,
-    62,
-    61,
-    60,
-    59,
-    58,
-    57,
-    56,
-    55,
-    54,
-    53,
-    52,
-    51,
-    50,
-    49,
-    48,
-    47,
-    46,
-    45,
-    44,
-    43,
-    42,
-    41,
-    40,
-    39,
-    38,
-    37,
-    36,
-    35,
-    34,
-    33,
-    32,
-    31,
-    30,
-    29
+    96,
+    95,
+    94,
+    93,
+    92,
+    91,
+    90,
+    89
   ],
   "reconciliation": {
-    "tracker_source_pr": 85,
-    "tracker_source_commit": "15466e8bc38a711c758ef89df2553eaa2fc54a7e",
-    "tracker_generation": 21,
-    "tracker_revision": 45,
-    "resolution": "Read all open bestiary head queues and current default. PR85 21/45 is newest. Preserve all25 task records verbatim; import metadata only. PR86 changes Natsu Cura party art, no bestiary overlap. Default unchanged at b5d0e9f."
+    "tracker_source_pr": 94,
+    "tracker_source_commit": "e32a13ffee459c3c1597270a4a29f144fa9766f1",
+    "tracker_generation": 24,
+    "tracker_revision": 51,
+    "resolution": "PR94 is newer than PR91 (23/49) and default (22/47). Preserve all25 historical records. Other open PRs are party-animation work, with no Lamp lore overlap. Import tracker metadata only."
   },
   "refresh": {
-    "date": "2026-12-06",
-    "generation": 22,
-    "reason": "No actionable pending tasks. Fresh bounded five-category audit found no new justified task. No entry changed.",
-    "audit": "docs/bestiary/reviews/2026-12-06-audit.json",
-    "new_tasks": [],
+    "date": "2026-12-09",
+    "generation": 25,
+    "reason": "Reevaluated five categories after empty pending queue. Identified visible Lamp lore mixing rig implementation details with fiction and omitting its established hair-wick premise. Independent of blocked B004 rig integration.",
+    "audit": "docs/bestiary/reviews/2026-12-09-lamp-lore.md",
+    "new_tasks": [
+      "B026"
+    ],
     "retained_blockers": [
       "B004",
       "B005",
@@ -1141,6 +1129,28 @@
       "tracker_generation": 20,
       "tracker_revision": 43,
       "resolution": "Fresh GitHub reads of current default and every open bestiary head. PR83 20/43 is newest; preserve all25 task records verbatim. Import tracker metadata only. New PR84 file list concerns Natsu Arise party art and has no bestiary overlap. Default unchanged at b5d0e9f."
+    },
+    {
+      "tracker_source_pr": 85,
+      "tracker_source_commit": "15466e8bc38a711c758ef89df2553eaa2fc54a7e",
+      "tracker_generation": 21,
+      "tracker_revision": 45,
+      "resolution": "Read all open bestiary head queues and current default. PR85 21/45 is newest. Preserve all25 task records verbatim; import metadata only. PR86 changes Natsu Cura party art, no bestiary overlap. Default unchanged at b5d0e9f."
+    },
+    {
+      "tracker_source": "current default branch",
+      "tracker_source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+      "tracker_generation": 22,
+      "tracker_revision": 47,
+      "integration_pr": 88,
+      "resolution": "Default now contains the generation22/revision47 queue and the combined PR29-87 work through PR88. No open bestiary heads exist. PR89 and PR90 concern party animation and do not overlap the bestiary. Preserve all25 task records as historical delivery/validation records. Integration is not visual or balance acceptance; no new claim about PR22 merge state is made."
+    },
+    {
+      "tracker_source_pr": 91,
+      "tracker_source_commit": "f7fd8ddd5146169a91d89711452e7ec27dac023d",
+      "tracker_generation": 23,
+      "tracker_revision": 49,
+      "resolution": "PR91 has newest queue; default remains22/47 at98dd195. All25 task records match. Import queue metadata only. PR89/90/92/93 concern party animation; no bestiary overlap. Preserve historical delivery and outstanding acceptance states."
     }
   ],
   "refresh_history": [
@@ -1494,15 +1504,60 @@
         "B010",
         "B011"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "generation": 22,
+      "reason": "No actionable pending tasks. Fresh bounded five-category audit found no new justified task. No entry changed.",
+      "audit": "docs/bestiary/reviews/2026-12-06-audit.json",
+      "new_tasks": [],
+      "retained_blockers": [
+        "B004",
+        "B005",
+        "B006",
+        "B008",
+        "B010",
+        "B011"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "generation": 23,
+      "reason": "No actionable pending tasks. Fresh audit of the integrated default across five categories found no new justified task. No entry changed.",
+      "audit": "docs/bestiary/reviews/2026-12-07-audit.json",
+      "new_tasks": [],
+      "retained_blockers": [
+        "B004",
+        "B005",
+        "B006",
+        "B008",
+        "B010",
+        "B011"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "generation": 24,
+      "reason": "Fresh five-category source/numerical audit found no new confirmed feasible task; no entry changed.",
+      "audit": "docs/bestiary/reviews/2026-12-08-audit.json",
+      "new_tasks": [],
+      "retained_blockers": [
+        "B004",
+        "B005",
+        "B006",
+        "B008",
+        "B010",
+        "B011"
+      ]
     }
   ],
   "latest_audit_delivery": {
-    "branch": "bestiary/2026-12-06-bestiary-audit",
-    "review": "docs/bestiary/reviews/2026-12-06-audit.md",
+    "branch": "bestiary/2026-12-08-bestiary-audit",
+    "review": "docs/bestiary/reviews/2026-12-08-audit.md",
     "state": "draft",
     "merged": false,
-    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/87",
-    "commit": "a82ea73d7a5acdefc1607a642f765fef7d4f0e2a"
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/94",
+    "commit": "3843c911ac4559e8cd62c204fbfae091d89ebc3e"
   },
   "audit_delivery_history": [
     {
@@ -1528,6 +1583,22 @@
       "merged": false,
       "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/85",
       "commit": "d0086b8064d5cd9cadba18f3edd981d8fe43c3ee"
+    },
+    {
+      "branch": "bestiary/2026-12-06-bestiary-audit",
+      "review": "docs/bestiary/reviews/2026-12-06-audit.md",
+      "state": "draft",
+      "merged": false,
+      "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/87",
+      "commit": "a82ea73d7a5acdefc1607a642f765fef7d4f0e2a"
+    },
+    {
+      "branch": "bestiary/2026-12-07-bestiary-audit",
+      "review": "docs/bestiary/reviews/2026-12-07-audit.md",
+      "state": "draft",
+      "merged": false,
+      "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/91",
+      "commit": "fa34f0b561e4f94067bcb361df981d4d5a9fc3b1"
     }
   ]
 }
