@@ -1,0 +1,15 @@
+Tetsugi Counter v01 checks
+Date: 2026-12-09
+
+PASS python3 build.py
+PASS node export.cjs <fresh frame directory>
+PASS python3 encode.py <fresh frame directory>
+PASS node test.cjs
+PASS node check-render.cjs
+PASS python3 validate.py <fresh frame directory>
+PASS git diff --check
+
+The repository root tools/check.sh header scopes that suite to changes in index.html,
+the rig viewer, the design document, or tools. This branch changes only one new
+action package, its sprite-request brief and index, and the animation correction
+log, so the action-specific asset checks above are the applicable checks.

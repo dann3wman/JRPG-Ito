@@ -1,0 +1,17 @@
+{
+  "canvas": [
+    512,
+    256
+  ],
+  "blend": "source-over",
+  "order": [
+    "ink",
+    "midtones",
+    "highlights"
+  ],
+  "files": {
+    "highlights": "source/layers/counter-ward.highlights.png",
+    "midtones": "source/layers/counter-ward.midtones.png",
+    "ink": "source/layers/counter-ward.ink.png"
+  }
+}
