@@ -21,3 +21,7 @@ Reproduce with the canonical package scripts: `node export.cjs /tmp/kugai-frames
 - [kugai-protect.v01.gif](https://chatgpt.com/library?file_id=libfile_fde3_f-15fc0c4aa87c8191848330a2c32bacff_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [kugai-protect.v01.apng](https://chatgpt.com/library?file_id=libfile_fde3_f-bbe61ffb136881918f4b32d365720673_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [validation.v01(1).json](https://chatgpt.com/library?file_id=libfile_fde3_f-43b96673347c8191829986e4ef24bd6f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
+
+## Publication
+
+[Draft PR95](https://github.com/dann3wman/JRPG-Ito/pull/95), branch `animation-review/2026-12-08-kugai-protect`, asset commit `56b8e611b32e5dc70e7425d1ba13a77e751937ba`. No merge or auto-merge.

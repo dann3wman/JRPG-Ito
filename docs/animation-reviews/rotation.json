@@ -4982,8 +4982,8 @@
       },
       "github": {
         "branch": "animation-review/2026-12-08-kugai-protect",
-        "commit_sha": null,
-        "pr_url": null,
+        "commit_sha": "56b8e611b32e5dc70e7425d1ba13a77e751937ba",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/95",
         "draft": true
       }
     }
