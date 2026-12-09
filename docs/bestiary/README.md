@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-09. Generation25, revision52. [Tracker](refinement-queue.json).
+Updated 2026-12-09. Generation25, revision53. [Tracker](refinement-queue.json).
 
 **Refined: Lamp Hollow (B026).** Replaced visible rig terminology with its canonical hair-wick premise. Delivered for review, not merged. **Actionable pending: 0. Blocked: 6.**
 
-[Review](reviews/2026-12-09-lamp-lore.md) · [Draft PR](PENDING_PR). Implementation commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-09-lamp-lore.md) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/97). Implementation commit: `7561c2ccaf91ca172df011f26423d22e852dd3ab`.
 
 Queue reconciled from PR94 (24/51), newer than PR91 and default. All25 older task records preserved. B004 remains blocked independently of this lore change.
 
