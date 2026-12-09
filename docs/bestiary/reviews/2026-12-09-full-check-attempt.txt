@@ -1,0 +1,53 @@
+== data check
+
+docs
+  ✗ docs/README.md: broken link ../AGENTS.md
+  ✗ docs/bosses/congregation.md: broken link ../bestiary/reviews/2026-11-22-congregation-split.md
+  ✗ docs/bosses/engine.md: broken link ../bestiary/reviews/2026-11-23-engine-cadence.md
+  ✗ docs/bosses/engine.md: broken link ../bestiary/reviews/2026-11-21-engine-phase.md
+  ✗ docs/bosses/facethief.md: broken link ../bestiary/reviews/2026-11-27-facethief-target-warning.md
+  ✗ docs/bosses/listeners.md: broken link ../bestiary/reviews/2026-11-29-abbot-phase-warning.md
+  ✗ docs/bosses/listeners.md: broken link ../bestiary/reviews/2026-11-30-abbot-reopening-count.md
+  ✗ docs/bosses/mirens.md: broken link ../bestiary/reviews/2026-11-28-mirens-jump-preview.md
+  ✗ docs/bosses/pelt.md: broken link ../bestiary/reviews/2026-12-01-pelt-release-cadence.md
+  ✗ docs/bosses/ruri5.md: broken link ../bestiary/reviews/2026-11-20-ruri-jealousy.md
+  ✗ docs/bosses/taste.md: broken link ../bestiary/reviews/2026-11-25-taste-phase-warning.md
+  ✗ docs/bosses/whisperer.md: broken link ../bestiary/reviews/2026-11-26-whisperer-hiding-count.md
+  ✗ docs/bosses/whisperer.md: broken link ../bestiary/reviews/2026-12-06-whisperer-combined.json
+  ✗ docs/bosses/widow.md: broken link ../bestiary/reviews/2026-11-16-widow-pacing.md
+  ✗ docs/guides/boss-authoring.md: broken link ../../AGENTS.md
+  ✗ docs/guides/boss-authoring.md: broken link ../../.claude/skills/boss-design/SKILL.md
+  ✗ docs/guides/boss-authoring.md: broken link ../../.claude/skills/sprite-animation/SKILL.md
+  ✗ docs/guides/boss-authoring.md: broken link ../../.claude/skills/boss-design/SKILL.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-19-orlen-phase.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-23-engine-cadence.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-16-widow-pacing.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-26-whisperer-hiding-count.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-12-06-whisperer-combined.json
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-27-facethief-target-warning.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-28-mirens-jump-preview.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-29-abbot-phase-warning.md
+  ✗ docs/implementation-status.md: broken link bestiary/reviews/2026-11-30-abbot-reopening-count.md
+  ✗ docs/sprite-requests/README.md: broken link ../../assets/party-fx/tetsugi-chakra-v01/README.md
+  ✗ docs/sprite-requests/README.md: broken link ../../assets/party-fx/kuro-dark-v01/README.md
+  ✗ docs/sprite-requests/README.md: broken link ../../assets/party-fx/kiri-lullaby-v01/README.md
+  ✗ docs/sprite-requests/README.md: broken link ../../assets/player-sheets/kuro-casting-v02/README.md
+  ✗ docs/sprite-requests/kiri-2026-10-25.md: broken link ../../assets/player-sheets/kiri-cutout-2026-10-25.png
+  ✗ docs/sprite-requests/kiri-2026-10-25.md: broken link ../../assets/player-sheets/references/kiri-portrait.jpg
+  ✗ docs/sprite-requests/kiri-2026-10-25.md: broken link ../../assets/player-sheets/references/kiri-sprite.png
+  ✗ docs/sprite-requests/kuro-dark-action-2026-11-15.md: broken link ../../assets/party-fx/kuro-dark-v01/README.md
+  ✗ docs/sprite-requests/kuro-dark-palm-well-2026-11-10.md: broken link ../../.claude/skills/party-art/references/cast.json
+  ✗ docs/sprite-requests/kuro-dark-palm-well-2026-11-10.md: broken link ../../.claude/skills/party-art/references/skills.json
+  ✗ docs/sprite-requests/tetsugi-chakra-action-2026-11-16.md: broken link ../../assets/party-fx/tetsugi-chakra-v01/README.md
+  ✗ docs/sprite-requests/tetsugi-chakra-action-2026-11-16.md: broken link ../../assets/party-fx/tetsugi-chakra-v01/tetsugi-chakra.v01.html
+  ✗ docs/sprite-requests/tetsugi-hurt-seam-2026-11-13.md: broken link ../../.claude/skills/party-art/SKILL.md
+  ✗ docs/style-guide.md: broken link ../.claude/skills/sprite-animation/SKILL.md
+  ✗ tools/README.md: broken link ../.claude/skills/sprite-animation/SKILL.md
+  ✗ tools/README.md: broken link ../.claude/skills/party-art/SKILL.md
+  ✗ tools/README.md: broken link ../.claude/skills/boss-design/SKILL.md
+
+design doc
+  ! Sayo: Quick Song (slots sooner): design doc says 2, code uses 3
+  ! Delay: "most skills" are 4 in the doc, but 11 of 18 differ (Spiral Cut 3, Soothe 3, Counter 2, Chakra 3, Quick Song 3, Provoke 3, Cover 3, Mix 3, Acid 3, Foresee 3, Blink 3)
+
+44 error(s), 2 warning(s).
