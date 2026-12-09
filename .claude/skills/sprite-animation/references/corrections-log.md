@@ -20,6 +20,12 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-08 · Kugai · Protect canonical cape repair
+- Problem/root cause: merged v02 four-pixel repair remained separate from canonical player; builder recopied stray cape pixels with the boot strip.
+- Fix: adopt v02 PNG/ORA/4x, clear KP06 local(76,80),(77,80),(76,81),(76,82) after palette mapping; rebuild canonical previews.
+- Checks: exact four-pixel delta, palette/alpha/bounds/ORA/4x and decoded exports pass. Live playback, full repository checks and engine approval incomplete; draft.
+- Prevention: integrate review corrections into active player exports and constrain boot tests to boots, not detached cape remnants.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.

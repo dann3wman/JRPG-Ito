@@ -16,8 +16,9 @@ for name in ['kugai-warding','protect-ward']:
   for j in [3,2,1]:composite.alpha_composite(Image.open(io.BytesIO(z.read(f'data/layer{j}.png'))).convert('RGBA'))
   assert np.array_equal(np.array(composite),a);assert np.array_equal(np.array(Image.open(io.BytesIO(z.read('mergedimage.png')))),a)
  if name=='kugai-warding':
-  base=a[80:86,:96]
-  for i in range(8): assert np.array_equal(a[i//4*96+80:i//4*96+86,i%4*96:(i%4+1)*96],base)
+  assert all(a[96+y,96+x,3]==0 for x,y in [(76,80),(77,80),(76,81),(76,82)])
+  base=a[80:86,30:66]
+  for i in range(8): assert np.array_equal(a[i//4*96+80:i//4*96+86,i%4*96+30:i%4*96+66],base)
  results[name]={'dimensions':list(im.size),'frames':8,'colours':len(colours),'binary_alpha':True,'bounds_and_anchors':True,'stationary_boot_registration':name=='kugai-warding','exact_4x':True,'ora_recomposes_exactly':True}
 for a,b in [('review.v01.png','review.v01.4x.png'),('scene.pixel-native.v01.png','scene.pixel-4x.v01.png')]:
  native=np.array(Image.open(P/a));assert np.array_equal(np.array(Image.open(P/b)),np.repeat(np.repeat(native,4,0),4,1))
@@ -33,7 +34,7 @@ assert np.array_equal(np.array(Image.open(F/'0000.png')),np.array(Image.open(F/'
 gif=Image.open(P/'kugai-protect.v01.gif');gif_ms=sum(f.info['duration'] for f in ImageSequence.Iterator(gif));assert gif_ms==3600
 video=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(P/'kugai-protect.v01.mp4')]))['streams'][0];assert video['nb_frames']=='216' and video['r_frame_rate']=='60/1' and float(video['duration'])==3.6
 subprocess.run(['ffmpeg','-v','error','-i',str(P/'kugai-protect.v01.mp4'),'-f','null','-'],check=True)
-results.update({'review_and_scene_exact_4x':True,'apng':{'decoded_frames':im.n_frames,'expanded_render_slots':216,'duration_ms':total,'all_rgba_matches_renderer':True,'num_plays':im.info.get('loop')},'gif':{'decoded_frames':gif.n_frames,'duration_ms':gif_ms,'role':'quantised 2x viewing derivative; not palette authority'},'mp4':{'decoded_frames':216,'fps':60,'duration_ms':3600},'terminal_matches_initial_pixels':True,'runtime':json.loads((P/'runtime-validation.json').read_text()),'visual_review':{'complete_continuous_review':False,'live_playback':'GIF reopened in GIMP and played at 1x and 0.5x; live samples show ready and formed ward states. Full continuous motion review and live HTML controls remain unverified; draft','light_dark_stills_reviewed':True,'ora_reopened_programmatically':True,'artistically_approved':False,'engine_tested':False},'status':'built and technically checked; incomplete visual review; draft','missing_formats':[]})
+results.update({'review_and_scene_exact_4x':True,'apng':{'decoded_frames':im.n_frames,'expanded_render_slots':216,'duration_ms':total,'all_rgba_matches_renderer':True,'num_plays':im.info.get('loop')},'gif':{'decoded_frames':gif.n_frames,'duration_ms':gif_ms,'role':'quantised 2x viewing derivative; not palette authority'},'mp4':{'decoded_frames':216,'fps':60,'duration_ms':3600},'terminal_matches_initial_pixels':True,'runtime':json.loads((P/'runtime-validation.json').read_text()),'visual_review':{'complete_continuous_review':False,'live_playback':'Not inspected this run; native playback unavailable. Static review and programmatic decode only; draft','light_dark_stills_reviewed':False,'ora_reopened_programmatically':True,'artistically_approved':False,'engine_tested':False},'status':'built and technically checked; incomplete visual review; draft','missing_formats':[]})
 m['status']['technically_checked']=True
 (P/'timeline.v01.json').write_text(json.dumps(m,indent=2)+'\n')
 html=P/'kugai-protect.v01.html'

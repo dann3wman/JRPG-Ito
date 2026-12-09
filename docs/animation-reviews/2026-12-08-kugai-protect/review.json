@@ -1,0 +1,89 @@
+{
+  "review_id": "2026-12-08-kugai-protect",
+  "date": "2026-12-08",
+  "character": "Kugai",
+  "selected_sheet_count": 1,
+  "status": "canonical_cape_repair_integrated_partial_review",
+  "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+  "source_path": "assets/party-fx/kugai-protect-v01/kugai-warding.v01.png",
+  "source_sha256": "841d3a27ad3388d58515ca137792fb48155ed2d59a6466d5ee8c0384cdb76bdf",
+  "output_sha256": "9cb360ca63afad181662df07a53bd3213c2cb63d6532cac8d3f7437564f5e7ed",
+  "selection": "Next least-recent named character after Ren; November27 prior review. Open PRs89..94 checked, no duplicate Kugai work.",
+  "reconciliation": "Fresh Library v02 matches repository v02 exactly. Canonical v01 had not incorporated merged four-pixel repair. Preserve both histories; no newer artwork overwritten.",
+  "changes": [
+    "Apply existing v02 PNG/ORA/4x to canonical package; clear KP06 local(76,80),(77,80),(76,81),(76,82) in builder after boot-strip copy.",
+    "Restrict boot invariant to x30..65; assert removed cape pixels stay transparent. Rebuild all canonical previews and review sheets."
+  ],
+  "geometry": {
+    "sheet": [
+      384,
+      192
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "grid": [
+      4,
+      2
+    ],
+    "pivot": [
+      48,
+      86
+    ],
+    "safe_padding": 8,
+    "palette": 24,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "sequences": [
+    "Protect: ready, draw, raise, present, brace, hold/cape follow-through, lower, settle, ready"
+  ],
+  "exposures_ms": [
+    300,
+    250,
+    300,
+    350,
+    400,
+    400,
+    300,
+    300,
+    1000
+  ],
+  "duration_ms": 3600,
+  "loop": false,
+  "timing_assumptions": [],
+  "timing_changed": false,
+  "checks": [
+    "Exact four-pixel delta; other seven cells unchanged",
+    "Fresh Library/repository corrected source SHA equality",
+    "All eight before/after still poses and rebuilt ward still inspected",
+    "Runtime and361 rendered state bounds/alpha checks pass",
+    "ORA recomposition,4x,24-color palette, frame bounds and boot registration pass",
+    "216 APNG decoded render slots match; GIF3600ms, MP4216frames60fps decode pass"
+  ],
+  "repository_checks": "Not run on current default: direct Git fetch unavailable, proxy requires unavailable authentication. Files fetched with pinned connector revisions and Git blob hashes verified. Full repository check is still required.",
+  "live_playback_inspected": false,
+  "artistically_approved": false,
+  "engine_tested": false,
+  "remaining_issues": [
+    "Live normal/slow playback and reference-video rhythm inspection unavailable; no motion approval.",
+    "Shield/helmet contours and volume, cape/arm shading continuity need artistic review.",
+    "Full repository checks and engine compatibility unverified. Standalone8-pose sheet is not54-frame importer replacement."
+  ],
+  "output_links": {
+    "kugai-protect.v01.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-16100a33f8388191ae4fca688112e202_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "kugai-protect.v01.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-b5c5453a10dc81918cdd81455b079a9c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "kugai-protect.v01.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-15fc0c4aa87c8191848330a2c32bacff_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "kugai-protect.v01.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-bbe61ffb136881918f4b32d365720673_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.v01(1).json": "https://chatgpt.com/library?file_id=libfile_fde3_f-43b96673347c8191829986e4ef24bd6f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "github": {
+    "branch": "animation-review/2026-12-08-kugai-protect",
+    "commit_sha": "56b8e611b32e5dc70e7425d1ba13a77e751937ba",
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/95",
+    "draft": true
+  }
+}
