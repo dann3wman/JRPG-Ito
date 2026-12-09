@@ -35,6 +35,7 @@
   "atlases": {
     "tetsugi-counter": {
       "file": "tetsugi-counter.v01.png",
+      "preview_4x": "tetsugi-counter.v01.4x.webp",
       "size": [
         384,
         192
@@ -54,30 +55,30 @@
         87
       ],
       "palette": [
-        "#EBCDB1",
-        "#E7BD9B",
-        "#DDB291",
-        "#B69071",
-        "#AD896A",
-        "#A78869",
-        "#A68063",
-        "#8C725E",
-        "#8D5B46",
-        "#645347",
-        "#644635",
+        "#000000",
+        "#020101",
+        "#040202",
+        "#050404",
+        "#080505",
+        "#0B0807",
+        "#16100E",
+        "#2E211B",
+        "#3B2E26",
+        "#43372E",
         "#524336",
         "#543D2F",
         "#593124",
-        "#43372E",
-        "#3B2E26",
-        "#2E211B",
-        "#16100E",
-        "#0B0807",
-        "#080505",
-        "#050404",
-        "#040202",
-        "#020101",
-        "#000000"
+        "#644635",
+        "#645347",
+        "#8C725E",
+        "#8D5B46",
+        "#A68063",
+        "#A78869",
+        "#AD896A",
+        "#B69071",
+        "#DDB291",
+        "#E7BD9B",
+        "#EBCDB1"
       ],
       "alpha": [
         0,
@@ -256,6 +257,7 @@
     },
     "counter-ward": {
       "file": "counter-ward.v01.png",
+      "preview_4x": "counter-ward.v01.4x.webp",
       "size": [
         512,
         256
@@ -275,22 +277,22 @@
         119
       ],
       "palette": [
-        "#FCF9EE",
-        "#F7EDDB",
-        "#ECDECB",
-        "#DDCDB9",
-        "#CDBBA7",
-        "#BBAB98",
-        "#AF9A86",
-        "#9A8A7A",
+        "#191311",
+        "#221D19",
+        "#2D241F",
+        "#49251A",
+        "#4A3A31",
+        "#63584D",
         "#8C7767",
         "#8D543D",
-        "#63584D",
-        "#4A3A31",
-        "#49251A",
-        "#2D241F",
-        "#221D19",
-        "#191311"
+        "#9A8A7A",
+        "#AF9A86",
+        "#BBAB98",
+        "#CDBBA7",
+        "#DDCDB9",
+        "#ECDECB",
+        "#F7EDDB",
+        "#FCF9EE"
       ],
       "alpha": [
         0,
@@ -625,6 +627,8 @@
       "preview_scale": 2
     }
   ],
+  "editable_source": "cleaned native source plus separate ink, midtone, and highlight PNG layers",
+  "raw_generation_source": "inspected during build but not published because the authenticated GitHub connector rejected blobs above its limit",
   "status": {
     "reference_available": true,
     "specified": true,

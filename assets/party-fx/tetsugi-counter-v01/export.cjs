@@ -12,7 +12,6 @@ r.render(out,1900,'dark',true);fs.writeFileSync(path.join(P,'scene.pixel-4x.v01.
 fs.writeFileSync(path.join(P,'scene.pixel-layer.v01.png'),r.pixelLayer.toBuffer('image/png'));
 fs.writeFileSync(path.join(P,'scene.light-layer.v01.png'),r.lightLayer.toBuffer('image/png'));
 let html=fs.readFileSync(path.join(P,'player.template.html'),'utf8');
-html=html.replace('/*RENDERER*/',fs.readFileSync(path.join(P,'render.js'),'utf8')).replace('/*METADATA*/',JSON.stringify(m));
-for(const[k,v]of Object.entries(names))html=html.replace(`__${k.toUpperCase()}__`,'data:image/png;base64,'+fs.readFileSync(path.join(P,v)).toString('base64'));
+html=html.replace('/*METADATA*/',JSON.stringify(m));
 fs.writeFileSync(path.join(P,'tetsugi-counter.v01.html'),html);
-console.log('Exported 240 frames, two backgrounds, separated layers, and self-contained player.');})();
+console.log('Exported 240 frames, two backgrounds, separated layers, and offline package player.');})();

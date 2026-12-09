@@ -8,8 +8,8 @@
 <label>Background <select id="background"><option value="dark">Dark teal</option><option value="light">Pale stone</option></select></label>
 <input id="seek" aria-label="Animation time" type="range" min="0" max="4000" step="1" value="0"><output id="status" aria-live="off">Loading art</output>
 <small>No auto-loop. Replay resets actor, effects and cue history. Seeking changes only the visual state and never dispatches cues. Gameplay is one-shot and arms the existing Counter state at 1900 ms. Retaliatory strikes remain engine-owned.</small></main>
-<script>/*RENDERER*/</script><script>
-const metadata=/*METADATA*/;const sources={actor:'__ACTOR__',fx:'__FX__'};
+<script src="render.js"></script><script>
+const metadata=/*METADATA*/;const sources={actor:'tetsugi-counter.v01.png',fx:'counter-ward.v01.png'};
 (async()=>{const images={};for(const[k,src]of Object.entries(sources)){const im=new Image();im.src=src;await im.decode();images[k]=im;}
 const make=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c;},renderer=TetsugiCounter.create(make,images,metadata),player=new TetsugiCounter.Playback(metadata);
 const stage=document.getElementById('stage'),seek=document.getElementById('seek'),pause=document.getElementById('pause'),speed=document.getElementById('speed'),background=document.getElementById('background'),status=document.getElementById('status');

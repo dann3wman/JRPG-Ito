@@ -1,64 +1,51 @@
-"""Build Tetsugi Counter native atlases, layered sources, review, and metadata."""
+"""Rebuild compact native atlases, exact 4x previews, layers, review, and metadata."""
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 import numpy as np
-import json, io, zipfile, xml.etree.ElementTree as ET
+import json
 
 P=Path(__file__).resolve().parent
 NN=Image.Resampling.NEAREST
 
-def source_cells(name):
-    image=Image.open(P/"source"/name).convert("RGBA")
-    if image.size!=(1536,1024): raise ValueError(f"unexpected source size {image.size}")
-    a=np.array(image);a[:,:,3]=np.where(a[:,:,3]>=200,255,0);a[a[:,:,3]==0]=0
-    return [Image.fromarray(a[(i//4)*512:(i//4+1)*512,(i%4)*384:(i%4+1)*384]) for i in range(8)]
-
-def palette_map(cells,colours):
-    px=np.concatenate([np.array(im).reshape(-1,4) for im in cells]);rgb=px[px[:,3]>0,:3]
-    pal=Image.fromarray(rgb.reshape(1,-1,3)).quantize(colors=colours,method=Image.Quantize.MEDIANCUT)
-    raw=pal.getpalette()[:colours*3];result=[]
-    for im in cells:
-        out=im.convert("RGB").quantize(palette=pal,dither=Image.Dither.NONE).convert("RGBA")
-        out.putalpha(im.getchannel("A"));a=np.array(out);a[a[:,:,3]==0]=0;result.append(Image.fromarray(a))
-    return result,["#%02X%02X%02X"%tuple(raw[i:i+3]) for i in range(0,len(raw),3)]
-
-def pack(cells,n):
-    out=Image.new("RGBA",(n*4,n*2))
-    for i,cell in enumerate(cells):out.paste(cell,((i%4)*n,(i//4)*n))
+def exact_index(image):
+    a=np.array(image.convert("RGBA"));colours=np.unique(a.reshape(-1,4),axis=0)
+    if len(colours)>256:raise ValueError("indexed export exceeds 256 colours")
+    lookup={tuple(c):i for i,c in enumerate(colours)}
+    indices=np.fromiter((lookup[tuple(c)] for c in a.reshape(-1,4)),dtype=np.uint8,count=a.shape[0]*a.shape[1]).reshape(a.shape[:2])
+    out=Image.fromarray(indices,"P");palette=[]
+    for colour in colours:palette.extend(colour[:3])
+    palette.extend([0]*(768-len(palette)));out.putpalette(palette)
+    out.info["transparency"]=bytes(int(c[3]) for c in colours)
     return out
 
-def write_ora(filename,title,image):
-    a=np.array(image);lum=a[:,:,:3].mean(2)
-    root=ET.Element("image",w=str(image.width),h=str(image.height),name=title);stack=ET.SubElement(root,"stack");layers=[]
-    for label,mask in [("Highlights",lum>=130),("Midtones",(lum>=50)&(lum<130)),("Ink and cavities",lum<50)]:
-        b=a.copy();b[~mask]=0;layers.append(Image.fromarray(b))
-        ET.SubElement(stack,"layer",name=label,src=f"data/layer{len(layers)}.png",opacity="1.0",visibility="visible",x="0",y="0",**{"composite-op":"svg:src-over"})
-    with zipfile.ZipFile(P/filename,"w") as z:
-        z.writestr("mimetype","image/openraster",compress_type=zipfile.ZIP_STORED);z.writestr("stack.xml",ET.tostring(root))
-        for i,layer in enumerate(layers,1):
-            b=io.BytesIO();layer.save(b,format="PNG");z.writestr(f"data/layer{i}.png",b.getvalue())
-        b=io.BytesIO();image.save(b,format="PNG");z.writestr("mergedimage.png",b.getvalue())
+def save_png(image,path):
+    exact_index(image).save(path,optimize=True,compress_level=9)
 
-# One fixed full-cell transform preserves the generator's registration.
-actor=[]
-for src in source_cells("tetsugi-counter.generated.png"):
-    out=Image.new("RGBA",(96,96));out.paste(src.resize((60,80),NN),(18,10));actor.append(out)
-actor,pal_actor=palette_map(actor,24)
-ward=[]
-for src in source_cells("counter-ward.generated.png"):
-    out=Image.new("RGBA",(128,128));out.paste(src.resize((96,128),NN),(16,0));ward.append(out)
-ward,pal_ward=palette_map(ward,16)
-for basename,title,cells,n in [("tetsugi-counter","Tetsugi Counter actor keys",actor,96),("counter-ward","Counter ward effect keys",ward,128)]:
-    atlas=pack(cells,n);atlas.save(P/f"{basename}.v01.png");atlas.resize((atlas.width*4,atlas.height*4),NN).save(P/f"{basename}.v01.4x.png");write_ora(f"{basename}.v01.ora",title,atlas)
+def palette(image):
+    a=np.array(image.convert("RGBA"))
+    return sorted({"#%02X%02X%02X"%tuple(c[:3]) for c in a.reshape(-1,4) if c[3]})
 
-review=Image.new("RGBA",(552,552),"#20262C");draw=ImageDraw.Draw(review);font=ImageFont.load_default()
-def label(x,y,value):
-    mask=Image.new("1",(540,14));ImageDraw.Draw(mask).text((0,0),value,font=font,fill=1);review.paste("#DDD8CF",(x,y),mask)
-label(8,4,"TETSUGI COUNTER V01 / STANCE AND WARD KEYS")
-for cells,n,y0,prefix in [(actor,96,24,"TC"),(ward,128,256,"CW")]:
-    for i,cell in enumerate(cells):
-        x=8+(i%4)*136;y=y0+(i//4)*(n+16);draw.rectangle((x-1,y-1,x+n,y+n),outline="#777777");review.alpha_composite(cell,(x,y));label(x,y+n+2,f"{prefix}{i+1:02d}")
-review.save(P/"review.v01.png");review.resize((2208,2208),NN).save(P/"review.v01.4x.png")
+actor=Image.open(P/"source/tetsugi-counter.cleaned-source.png").convert("RGBA")
+ward=Image.open(P/"source/counter-ward.cleaned-source.png").convert("RGBA")
+if actor.size!=(384,192) or ward.size!=(512,256):raise ValueError("cleaned source geometry changed")
+
+for basename,image in [("tetsugi-counter",actor),("counter-ward",ward)]:
+    save_png(image,P/f"{basename}.v01.png")
+    image.resize((image.width*4,image.height*4),NN).save(P/f"{basename}.v01.4x.webp","WEBP",lossless=True,method=6,quality=100,exact=True)
+    a=np.array(image);lum=a[:,:,:3].mean(2);layers={}
+    for label,mask in [("highlights",lum>=130),("midtones",(lum>=50)&(lum<130)),("ink",lum<50)]:
+        b=a.copy();b[~mask]=0;path=P/"source/layers"/f"{basename}.{label}.png";path.parent.mkdir(parents=True,exist_ok=True);save_png(Image.fromarray(b),path);layers[label]=str(path.relative_to(P))
+    (P/"source/layers"/f"{basename}.layers.json").write_text(json.dumps({"canvas":list(image.size),"blend":"source-over","order":["ink","midtones","highlights"],"files":layers},indent=2)+"\n")
+
+review=Image.new("RGBA",(424,436),"#20262C");draw=ImageDraw.Draw(review);font=ImageFont.load_default()
+draw.text((8,4),"TETSUGI COUNTER V01 / STANCE AND WARD KEYS",font=font,fill="#DDD8CF")
+for atlas,n,y0,prefix in [(actor,96,24,"TC"),(ward,128,232,"CW")]:
+    for i in range(8):
+        cell=atlas.crop(((i%4)*n,(i//4)*n,(i%4+1)*n,(i//4+1)*n)).resize((88,88),NN)
+        x=8+(i%4)*104;y=y0+(i//4)*104
+        draw.rectangle((x-1,y-1,x+88,y+88),outline="#777777");review.alpha_composite(cell,(x,y))
+        draw.text((x,y+90),f"{prefix}{i+1:02d}",font=font,fill="#DDD8CF")
+review.save(P/"review.v01.webp","WEBP",lossless=True,method=6,quality=100,exact=True)
 
 meta={
  "action":"Tetsugi: Counter","version":1,"duration_ms":4000,"fps":60,"loop":False,
@@ -76,8 +63,12 @@ meta={
   {"name":"rear ward light","resolution":[768,432],"alpha":"continuous","blend":"source-over","filter":"linear","preview_scale":2},
   {"name":"actor and counter ward","resolution":[384,216],"alpha":[0,255],"blend":"source-over","filter":"nearest","preview_scale":4},
   {"name":"activation glint","resolution":[768,432],"alpha":"continuous","blend":"screen","filter":"linear","preview_scale":2}],
+ "editable_source":"cleaned native source plus separate ink, midtone, and highlight PNG layers",
+ "raw_generation_source":"inspected during build but not published because the authenticated GitHub connector rejected blobs above its limit",
  "status":{"reference_available":True,"specified":True,"generated_built":True,"exported":True,"technically_checked":False,"artistically_approved":False,"engine_tested":False}}
-for basename,cells,n,palette,prefix,pivot in [("tetsugi-counter",actor,96,pal_actor,"TC",[48,87]),("counter-ward",ward,128,pal_ward,"CW",[64,64])]:
-    meta["atlases"][basename]={"file":f"{basename}.v01.png","size":[n*4,n*2],"cell":[n,n],"columns":4,"rows":2,"gutter":0,"outer_margin":0,"safe_bounds_inclusive":[8,8,n-9,n-9],"palette":palette,"alpha":[0,255],"frames":[{"id":f"{prefix}{i+1:02d}","row":i//4+1,"column":i%4+1,"rect":[i%4*n,i//4*n,n,n],"pivot":pivot,"bounds_exclusive":list(cell.getbbox())} for i,cell in enumerate(cells)]}
+
+for basename,image,n,prefix,pivot in [("tetsugi-counter",actor,96,"TC",[48,87]),("counter-ward",ward,128,"CW",[64,64])]:
+    cells=[image.crop(((i%4)*n,(i//4)*n,(i%4+1)*n,(i//4+1)*n)) for i in range(8)]
+    meta["atlases"][basename]={"file":f"{basename}.v01.png","preview_4x":f"{basename}.v01.4x.webp","size":[n*4,n*2],"cell":[n,n],"columns":4,"rows":2,"gutter":0,"outer_margin":0,"safe_bounds_inclusive":[8,8,n-9,n-9],"palette":palette(image),"alpha":[0,255],"frames":[{"id":f"{prefix}{i+1:02d}","row":i//4+1,"column":i%4+1,"rect":[i%4*n,i//4*n,n,n],"pivot":pivot,"bounds_exclusive":list(cell.getbbox())} for i,cell in enumerate(cells)]}
 (P/"timeline.v01.json").write_text(json.dumps(meta,indent=2)+"\n")
-print("Built eight new actor drawings and eight new ward drawings with layered sources.")
+print("Rebuilt compact actor, ward, exact 4x previews, editable layers, and metadata.")

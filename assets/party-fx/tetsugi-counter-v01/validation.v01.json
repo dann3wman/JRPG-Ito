@@ -8,8 +8,8 @@
     "colours": 24,
     "binary_alpha": true,
     "bounds_and_anchors": true,
-    "exact_4x": true,
-    "ora_recomposes_exactly": true
+    "exact_4x_lossless_webp": true,
+    "editable_layers_recompose_exactly": true
   },
   "counter-ward": {
     "dimensions": [
@@ -20,15 +20,15 @@
     "colours": 16,
     "binary_alpha": true,
     "bounds_and_anchors": true,
-    "exact_4x": true,
-    "ora_recomposes_exactly": true
+    "exact_4x_lossless_webp": true,
+    "editable_layers_recompose_exactly": true
   },
   "actor_common_baseline": {
     "lowest_occupied_row": 85,
     "pivot_y": 87,
     "all_frames_match": true
   },
-  "review_and_scene_exact_4x": true,
+  "scene_exact_4x_lossless_webp": true,
   "separated_layers": {
     "pixel": [
       384,
@@ -39,25 +39,17 @@
       432
     ]
   },
-  "apng": {
-    "decoded_frames": 139,
-    "expanded_render_slots": 240,
-    "duration_ms": 3999.999999999994,
-    "all_rgba_matches_renderer": true,
-    "num_plays": 1
-  },
-  "gif": {
-    "decoded_frames": 139,
-    "duration_ms": 4000,
-    "role": "quantised 2x viewing derivative; not palette authority"
-  },
   "mp4": {
     "decoded_frames": 240,
+    "dimensions": [
+      384,
+      216
+    ],
     "fps": 60,
     "duration_ms": 4000
   },
   "terminal_matches_initial_pixels": true,
-  "self_contained_player_controls_present": true,
+  "offline_package_player_controls_present": true,
   "gameplay_event_count": 1,
   "runtime": {
     "track_totals": true,
@@ -84,48 +76,55 @@
     "generated_sources_and_contact_sheet_inspected": true,
     "sampled_video_frames_inspected": true,
     "light_dark_stills_reviewed": true,
-    "ora_reopened_programmatically": true,
     "artistic_approval": false,
     "engine_tested": false,
     "live_playback": "Unavailable in this workspace; rendered frames and sampled reference windows were inspected, so package remains a playable draft",
     "browser_controls_live_verified": false
   },
   "status": "built, exported, and technically checked; incomplete continuous visual review; draft",
-  "missing_formats": [],
+  "missing_formats": [
+    "APNG",
+    "GIF",
+    "OpenRaster",
+    "raw full-resolution generator sheets"
+  ],
   "sha256": {
-    "README.md": "897678be312a5c5928b4b4291acf47b0c7cf18f23e8069b2fb612a760f38eb58",
-    "build.py": "bacad88cd245866bb56e64e84805f5fbc46a2a7812bc7a215a6f4949658f9e4b",
+    "README.md": "0bd41fe0c35f55f9b0ee9c7da636efc78a245999019cf063498b35a4532d37a2",
+    "build.py": "2b67d9b54a07f6f632ec68c5d9c2675a0b03340129e9895e15a78f3a1c394b2f",
     "check-render.cjs": "83910a35511139df0d86b2b0a7977a41a03d09caa032e171ec954f74b202ee09",
-    "counter-ward.v01.4x.png": "a5ccfa25701abb1065eae22c90f1bb2170ebea7c4765a86e8b55ee2d0acee515",
-    "counter-ward.v01.ora": "090f19b858f4c16c02435db4df8d79c04f93504ecd20ac98013831efe1f4f258",
-    "counter-ward.v01.png": "f2ab8b01da8b847f316bff2ebd5810ea661cbdfc2f497bc3d4bf08d7cf63399e",
-    "encode.py": "5542e32ad07ade92bae085bbe87d5f6a7b67e5f50e73b9671144704690201f32",
-    "export.cjs": "075f9c758b378cc22bebfc2b86afff77993a8775449fa654712b860dd27f83b4",
-    "player.template.html": "20296fbe85215248233e83af9442d6842fede85afcbce80ecd17a1aa68a05484",
+    "counter-ward.v01.4x.webp": "f0fb377b2dcdb66099f9b8d985d70f330578595a0fb6c61620d030d26037ba69",
+    "counter-ward.v01.png": "7231c82774328ef772538d14680814fcb25f21413f1c79f7eddd48c868ae7df5",
+    "encode.py": "021227b8858a1044f97efe2af550a509143e73b7e45dd375d069a5256496bcdd",
+    "export.cjs": "05a41a6ff7c050d24b87430b31b80b948a190f792d1ed25591f375ced2f4cfa2",
+    "player.template.html": "e9c58c8023d6cba6dd2b763b4c53b49c34dc39c8fa21f99c236b21fbcedc00e1",
     "render-validation.json": "5b4292e387cf92a64e31103121643d1df9c41abab196ed7ce6b24cafcf955b71",
     "render.js": "15e58a75762237c10e953228b1a453c390f46a0f229a8a5c292d2fd58f7f462c",
     "repository-checks.txt": "841286a863c8d2042e6b440a207d1fdc7675476038828ee18cc3d0a65c742229",
-    "review.v01.4x.png": "a109f6f9f81b5da29f00719519be34a343d15ac520c41d43f17bf9f182d87ecf",
-    "review.v01.png": "b87c4e10b06ad8f3f26231c22e93ba5dc7b0b0907caec13074d8319b8450549a",
+    "review.v01.webp": "cb58700b434c3b54b76933098c188a574dbef1a151bdba66bf4038c43e9759d4",
     "runtime-validation.json": "f86b446d640dbfd57b71f7056795887aabf38a4d1b75d4199a8ba8e665e13fbc",
-    "scene.dark.v01.png": "728522f5cc5d39b86d39736bf2a49910eecfdae2f0655d184b619fc962bf0e26",
-    "scene.light-layer.v01.png": "8c783683176c2f01c7ea963013ee95904169aed7b3961a2b154a55514b01c4c1",
-    "scene.light.v01.png": "42b8c5fa11b259770ee76da3ac73b2671fe293339bccb52b0103f25db5a94789",
-    "scene.pixel-4x.v01.png": "b390c7f790a8a251461c23d6551a76c5dff3da3c2d08b4a4d8390d9eca62d057",
+    "scene.dark.v01.webp": "581e0a3f6d855dbca8daeb07f7de176b30cf85f8318a8c4239e4eaf4173a4a3c",
+    "scene.light-layer.v01.webp": "1af0f5498435f6b4425b18bab6ecce811ca2fbfd5b1483fad8ff656c265bb381",
+    "scene.light.v01.webp": "0477d8eee00384cb44457b5572e6c282ba4872b423ca9cdc60e386665f295bd9",
+    "scene.pixel-4x.v01.webp": "c4f6ce4255023d030b6e64a2021827472539979a825fb14f842cd61ed79529a4",
     "scene.pixel-layer.v01.png": "284c3dd54157622d6785667bdee60d3f0e8951a633f5958ffdd078955f47f220",
     "scene.pixel-native.v01.png": "d35dfebcfc929a1c7a42100d80add40507906b9e18ef6e1459f0aff8e08dc749",
-    "source/counter-ward.generated.png": "88fbe1c7ec609349b8808088cffe5dfcbb9740e726e0d4f30950649b6e17643f",
+    "source/counter-ward.cleaned-source.png": "7231c82774328ef772538d14680814fcb25f21413f1c79f7eddd48c868ae7df5",
     "source/generation-prompts.txt": "d2da3fd2cd942dae830f66a1309c6d66caecf8d91d7d5333d88ef21cb3fa3c26",
-    "source/tetsugi-counter.generated.png": "a2ef513dbfe6887749edacc2eadbbbe0476d3198293ff1c1684abe605c9fcabf",
+    "source/layers/counter-ward.highlights.png": "d7ce59914d68347380817a1e35c143b91ce59539537b41a0eff8a4b9bb9c1288",
+    "source/layers/counter-ward.ink.png": "b4edd30383e940d59e7caf43786c25ac29252bbdaaeafdfa6c9ad68b83a9a8de",
+    "source/layers/counter-ward.layers.json": "9659efe28b7d850e5489a790cd0e701bd6da2b5b3668d109de64fddc721b822d",
+    "source/layers/counter-ward.midtones.png": "b44029351f5b59462bdf640b85a4ccf0cbe36f1a01ca937a6c35f527f6b91382",
+    "source/layers/tetsugi-counter.highlights.png": "f0ee5d560b1dff06ec73d3c69a6c38cd8cde19e41b0c99ec538efa2453e86e34",
+    "source/layers/tetsugi-counter.ink.png": "280396aaea9f4cebdf9e943275ae9b4b504d725d07ceaa5534cedaa6882defa0",
+    "source/layers/tetsugi-counter.layers.json": "409e93ef9514695ecab4abe3cc9c3765b9be3c2cb88f8bb0afaecfe59176a43c",
+    "source/layers/tetsugi-counter.midtones.png": "15523e9788b393d14ea3f218cd744f5037fd683e1bc973dc7214f357cc468d62",
+    "source/tetsugi-counter.cleaned-source.png": "889b10432ca1a08bf54ef003557cd8f0f979d2d64a2659d8f700b6b73a52c2e8",
     "test.cjs": "4aad370490b4d350fcbad9b2e10e31ad2f04036886c83839bbca05e54fa62280",
-    "tetsugi-counter.v01.4x.png": "66bd85aa67b11b7d80e7e6b19a028842f2dc0d4bcf257ac87e7ef6897132dd16",
-    "tetsugi-counter.v01.apng": "1c785fe584f3e2d9995639034830d90e251474fde11ea67b077746f711b3b3dd",
-    "tetsugi-counter.v01.gif": "b9cc13ab3635bfc4a2ea2b8c4efb81ced64ce82e9eceffaa5b73bddff7bed325",
-    "tetsugi-counter.v01.html": "2223eaa18df0c5a384cff6034281942c94cf3a0bdf08fd4220fa8e8500346173",
-    "tetsugi-counter.v01.mp4": "a1bd826385e8b8f387426b4f4319bd2878705a00830143fd544cec42190cb730",
-    "tetsugi-counter.v01.ora": "601da6b3afdc2ad66d196066815bcacc213be7dc821d3f397469be15b118dd2e",
-    "tetsugi-counter.v01.png": "28a22a7c4ca7af86593d7f98bfdf4b8d98f3a89b55686ee1813105df8befb60f",
-    "timeline.v01.json": "1163c51ebc47058d91ea95e871c832e44e3055902376d79021c725a4ec7004fa",
-    "validate.py": "350713e83f89a040191190d542282fcf3985611dee57cde83a674f6fa9185748"
+    "tetsugi-counter.v01.4x.webp": "1df79469f4e6f60d05b135d68064b3eb5a4f47dfa8b6a9ead0eba56096830d68",
+    "tetsugi-counter.v01.html": "7a98774f395590ce4ec0a81a4a4707e56a659caf2b4015b0ebc4dabadb80f4fc",
+    "tetsugi-counter.v01.mp4": "5e0cdb2608b019f7296cf30cadd7f2028f6621aede1aacb00768d7eb065a20d7",
+    "tetsugi-counter.v01.png": "889b10432ca1a08bf54ef003557cd8f0f979d2d64a2659d8f700b6b73a52c2e8",
+    "timeline.v01.json": "9d29b74d2c3cc96912e590605e088dae9f7fb99c1ef64f96f606a81cdaf3cc58",
+    "validate.py": "92e8ab40effb516c763fd14b1f31dbe970369dd95a167dc6f654ca461ee74a06"
   }
 }
