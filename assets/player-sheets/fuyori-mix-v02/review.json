@@ -112,17 +112,18 @@
     "slow_ms": 7200,
     "live_playback_inspected": false,
     "artistically_approved": false,
-    "engine_tested": false
+    "engine_tested": false,
+    "scope": "Automated build checks; live_playback_inspected:false describes the builder, not subsequent manual browser sampling. See live_playback and inspection fields."
   },
   "inspection": [
     "All eight before/after poses inspected as stills; final FM08 ankle joins inspected enlarged on a light background.",
-    "GIFs rebuilt from reopened final PNG; all nine decoded exposures and delays match exact composites. This is frame validation, not live motion approval."
+    "GIFs rebuilt from reopened final PNG; all nine decoded exposures and delays match exact composites. Published before/after normal and slow GIFs then sampled live in the cloud browser on GitHub. Observed changing ready/raise/uncork/inspection poses; full continuous artistic judgment remains incomplete."
   ],
-  "repository_checks": "Source action runtime tests pass. tools/check.sh attempted in pinned sparse checkout and exits1: tools/data-check/check.js is absent. Full-repository checks require a complete checkout or CI; no pass claimed.",
+  "repository_checks": "Source action runtime tests pass. Local tools/check.sh stopped at a missing module in the sparse pinned checkout. Subsequently GitHub Actions run48475933756 executed tools/check.sh in a complete checkout and passed for artifact commit658825057085c4174314de41f6654216743343b2.",
   "remaining_issues": [
-    "Live 1x/0.5x motion and reference-video rhythm inspection incomplete.",
+    "Full continuous motion judgment and reference-video rhythm comparison incomplete despite live1x/0.5x samples.",
     "Vial/hand transfer, other-key shading/volume, and broader artistic cleanup unresolved.",
-    "Engine compatibility and full repository checks unverified. Standalone8-cell revision is not a54-frame party-import replacement.",
+    "Engine compatibility unverified. Standalone8-cell revision is not a54-frame party-import replacement.",
     "Canonical v01 full-action player remains unchanged. This versioned actor revision requires explicit integration after further review."
   ],
   "output_links": {
@@ -137,13 +138,34 @@
     "timeline.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-0ab438e556308191b1a4a868f637b333_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
     "timing.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-820270dee4308191b561c55f8e9ff765_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
     "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-3107f329b038819190595ac6184181a7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
-    "correct.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-4d01292a43788191a6fafa7129b546a2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+    "correct.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-4d01292a43788191a6fafa7129b546a2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "fuyori-mix-review-2026-12-09.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-b125b2e9c64c819182da9fc93f4d9a0c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "fuyori-mix-review-2026-12-09.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-c75af5f2753c8191a57e447d5ed76acc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
   },
   "github": {
     "branch": "animation-review/2026-12-09-fuyori-mix",
     "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
     "draft": true,
-    "commit_sha": null,
-    "pr_url": null
+    "commit_sha": "658825057085c4174314de41f6654216743343b2",
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/98"
+  },
+  "live_playback": {
+    "sampled": true,
+    "speeds": [
+      1,
+      0.5
+    ],
+    "before_and_after": true,
+    "full_continuous_review": false,
+    "surface": "Public GitHub GIF pages at artifact commit6588250",
+    "note": "This newly working public preview route is available for future reviews; no local browser restrictions were bypassed."
+  },
+  "ci": {
+    "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48475933756",
+    "job_id": 148911382252,
+    "head_sha": "658825057085c4174314de41f6654216743343b2",
+    "workflow": "checks",
+    "check_step": "Run tools/check.sh",
+    "conclusion": "success"
   }
 }

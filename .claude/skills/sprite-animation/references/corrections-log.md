@@ -24,7 +24,7 @@ Copy this block to the top of the Log section and fill in every field.
 - **Reported problem:** FM08 lower-vial body sits one pixel left of the preceding fixed head axis; the copied boots stay in place, then the body snaps back on FM01.
 - **Original generation/root cause:** the source builder aligns each pose to a boot edge and then copies a fixed boot strip. FM08 retains a one-pixel upper-body offset. Registration and the boot patch disagree.
 - **Solution implemented:** assets/player-sheets/fuyori-mix-v02/correct.py translates FM08 local rows0..79 by(+1,0), preserving rows80..95 and all other cells.1423 positions change, with the entire visible RGBA multiset unchanged. Apply the same operation to the existing ORA tone layers. Timing and layout unchanged.
-- **Verification:** all eight before/after stills and final ankle joins inspected; exact unchanged-region/pixel-count/palette/alpha/bounds/ORA/4x and decoded normal/slow GIF checks pass. Live playback, vial/hand continuity, full repository checks and engine integration remain incomplete. Draft, not approved.
+- **Verification:** all eight before/after stills and final ankle joins inspected; exact unchanged-region/pixel-count/palette/alpha/bounds/ORA/4x and decoded normal/slow GIF checks pass. Public GitHub before/after GIFs sampled live at1x/0.5x. GitHub Actions run48475933756 passes tools/check.sh. Full continuous judgment, vial/hand continuity and engine integration remain incomplete. Draft, not approved.
 - **Rule for next time:** after a fixed-foot patch, compare upper-body registration through recovery and inspect the ankle join. Do not hide body drift behind identical boot pixels.
 
 ### 2026-12-06 · Hisui · Water planted boot contours
