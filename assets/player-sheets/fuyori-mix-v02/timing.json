@@ -1,0 +1,57 @@
+{
+  "cell": [
+    96,
+    96
+  ],
+  "columns": 4,
+  "rows": 2,
+  "order": "row-major; zero-based track indices",
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 250
+    },
+    {
+      "frame": 2,
+      "ms": 300
+    },
+    {
+      "frame": 3,
+      "ms": 350
+    },
+    {
+      "frame": 4,
+      "ms": 400
+    },
+    {
+      "frame": 5,
+      "ms": 400
+    },
+    {
+      "frame": 6,
+      "ms": 300
+    },
+    {
+      "frame": 7,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1000
+    }
+  ],
+  "duration_ms": 3600,
+  "loop": false,
+  "pivot": [
+    48,
+    86
+  ],
+  "timing_assumptions": [],
+  "preview_loop": true,
+  "slow_factor": 0.5,
+  "preview_background": "#243340"
+}
