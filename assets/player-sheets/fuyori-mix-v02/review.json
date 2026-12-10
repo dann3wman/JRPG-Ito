@@ -1,0 +1,171 @@
+{
+  "review_id": "2026-12-09-fuyori-mix",
+  "date": "2026-12-09",
+  "character": "Fuyori",
+  "action": "Mix",
+  "selected_character_sheet_count": 1,
+  "status": "FM08_registration_corrected_partial_review_not_approved",
+  "selection": "Fuyori and Shio are the least-recent named characters (November28). Fuyori Mix has unresolved continuity defects. Recent Ren/Kugai/Goku review PRs and Fuyori Esuna PR90 are preserved; no open Mix correction exists.",
+  "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+  "source_path": "assets/party-fx/fuyori-mix-v01/fuyori-mixing.v01.png",
+  "source_sha256": "a3ba223d913362a3766d6c1f03bb41bb27ae08813d91b6bc86a4dbc9450daee5",
+  "output_sha256": "f79527fdf460ab6d2bf91f5a09fb3ca23160d9f33a1ccdf78da8beaeb926d379",
+  "reconciliation": {
+    "repository_source": "Pinned current default; every downloaded file verified against its Git blob SHA. Native source SHA256 matches the November28 review record.",
+    "library_rotation_version": 37,
+    "library_rotation_entries": 37,
+    "library_rotation_sha256": "809ba92f44d523ff81869453a496c36b3101c670d598c91387a4393ac3d5169f",
+    "library_source": "Native download helper failed HTTP401. Rotation text recovered via authorized read API at version37, reconstructed size234115 bytes matches metadata. No fresh Library PNG bytes compared; cross-source pixel parity remains unknown. No existing source overwritten.",
+    "open_prs_inspected": [
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "rotation_merge": "Append independently to repository history and full current Library history. Do not replace pending PR records."
+  },
+  "geometry": {
+    "sheet": [
+      384,
+      192
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "grid": [
+      4,
+      2
+    ],
+    "order": "row-major",
+    "count": 8,
+    "pivot": [
+      48,
+      86
+    ],
+    "gutter": 0,
+    "padding": 8,
+    "palette_colors": 24,
+    "alpha": [
+      0,
+      255
+    ]
+  },
+  "sequences": [
+    "Mix: FM01 ready, FM02 raise vials, FM03 uncork, FM04 tilt, FM05 pour, FM06 inspect, FM07 hold, FM08 lower, FM01 ready"
+  ],
+  "exposures_ms": [
+    300,
+    250,
+    300,
+    350,
+    400,
+    400,
+    300,
+    300,
+    1000
+  ],
+  "duration_ms": 3600,
+  "loop": false,
+  "timing_assumptions": [],
+  "timing_changed": false,
+  "findings": [
+    "FM08 upper body is one native pixel left of the steady head/coat axis while its copied boot strip remains planted. This adds a lateral hop immediately before the ready reset.",
+    "Arms have distinct preparation, pour, inspection and recovery keys. Long holds are authored, not accidental duplicate exposures. No impact/recoil applies to this support action.",
+    "FM05-to-FM06 receiving-vial hand continuity remains ambiguous. Head/coat shading and volume fluctuate across other keys; the reduced olive/crystal colours remain weak. No speculative redraw performed."
+  ],
+  "changes": [
+    "Translate FM08 rows0..79 right by one native pixel. Keep rows80..95, the other seven cells, all colours, frame count and timing exact. 1423 pixel positions change; the complete visible RGBA pixel multiset is preserved.",
+    "Apply identical translation to original ORA tone layers and merged image. Export versioned native PNG, exact4x, matching timeline/timing, before/after normal and slow GIFs, and all-pose comparison."
+  ],
+  "validation": {
+    "source_sha256": "a3ba223d913362a3766d6c1f03bb41bb27ae08813d91b6bc86a4dbc9450daee5",
+    "output_sha256": "f79527fdf460ab6d2bf91f5a09fb3ca23160d9f33a1ccdf78da8beaeb926d379",
+    "changed_pixels": 1423,
+    "changed_cells": [
+      "FM08"
+    ],
+    "other_seven_cells_exact": true,
+    "boots_exact": true,
+    "visible_rgba_pixel_multiset_preserved": true,
+    "palette_colors": 24,
+    "binary_alpha": true,
+    "geometry": [
+      384,
+      192
+    ],
+    "cells": [
+      96,
+      96
+    ],
+    "padding_at_least_8": true,
+    "ora_layers_and_merged_match": true,
+    "nearest_4x_exact": true,
+    "decoded_previews_exact": true,
+    "preview_exposures": 9,
+    "normal_ms": 3600,
+    "slow_ms": 7200,
+    "live_playback_inspected": false,
+    "artistically_approved": false,
+    "engine_tested": false,
+    "scope": "Automated build checks; live_playback_inspected:false describes the builder, not subsequent manual browser sampling. See live_playback and inspection fields."
+  },
+  "inspection": [
+    "All eight before/after poses inspected as stills; final FM08 ankle joins inspected enlarged on a light background.",
+    "GIFs rebuilt from reopened final PNG; all nine decoded exposures and delays match exact composites. Published before/after normal and slow GIFs then sampled live in the cloud browser on GitHub. Observed changing ready/raise/uncork/inspection poses; full continuous artistic judgment remains incomplete."
+  ],
+  "repository_checks": "Source action runtime tests pass. Local tools/check.sh stopped at a missing module in the sparse pinned checkout. Subsequently GitHub Actions run48475933756 executed tools/check.sh in a complete checkout and passed for artifact commit658825057085c4174314de41f6654216743343b2.",
+  "remaining_issues": [
+    "Full continuous motion judgment and reference-video rhythm comparison incomplete despite live1x/0.5x samples.",
+    "Vial/hand transfer, other-key shading/volume, and broader artistic cleanup unresolved.",
+    "Engine compatibility unverified. Standalone8-cell revision is not a54-frame party-import replacement.",
+    "Canonical v01 full-action player remains unchanged. This versioned actor revision requires explicit integration after further review."
+  ],
+  "output_links": {
+    "fuyori-mixing.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-600c504deab8819181c1abdedc6ebe0d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "fuyori-mixing.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-d8b858688f508191adddec0abd63e23c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "fuyori-mixing.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-694a1ed83bc881918dae309d12cb4664_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "frames.before-after.2x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-9dd8207de2e481919b34ce58d5c9ba5b_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "mix.before.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-8423049cf0708191ada70b57353957cc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "mix.after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-1fc90d556a708191a3dc940d93b569ac_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "mix.before.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-d00281d86620819180e8b84836b9d26a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "mix.after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-15d6d5940bb08191b45bd28ba8b0a4d7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timeline.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-0ab438e556308191b1a4a868f637b333_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timing.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-820270dee4308191b561c55f8e9ff765_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-3107f329b038819190595ac6184181a7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "correct.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-4d01292a43788191a6fafa7129b546a2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "fuyori-mix-review-2026-12-09.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-b125b2e9c64c819182da9fc93f4d9a0c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "fuyori-mix-review-2026-12-09.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-c75af5f2753c8191a57e447d5ed76acc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "github": {
+    "branch": "animation-review/2026-12-09-fuyori-mix",
+    "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+    "draft": true,
+    "commit_sha": "658825057085c4174314de41f6654216743343b2",
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/98"
+  },
+  "live_playback": {
+    "sampled": true,
+    "speeds": [
+      1,
+      0.5
+    ],
+    "before_and_after": true,
+    "full_continuous_review": false,
+    "surface": "Public GitHub GIF pages at artifact commit6588250",
+    "note": "This newly working public preview route is available for future reviews; no local browser restrictions were bypassed."
+  },
+  "ci": {
+    "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48475933756",
+    "job_id": 148911382252,
+    "head_sha": "658825057085c4174314de41f6654216743343b2",
+    "workflow": "checks",
+    "check_step": "Run tools/check.sh",
+    "conclusion": "success"
+  }
+}
