@@ -1,0 +1,468 @@
+{
+  "action": "Miren: Quick Hit",
+  "version": 1,
+  "duration_ms": 3800,
+  "fps": 60,
+  "loop": false,
+  "terminal": "Miren ready; target settled; all transient effects hidden",
+  "origin": "top-left",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "facing": "left"
+  },
+  "actor_atlas": {
+    "file": "miren-quick-hit-actor.v01.png",
+    "size": [
+      384,
+      192
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "columns": 4,
+    "rows": 2,
+    "gutter": 0,
+    "margin": 0,
+    "pivot": [
+      48,
+      87
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "frames": [
+      {
+        "id": "MQ01",
+        "rect": [
+          0,
+          0,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ02",
+        "rect": [
+          96,
+          0,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ03",
+        "rect": [
+          192,
+          0,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ04",
+        "rect": [
+          288,
+          0,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ05",
+        "rect": [
+          0,
+          96,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ06",
+        "rect": [
+          96,
+          96,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ07",
+        "rect": [
+          192,
+          96,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "MQ08",
+        "rect": [
+          288,
+          96,
+          96,
+          96
+        ],
+        "unique_drawing": true
+      }
+    ]
+  },
+  "effect_atlas": {
+    "file": "miren-quick-hit-effects.v01.png",
+    "size": [
+      512,
+      256
+    ],
+    "cell": [
+      128,
+      128
+    ],
+    "columns": 4,
+    "rows": 2,
+    "gutter": 0,
+    "margin": 0,
+    "pivot": [
+      64,
+      64
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "frames": [
+      {
+        "id": "FX01",
+        "rect": [
+          0,
+          0,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX02",
+        "rect": [
+          128,
+          0,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX03",
+        "rect": [
+          256,
+          0,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX04",
+        "rect": [
+          384,
+          0,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX05",
+        "rect": [
+          0,
+          128,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX06",
+        "rect": [
+          128,
+          128,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX07",
+        "rect": [
+          256,
+          128,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      },
+      {
+        "id": "FX08",
+        "rect": [
+          384,
+          128,
+          128,
+          128
+        ],
+        "unique_drawing": true
+      }
+    ]
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "duration_ms": 320,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 1,
+      "duration_ms": 260,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 2,
+      "duration_ms": 200,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 3,
+      "duration_ms": 120,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 4,
+      "duration_ms": 140,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 5,
+      "duration_ms": 160,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 6,
+      "duration_ms": 180,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 7,
+      "duration_ms": 240,
+      "exposure": "drawn"
+    },
+    {
+      "frame": 0,
+      "duration_ms": 2180,
+      "exposure": "repeated"
+    }
+  ],
+  "effect_track": {
+    "start_ms": 700,
+    "frames": [
+      {
+        "frame": 0,
+        "duration_ms": 80
+      },
+      {
+        "frame": 1,
+        "duration_ms": 100
+      },
+      {
+        "frame": 2,
+        "duration_ms": 100
+      },
+      {
+        "frame": 3,
+        "duration_ms": 120
+      },
+      {
+        "frame": 4,
+        "duration_ms": 140
+      },
+      {
+        "frame": 5,
+        "duration_ms": 160
+      },
+      {
+        "frame": 6,
+        "duration_ms": 180
+      },
+      {
+        "frame": 7,
+        "duration_ms": 220
+      }
+    ],
+    "hide_ms": 1800
+  },
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        290
+      ],
+      [
+        580,
+        290
+      ],
+      [
+        780,
+        260
+      ],
+      [
+        900,
+        190
+      ],
+      [
+        1040,
+        150
+      ],
+      [
+        1100,
+        150
+      ],
+      [
+        1180,
+        138
+      ],
+      [
+        1200,
+        138
+      ],
+      [
+        1550,
+        175
+      ],
+      [
+        2100,
+        290
+      ],
+      [
+        3800,
+        290
+      ]
+    ],
+    "target_x_keys": [
+      [
+        0,
+        104
+      ],
+      [
+        1100,
+        104
+      ],
+      [
+        1180,
+        92
+      ],
+      [
+        1500,
+        104
+      ],
+      [
+        3800,
+        104
+      ]
+    ],
+    "interpolation": "smoothstep; rounded to native integer pixels",
+    "contact_registration": "Miren follows the target recoil through 1180 ms and releases from x=138 at 1200 ms"
+  },
+  "layers": [
+    {
+      "name": "battlefield",
+      "authored_resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "scale": 4
+    },
+    {
+      "name": "smooth contact light",
+      "authored_resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "scale": 2
+    },
+    {
+      "name": "target, actor, pixel effects",
+      "authored_resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "scale": 4
+    }
+  ],
+  "cues": [
+    {
+      "name": "dash_start",
+      "ms": 780,
+      "kind": "diagnostic"
+    },
+    {
+      "name": "delay_applied",
+      "ms": 1100,
+      "kind": "gameplay",
+      "count": 1
+    },
+    {
+      "name": "effect_clear",
+      "ms": 1800,
+      "kind": "diagnostic"
+    },
+    {
+      "name": "action_complete",
+      "ms": 3800,
+      "kind": "diagnostic"
+    }
+  ],
+  "gameplay_note": "Standalone preview emits the delay cue once but does not mutate CTB order or combat balance.",
+  "preview_loop": "manual replay only",
+  "gameplay_loop": "one-shot",
+  "seek_policy": "seeking disarms passed cues and applies no gameplay events",
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": false,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

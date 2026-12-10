@@ -1,0 +1,59 @@
+{
+  "result": "pass",
+  "duration_ms": 3800,
+  "movie_frames": 228,
+  "checks": {
+    "actor_dimensions": true,
+    "effect_dimensions": true,
+    "actor_binary_alpha": true,
+    "effect_binary_alpha": true,
+    "actor_exact_4x": true,
+    "effect_exact_4x": true,
+    "scene_exact_4x": true,
+    "actor_ora_reopens": true,
+    "effect_ora_reopens": true,
+    "actor_rectangles": true,
+    "effect_rectangles": true,
+    "timeline_total": true,
+    "effect_clear": true,
+    "one_gameplay_event": true,
+    "terminal_hold": true,
+    "movie_decode_metadata": true,
+    "movie_decodes_all_frames": true
+  },
+  "visual_review": {
+    "normal_speed": "sampled rendered movie frames and contact/recovery stills",
+    "half_speed": "sampled decoded half-speed contact sheet",
+    "dark_background": true,
+    "light_background": true,
+    "continuous_live_playback": false,
+    "artistically_approved": false
+  },
+  "engine_tested": false,
+  "limitations": [
+    "No continuous live browser playback was available in this environment.",
+    "Target is reusable placeholder context and is labeled outside usable art.",
+    "Standalone choreography emits but does not apply the CTB delay."
+  ],
+  "sha256": {
+    "miren-quick-hit-actor.v01.png": "867e881dee52531311a49844b2ad80e3a449183781bdf2717fbf34937c67a773",
+    "miren-quick-hit-effects.v01.png": "1228e77fcbebdbd5ebb4dc2039761d6dac8478bb47957171d5072cb807e0d9df",
+    "miren-quick-hit.v01.mp4": "0f9ddd1a75409679b318622a5c4924a6862de640b31095152323c27a62c5ce0c",
+    "timeline.v01.json": "fa2e9b4e33fbf212efa95396c2ce26b12200808058a2636cb90b11a1ef800f36"
+  },
+  "movie_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "width": 768,
+        "height": 432,
+        "r_frame_rate": "60/1",
+        "nb_frames": "228"
+      }
+    ],
+    "format": {
+      "duration": "3.800000"
+    }
+  }
+}

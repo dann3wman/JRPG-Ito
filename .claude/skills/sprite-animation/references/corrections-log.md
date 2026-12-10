@@ -20,6 +20,13 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-10 · Miren · Quick Hit contact registration and draw order
+- **Reported problem:** the first assembled contact still hid the placeholder target behind FX05, and Miren's spear tip did not follow the target's recoil during the held contact.
+- **Original generation:** the effect was composited after the target, while actor x remained 150 through the 1100 to 1180 ms target recoil.
+- **Root cause:** draw order and choreography attachment, not generated source art.
+- **Solution implemented:** composite the contact effect behind the target; add actor x keys 1100:150, 1180:138, 1200:138 so the fused spear follows the 12-pixel target recoil and releases without a pose pop. Rebuild all exports and validation evidence.
+- **Rule for next time:** inspect target silhouette and weapon-tip contact together at recoil extrema. A target-centered wound does not by itself keep the attacking limb connected.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
