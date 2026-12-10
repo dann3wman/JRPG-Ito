@@ -2,7 +2,7 @@
 
 Source: `98dd195aeba2c73e7c2726251a20ee7966f413a1`, default `ccr-d8829a5a-ays4x1`. Newest queue: PR97 `36cb92fac1a3f0fb986b92b488709c09e74d042b` (25/53). PR94, PR91 and default contain older queues. All26 previous records are preserved; no Lamp implementation copied.
 
-Branch: `bestiary/2026-12-10-grey-hound-lore`. Implementation commit: `PENDING_COMMIT`. Draft PR: PENDING_PR.
+Branch: `bestiary/2026-12-10-grey-hound-lore`. Implementation commit: `056cd7b556141438c175af34fc58788e8aff682d`. Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/100.
 
 ## Defect and fix
 

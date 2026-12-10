@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-10. Generation26, revision54. [Tracker](refinement-queue.json).
+Updated 2026-12-10. Generation26, revision55. [Tracker](refinement-queue.json).
 
 **Refined: The Grey Hound (B027).** Visible lore now connects its bridge rescue to Goku's final call. Delivered for review, not merged. **Actionable pending: 0. Blocked: 6.**
 
-[Review](reviews/2026-12-10-grey-hound-lore.md) · [Draft PR](PENDING_PR). Implementation commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-10-grey-hound-lore.md) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/100). Implementation commit: `056cd7b556141438c175af34fc58788e8aff682d`.
 
 Newest queue imported from PR97 (25/53), preserving all26 previous records. Lamp lore remains in its separate PR. B005 rig integration remains blocked.
 

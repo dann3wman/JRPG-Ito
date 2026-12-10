@@ -7,7 +7,7 @@
   "created_at": "2026-11-14",
   "updated_at": "2026-12-10",
   "generation": 26,
-  "revision": 54,
+  "revision": 55,
   "tracker_path": "docs/bestiary/refinement-queue.json",
   "initial_branch": "bestiary/2026-11-14-tongue-rescue-telegraph",
   "selection_policy": "Confirmed correctness/readability defects first, then measured encounter problems, existing asset integration, canon alignment, and evidence-led visual review. Prefer one feasible entry per run; notices alone are not proven defects.",
@@ -942,8 +942,8 @@
         "remaining": "Editorial and browser layout review. Local Chromium executable missing; no playback or art approval claimed."
       },
       "delivery": {
-        "pr_url": "PENDING_PR",
-        "implementation_commit": "PENDING_COMMIT",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/100",
+        "implementation_commit": "056cd7b556141438c175af34fc58788e8aff682d",
         "state": "draft",
         "merged": false
       }
