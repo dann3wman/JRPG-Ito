@@ -1,7 +1,7 @@
 # Lake Hen lore refinement · B028
 
 Date: 2026-12-11. Branch: `bestiary/2026-12-11-lake-hen-lore`.
-Draft PR: PENDING_PR. Implementation commit: `PENDING_COMMIT`.
+Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/103. Implementation commit: `404160bd1a5872aaa701d22a9524aa9685ff659d`.
 Status: delivered for review, not merged or fully accepted.
 
 ## Source and reconciliation

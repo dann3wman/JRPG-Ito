@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-11. Generation27, revision56. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-11. Generation27, revision57. [Canonical tracker](refinement-queue.json).
 
 Lake Hen (B028): replaced visible rig mechanics with the canonical ranch spiral, returning hen and silent Bell. Delivered for review. **Actionable pending:0. Blocked:6.** Next: B028 editorial/browser layout review and outstanding visual acceptance; refresh the source audit before selecting another implementation.
 
-[Review](reviews/2026-12-11-lake-hen-lore.md) · [Inventory](reviews/2026-12-11-inventory.json) · [Checks](reviews/2026-12-11-checks.txt) · Draft PR: `PENDING_PR`. Implementation commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-11-lake-hen-lore.md) · [Inventory](reviews/2026-12-11-inventory.json) · [Checks](reviews/2026-12-11-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/103). Implementation commit: `404160bd1a5872aaa701d22a9524aa9685ff659d`.
 
 Latest queue imported from PR100 (26/55), preserving all27 prior records. Lamp and Grey Hound source edits remain in their own open PRs. Historical tracker labels are retained, not new merge or visual-acceptance claims.
 
@@ -37,4 +37,4 @@ Latest queue imported from PR100 (26/55), preserving all27 prior records. Lamp a
 | B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/80) |
 | B026 | Lamp Hollow | Replace visible rig terminology with the canonical hair-wick premise | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/97) |
 | B027 | The Grey Hound | Ground the viewer lore in Goku and the final call | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/100) |
-| B028 | Lake Hen | Restore the ranch spiral and silent Bell to viewer lore | delivered_for_review | `PENDING_PR` |
+| B028 | Lake Hen | Restore the ranch spiral and silent Bell to viewer lore | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/103) |
