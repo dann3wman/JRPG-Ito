@@ -1,0 +1,12 @@
+{
+  "duration_ms": 2800,
+  "integer_states": 2801,
+  "cue_count": 5,
+  "gameplay_damage_cue_count": 1,
+  "replay_reset": true,
+  "seek_no_events": true,
+  "pause": true,
+  "half_speed_logic": true,
+  "terminal_cleanup": true,
+  "live_browser_controls": false
+}

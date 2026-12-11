@@ -1,0 +1,133 @@
+{
+  "ren-quick-shot-actor": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "unique_drawings": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_rectangles_and_pivots": true,
+    "exact_4x": true,
+    "ora_reopens_and_recomposes_exactly": true,
+    "stationary_sole_registration": true
+  },
+  "ren-quick-shot-fx": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "unique_drawings": 8,
+    "colours": 18,
+    "binary_alpha": true,
+    "bounds_rectangles_and_pivots": true,
+    "exact_4x": true,
+    "ora_reopens_and_recomposes_exactly": true
+  },
+  "review_and_pixel_scene_exact_4x": true,
+  "timeline": {
+    "duration_ms": 2800,
+    "actor_exposures": 9,
+    "effect_exposures": 8,
+    "gameplay_event_count": 1,
+    "event_name": "damage",
+    "terminal_cleanup": true
+  },
+  "apng": {
+    "decoded_frames": 43,
+    "expanded_render_slots": 168,
+    "duration_ms": 2800.000000000001,
+    "all_rgba_matches_renderer": true,
+    "looping_review_derivative": true
+  },
+  "gif": {
+    "decoded_frames": 43,
+    "duration_ms": 2800,
+    "role": "quantized 2x looping review derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 168,
+    "fps": 60,
+    "duration_ms": 2800,
+    "dimensions": [
+      1536,
+      864
+    ]
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 2800,
+    "integer_states": 2801,
+    "cue_count": 5,
+    "gameplay_damage_cue_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "rendered_layers": {
+    "samples": 281,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "No usable local graphical browser or player was available. Continuous normal and half-speed playback and live HTML controls remain unverified. Published as an incomplete visual-review draft.",
+    "sampled_phases_reviewed": [
+      "anticipation",
+      "contact",
+      "tempo residue",
+      "recovery"
+    ],
+    "light_dark_stills_reviewed": true,
+    "post_sample_revision": "No registration or clipping defect was found in sampled states; no review-task correction was made.",
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built, exported, and technically checked; incomplete continuous visual review; draft",
+  "missing_formats": [],
+  "sha256": {
+    "README.md": "e0714eb9e640b34a80affa2ce6f8941e8368dd8b881c641bd2d997fb9ea0a4e7",
+    "build.py": "8deff41c07e6898f36d01f24bd6bacdff6d72eb5df5a231d0821193d8a907156",
+    "check-render.cjs": "a3b1168f45b19365b1c3d35377d5278917bf3b30d77ef51ef3fa5214248d6a44",
+    "encode.py": "d252b6832de9e0bcbe4303d531d8e737cdc500572ba7304ded65d9b99e91bdc0",
+    "export.cjs": "833b94255f4e17590b2a6ccb67460ab2a9d880fb8355c163a9f8632f3bd3f6ae",
+    "player.template.html": "f4260742248c112d10132534658733157e499d28836527e632c088373286af69",
+    "ren-quick-shot-actor.v01.4x.png": "de59756efd6dda96ec8acea0f7419029fd55c2faaa2c5947f53c1994e025a2c7",
+    "ren-quick-shot-actor.v01.ora": "043fedfd82412c0187474d8ad5531ea88b3a95706d7b04b342e496ba31acbb8d",
+    "ren-quick-shot-actor.v01.png": "1e9f61465edcb040c70e8b88e20e4cf325064d14f6af971aa78a6dfba904adfd",
+    "ren-quick-shot-fx.v01.4x.png": "8356e58b9a1c3beb484e4ecddb7bcb0c4c3a6a46476563ba312d5753e4b46be3",
+    "ren-quick-shot-fx.v01.ora": "cc22b5d67e1e621450590c290221afdde8a9b01793717d2c53573146c0c6d20e",
+    "ren-quick-shot-fx.v01.png": "0956d24bbfffe6b3df5acd56e46412c08e32410b63803786d48198915461c811",
+    "ren-quick-shot.v01.apng": "fb82c8469a86a4db0d00c45a0efc2b64148e70977dd0a6b75ffa3e6433053282",
+    "ren-quick-shot.v01.gif": "55931afb2332d16f19dc72290fdc86d24abd37164fc3231c6272bbc817da955a",
+    "ren-quick-shot.v01.html": "af19dd62c1249f9dbcf07f0e00951cfe15ec7b388741e122a7f4634df996f7a2",
+    "ren-quick-shot.v01.mp4": "28db70094fc44c30f7a37f7ea9ce1ed52ae067eebd38f5c7150a5eed97e665b1",
+    "render-validation.json": "26c6f25377529712907277fb55feb264c6461ed8f2e542e92dcf6d9d48e3d7f3",
+    "render.js": "aea8c2d698dea12371eeb57c1d6659df87dc6fa2518a4b9951d9a33e936daa6d",
+    "repository-checks.txt": "4ac9494858429f7556c73a691529694908f3012faf874f5d23dc9133d05d0816",
+    "review.v01.4x.png": "03e93821d0805fa03d33942e6d1ec7eefae31bd58b59c6e1e9c233d819552446",
+    "review.v01.png": "2cf5b894ea78e88fd26d5d97c3b98e580cd05d0f0b65ec5cfa5a5b43be773a41",
+    "runtime-validation.json": "c35827df086ae51f4f79d88494ad87fa7061f8d535adae17024764e6ad8e96cd",
+    "sample.anticipation.v01.png": "328df3e9d20563f4d12e4dbe1db3e7623139ab95a0f74540b0b9efd70e09d952",
+    "sample.contact.v01.png": "b7dbe08aad2e4abb40bfc5cc4a5766c27c056ce1f2dbd438ea06a017e04598fd",
+    "sample.recovery.v01.png": "e34614b55594df36face483f4dbc610e84ad654517f961ebe553ebea3d63c7a0",
+    "sample.residue.v01.png": "bfc783cbed253b055a2a96a22e27ee71af4a742f04179690c190c8614474d906",
+    "scene.dark.v01.png": "b7dbe08aad2e4abb40bfc5cc4a5766c27c056ce1f2dbd438ea06a017e04598fd",
+    "scene.light.v01.png": "c0850900599b382e2503305a575c35da7eb445e673217547deaa60a4f1113e3b",
+    "scene.pixel-4x.v01.png": "da10dfc5385cf31a4b6a74e1809ab0864cad549485de6b61f15fc3d106fda370",
+    "scene.pixel-native.v01.png": "b36ee2c33888906e80a0efb491c40c5d744682cfbe94ced55979e2f30ba39843",
+    "source/creation-prompts.txt": "49da673181aead9b9af25b039516672a07ea07f8cc8b480276e5f822ec9bb0ca",
+    "source/ren-quick-shot-actor.generated.png": "803dd483aa6232575b6c4981cc5c96f7c74057107e7b5bddf20d19e0719c207a",
+    "source/ren-quick-shot-fx.generated.png": "13671f273e206622b0e83f2853c7c69e1a3bb0cf484a366a4edea4a1ecc54dc4",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "fad112ff957893794e00ab474b900e242128234e1dfc3044b4b64206ab53b4e7",
+    "timeline.v01.json": "7717ea6813c0cf8e798d7835c4a536213ce48a4b9607932267a1d28eec2d2933",
+    "validate.py": "cd6d2547955a25700ebafbbb7b7954641d1080e6d567d2e9b657e36499eb1b94"
+  }
+}
