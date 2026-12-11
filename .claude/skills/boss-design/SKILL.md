@@ -58,6 +58,10 @@ Answer as a designer: the verdict, the precedent behind it, and the trade-off. B
 
 Newest first. Each entry: the fight, what the numbers or a playtest showed, the cause, what changed (exact values), and the rule it suggests.
 
+### 2026-12-11 · Lake Hen lore
+
+- **Seen:** viewer lore explains the neck rig instead of Chapter3's ranch spiral and silent Bell. **Changed:** visible prose now follows those canonical events; authoring details stay in a comment. No combat or art changes. **Rule:** distinguish a story companion from the ordinary enemy part; Bell's silence does not remove Wet Chick Hum. Live loader and repository checks validate code, not editorial or browser acceptance.
+
 ### 2026-12-03 · Orlen Lament description
 
 - **Seen:** Kiri95 receives Lament ahead of Natsu150 despite the description saying most Stress. **Cause:** the shared stress selector measures distance to100/200, not absolute Stress. **Changed:** description and generated reference now name the nearest Stress Check or flee among listeners. Six live-script scenarios and200 before/after battles per policy confirm unchanged mechanics. **Rule:** check target prose on both sides of the Stress Check threshold; the info panel must agree with the selector. Browser acceptance remains outstanding.

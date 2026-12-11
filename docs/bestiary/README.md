@@ -1,15 +1,17 @@
 # Bestiary refinement queue
 
-Updated 2026-12-06. Generation22, revision47. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-11. Generation27, revision56. [Canonical tracker](refinement-queue.json).
 
-No entry changed: the refreshed bounded audit found no new confirmed refinement. **Actionable pending:0. Blocked:6.** Next: outstanding visual checks when feasible, otherwise a fresh source audit. All25 prior task records and delivery states preserved.
+Lake Hen (B028): replaced visible rig mechanics with the canonical ranch spiral, returning hen and silent Bell. Delivered for review. **Actionable pending:0. Blocked:6.** Next: B028 editorial/browser layout review and outstanding visual acceptance; refresh the source audit before selecting another implementation.
 
-[Review](reviews/2026-12-06-audit.md) · [Audit evidence](reviews/2026-12-06-audit.json) · [Checks](reviews/2026-12-06-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/87). Commit: `a82ea73d7a5acdefc1607a642f765fef7d4f0e2a`.
+[Review](reviews/2026-12-11-lake-hen-lore.md) · [Inventory](reviews/2026-12-11-inventory.json) · [Checks](reviews/2026-12-11-checks.txt) · Draft PR: `PENDING_PR`. Implementation commit: `PENDING_COMMIT`.
+
+Latest queue imported from PR100 (26/55), preserving all27 prior records. Lamp and Grey Hound source edits remain in their own open PRs. Historical tracker labels are retained, not new merge or visual-acceptance claims.
 
 | ID | Entry | Task | Status | Delivery |
 | --- | --- | --- | --- | --- |
-| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/22) |
-| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/26) |
+| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | Visual review outstanding; historical state in tracker | [PR](https://github.com/dann3wman/JRPG-Ito/pull/22) |
+| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | Visual review outstanding; historical state in tracker | [PR](https://github.com/dann3wman/JRPG-Ito/pull/26) |
 | B003 | Tide-Widow | Shorten the overlong chapter-five fight while preserving its Stress lesson | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/29) |
 | B004 | Lamp Hollow | Connect the existing Lamp Hollow rig to its battle entry | blocked | See tracker history |
 | B005 | The Grey Hound | Connect the existing Grey Hound rig to its battle entry | blocked | See tracker history |
@@ -33,13 +35,6 @@ No entry changed: the refreshed bounded audit found no new confirmed refinement.
 | B023 | The Abbot | Count the phase-entry turn toward sealed-coffin reopening | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/71) |
 | B024 | Last Beastcaller's Pelt | Keep Put On on cadence when the hound releases Goku | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/74) |
 | B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/80) |
-
-## Audit and workflow
-
-Current default: `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`. Incoming tracker: PR85 generation21/revision45. New PR86 concerns Natsu Cura party art without bestiary overlap. Historical evidence absent from default remains in its linked delivery PRs. No unmerged implementation copied.
-
-Fresh counts:45 enemy records,37 encounters,22 rigs,88 clips,6 battle mappings. All22 sheet hashes and viewer/script metadata match December5. tools/check.sh passed with two existing drift warnings and16 attachment notices. This does not certify artwork visually.
-
-B004/5/6/8 need normal/slow playback and visual validation; Chromium remains missing. B010 needs the finale design decision; B011 needs encounter capabilities. Original blocker history is preserved.
-
-Each run reconciles current default and bestiary heads, checks overlapping work, and selects one justified independent task. An empty queue triggers a new audit. Do not reimplement delivered tasks, manufacture changes, merge, or count draft work as accepted.
+| B026 | Lamp Hollow | Replace visible rig terminology with the canonical hair-wick premise | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/97) |
+| B027 | The Grey Hound | Ground the viewer lore in Goku and the final call | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/100) |
+| B028 | Lake Hen | Restore the ranch spiral and silent Bell to viewer lore | delivered_for_review | `PENDING_PR` |
