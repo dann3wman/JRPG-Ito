@@ -5048,7 +5048,8 @@
         "rendered_bounds_samples": 421,
         "builder_patch_matches_v02_pixels": true,
         "full_generated_source_builder_rerun": false,
-        "repository_check": "Sparse checkout cannot run complete tools/check.sh locally; GitHub checks pending."
+        "repository_check": "GitHub Actions tools/check.sh passed on artifact commit8fdd70983331d11281076d26fdab298ce4c19fff.",
+        "final_diff_inspected": true
       },
       "live_playback": {
         "before_and_after": true,
@@ -5059,7 +5060,8 @@
         ],
         "surface": "Public GitHub actor GIF pages at pinned default commit; byte-identical to fresh rebuilt GIFs",
         "observed": "Ready, hands gathering, open wrists and receiving poses visibly advanced. Sparse screenshot sampling does not certify uninterrupted rhythm.",
-        "full_continuous_review": false
+        "full_continuous_review": false,
+        "full_action_samples": "Published rebuilt full-action GIF sampled at artifact commit: peeling membrane then clear ready state. Normal speed only; not continuous approval."
       },
       "reference_evidence": {
         "clip": "20150123_0qY82e8qugk.mp4",
@@ -5074,9 +5076,9 @@
         "Full continuous motion judgment remains incomplete.",
         "Hand/hood volume and small skin/palm/lining-eye readability need artistic cleanup.",
         "Reused SS04/03/02 recovery remains coarse; no indiscriminate in-betweens or timing change.",
-        "Full action live playback and HTML controls not yet inspected in this run.",
         "Target-engine compatibility untested; no 54-frame importer changes.",
-        "Full original-generated-source builder pipeline not rerun; exact correction block tested against pinned native source."
+        "Full original-generated-source builder pipeline not rerun; exact correction block tested against pinned native source.",
+        "Full action half-speed playback and live HTML controls remain unverified."
       ],
       "output_links": {
         "hair-breaks.before-after.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-0286c1ca1ba08191a6f99ff768eb938c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
@@ -5105,8 +5107,16 @@
         "branch": "animation-review/2026-12-10-shio-shell",
         "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
         "draft": true,
-        "commit_sha": null,
-        "pr_url": null
+        "commit_sha": "8fdd70983331d11281076d26fdab298ce4c19fff",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/101"
+      },
+      "ci": {
+        "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48716737700",
+        "job_id": 149753006254,
+        "head_sha": "8fdd70983331d11281076d26fdab298ce4c19fff",
+        "workflow": "checks",
+        "check_step": "Run tools/check.sh",
+        "conclusion": "success"
       }
     }
   ]

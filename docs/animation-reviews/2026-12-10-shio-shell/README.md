@@ -30,7 +30,7 @@ The supplied protective-action clip `20150123_0qY82e8qugk.mp4` remains locally a
 
 Native alpha0/255, unchanged24-colour actor palette, frame bounds/padding/pivots, exact4x, original ORA layer recomposition and merged image all pass. The unchanged16-colour membrane is validated only as a dependency, not selected as another reviewed sheet. All12 actor GIF exposures decode to exact RGB with authored delays. Full scene APNG matches252 renderer slots; GIF and MP4 retain4200ms, MP4 decodes252frames at60fps. Runtime4201states and421rendered bounds samples pass. Light/dark activation stills were inspected. Scene still bytes happen to be unchanged because the ward occludes the repaired tips at that sample time.
 
-The actual builder correction block was executed against pinned native source cells and matches v02 exactly. The full generated-source pipeline was not rerun. Full repository checks are pending CI because this is a sparse connector checkout. See [integration validation](integration-validation.json) and [canonical validation](../../../assets/party-fx/shio-shell-v01/validation.v01.json).
+The actual builder correction block was executed against pinned native source cells and matches v02 exactly. The full generated-source pipeline was not rerun. [GitHub Actions tools/check.sh passed](https://github.com/dann3wman/JRPG-Ito/actions/runs/48716737700) on artifact commit8fdd709. Local asset checks ran before commit; the sparse checkout could not run the full repository suite locally. Published full-action GIF playback was also sampled at normal speed, showing peeling membrane and clear ready state; full-action half-speed and continuous inspection remain incomplete. See [integration validation](integration-validation.json) and [canonical validation](../../../assets/party-fx/shio-shell-v01/validation.v01.json).
 
 ## Outputs and reproduction
 
@@ -61,3 +61,5 @@ Saved output links:
 - [integrate.py](https://chatgpt.com/library?file_id=libfile_fde3_f-4caf9f8d0f748191be3017f027947a55_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [validation.v01.json](https://chatgpt.com/library?file_id=libfile_fde3_f-7fd99e8610bc81919ad5cbd8c0ffc232_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [integration-validation.json](https://chatgpt.com/library?file_id=libfile_fde3_f-1e4f7aea488c81919b87ed30bfe729c0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
+
+Publication: [draft PR101](https://github.com/dann3wman/JRPG-Ito/pull/101), branch `animation-review/2026-12-10-shio-shell`, artifact commit `8fdd70983331d11281076d26fdab298ce4c19fff`. No merge or auto-merge.
