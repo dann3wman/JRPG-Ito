@@ -20,6 +20,15 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-10 · Shio · Shell canonical hair-contour integration
+- **Reported problem:** the canonical action still loaded four broken hair contours although the merged v02 review and saved PNG contained their repair.
+- **Original generation:** v01 SS02(64,42), SS03(65,42), SS04(66,42), SS06(69,40) had transparent gaps. The v02 review repaired them but did not update the canonical package or its builder.
+- **Root cause:** incomplete integration of a sheet-art correction, not an authored pose or timing problem.
+- **Solution implemented:** install the byte-identical v02 PNG/ORA/4x in canonical v01 paths; apply the same four adjacent-strand colour copies after palette mapping in build.py; rebuild canonical review, scene exports and player. Original pixels remain in v02/source and Git history.
+- **Verification:** fresh Library PNG equals repository v02 by bytes and SHA256. All eight original/final still poses inspected; normal/half-speed actor GIF playback sampled in browser. Rebuilt GIFs equal existing review evidence exactly. No timing, layout or effect-art changes. Full continuous artistic review, live player controls and engine compatibility remain incomplete; draft required.
+- **Rule for next time:** check the canonical player's actual image inputs and builder against a merged correction, not only a review directory. Rebuild dependent exports and preserve independent unmerged review records.
+
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.

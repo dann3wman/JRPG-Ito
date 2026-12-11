@@ -1,5 +1,7 @@
 # Shio: Shell v01
 
+2026-12-10 integration: canonical actor PNG/ORA/4x now contains the existing four-pixel v02 hair repair. The builder retains it, and scene exports were rebuilt. [Current review and limitations](../../../docs/animation-reviews/2026-12-10-shio-shell/README.md). Timing, import paths and membrane artwork are unchanged. The historical creation notes below describe the original 2026-11-28 session.
+
 One new 4.2-second standalone self-cast battle action, built on 2026-11-28. Shio gathers her hands, opens her palm, receives a hollow watching membrane, then folds her arms back to ready. Shell is an established Shio spell, distinct from the existing Blink action. No status, damage, inventory or balance rules change.
 
 **Playable draft, not artistically approved or engine-tested.** Generated and exported with technical checks. GIMP GIF playback sampled at normal and half speed; complete continuous motion judgment is not established. Native Chromium launch produced no browser window. Live HTML controls remain unverified. Hand/hood contour transitions and the small eyes on skin, palm and hood need artistic review. The generation captures the hooded identity more clearly than those tiny details. Source art is provisional.
