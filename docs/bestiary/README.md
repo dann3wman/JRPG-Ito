@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-12. Generation28, revision58. [Tracker](refinement-queue.json).
+Updated 2026-12-12. Generation28, revision59. [Tracker](refinement-queue.json).
 
 B029: Hundred Listeners lore now describes the monastery and monks waiting for the Ear, preserving the visible coffin and bell. Delivered for review. **Actionable pending:0. Blocked:6.** Next: editorial/browser layout review, then fresh audit before new implementation.
 
-[Review](reviews/2026-12-12-listeners-lore.md) · [Inventory](reviews/2026-12-12-inventory.json) · [Checks](reviews/2026-12-12-checks.txt). PR: PENDING_PR. Commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-12-listeners-lore.md) · [Inventory](reviews/2026-12-12-inventory.json) · [Checks](reviews/2026-12-12-checks.txt). PR: https://github.com/dann3wman/JRPG-Ito/pull/106. Commit: `5bd60fc26f8f904bed62406936c9b674636d78f5`.
 
 Queue metadata comes from PR10327/57; all28 earlier records retained. Unmerged lore code remains in its own PRs. Historical tracker labels are not new merge/acceptance claims.
 

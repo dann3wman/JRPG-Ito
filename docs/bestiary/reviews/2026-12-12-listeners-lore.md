@@ -1,7 +1,7 @@
 # Hundred Listeners lore · B029
 
 2026-12-12. Branch: `bestiary/2026-12-12-listeners-lore`.
-PR: PENDING_PR. Implementation commit: `PENDING_COMMIT`. Draft, delivered for review, not accepted or merged.
+PR: https://github.com/dann3wman/JRPG-Ito/pull/106. Implementation commit: `5bd60fc26f8f904bed62406936c9b674636d78f5`. Draft, delivered for review, not accepted or merged.
 
 ## Sources and reconciliation
 
