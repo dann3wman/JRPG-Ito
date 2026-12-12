@@ -1,0 +1,30 @@
+{
+  "cloud_browser": true,
+  "chromium_headless": false,
+  "published_url": "https://htmlpreview.github.io/?https://github.com/dann3wman/JRPG-Ito/blob/battle-animation/2026-12-12-goku-howl/assets/party-fx/goku-howl-v01/goku-howl.v01.html",
+  "normal_playback": {
+    "time": 4200,
+    "playing": false,
+    "history": ["breath", "howl", "attack_down", "effect_clear", "action_complete"]
+  },
+  "half_speed_playback": {
+    "time": 4200,
+    "playing": false,
+    "history": ["breath", "howl", "attack_down", "effect_clear", "action_complete"]
+  },
+  "pause_holds_time": true,
+  "pause_sample_ms": 594,
+  "seek_time_ms": 2500,
+  "seek_dispatched_events": 0,
+  "replay_reset": true,
+  "dark_background_rendered": true,
+  "light_background_rendered": true,
+  "visual_samples_reviewed": [
+    "normal preparation and growing jaw",
+    "half-speed attack-down activation",
+    "normal terminal recovery",
+    "half-speed terminal recovery"
+  ],
+  "artistically_approved": false,
+  "engine_tested": false
+}
