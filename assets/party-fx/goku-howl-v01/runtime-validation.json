@@ -8,5 +8,5 @@
   "pause": true,
   "half_speed_logic": true,
   "terminal_cleanup": true,
-  "live_browser_controls": false
+  "live_browser_controls": true
 }

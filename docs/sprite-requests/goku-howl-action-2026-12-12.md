@@ -46,4 +46,4 @@ Export generated originals, editable ORA, clean native atlases, exact 4x preview
 
 ## Outputs and acceptance status
 
-The actual package is [`assets/party-fx/goku-howl-v01`](../../assets/party-fx/goku-howl-v01/README.md). It contains generated sources, editable art, native and review assets, machine timeline, renderer/player source, HTML, APNG/GIF/MP4 and actual validation. The package is built, exported and technically checked. The local browser launcher lacked an installed binary, so continuous live playback, artistic approval and engine integration remain open. Status is draft.
+The actual package is [`assets/party-fx/goku-howl-v01`](../../assets/party-fx/goku-howl-v01/README.md). It contains generated sources, editable art, native and review assets, machine timeline, renderer/player source, HTML, APNG/GIF/MP4 and actual validation. The package is built, exported and technically checked. The published player ran to completion at normal and half speed; pause, seek, replay and both backgrounds were exercised. Artistic approval and engine integration remain open, so status is draft.

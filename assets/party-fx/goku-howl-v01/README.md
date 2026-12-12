@@ -1,6 +1,6 @@
 # Goku: Howl v01
 
-New 4.2-second standalone battle action. **Built, exported and technically checked. Incomplete continuous-review draft pending live playback, artistic approval and engine integration.**
+New 4.2-second standalone battle action. **Built, exported, technically checked and played in the published browser player at normal and half speed. Draft pending artistic approval and engine integration.**
 
 [Playable offline player](goku-howl.v01.html) | [MP4](goku-howl.v01.mp4) | [APNG](goku-howl.v01.apng) | [GIF](goku-howl.v01.gif) | [4x review sheet](review.v01.4x.png) | [Actual validation](validation.v01.json)
 
@@ -16,8 +16,8 @@ Howl is useful now because Goku had an established all-enemy Attack Down ability
 | Specified | Yes. The action brief, timeline, layer rules and complete creation prompt are included. |
 | Generated and built | Yes. Eight new Goku drawings and eight new apparition drawings were cleaned, registered and assembled. |
 | Exported | Yes. Native PNG, ORA, exact 4x, review sheet, HTML, APNG, GIF and MP4 are present. |
-| Technically checked | Yes. Asset, renderer, control-logic and decoder checks pass. The browser launcher had no installed binary. |
-| Artistically approved | No. Rendered samples were inspected, but continuous GUI playback and project art approval are not claimed. |
+| Technically checked | Yes. Asset, renderer, control, decoder and published browser playback checks pass. |
+| Artistically approved | No. One live visual review pass was completed, but project art approval is not claimed. |
 | Engine-tested | No. This is a standalone scene and cue contract, not battle-engine integration. |
 
 Default branch was `ccr-d8829a5a-ays4x1` at `98dd195aeba2c73e7c2726251a20ee7966f413a1` when work started. Current open action and review PRs were checked. PR #104's Sayo Haste foot-contour correction was inspected and preserved without reuse or modification.
@@ -88,6 +88,6 @@ python validate.py /absolute/scratch/howl-frames
 
 Actual checks cover dimensions, row-major frame rectangles, palettes, binary pixel alpha, shared registration, anchors, safe bounds, exact 4x replication, ORA recomposition, all 4201 integer millisecond states, cue counts, terminal cleanup, replay reset, pause, half speed and seek behavior. All 252 decoded APNG render slots match the lossless renderer; GIF totals 4200 ms; MP4 decodes 252 frames at 60 fps and 4.2 seconds. First and terminal scene pixels match.
 
-Preparation, apex, contact, residue and recovery frames plus dark/light scene stills were inspected. The first cleaned effect pass had flattened the size progression; it was rebuilt with one sheet-wide transform. Partial-alpha status marks were moved out of the crisp pixel fade path. Runtime tests cover normal/half timing, pause, seek, replay and both render backgrounds, but the local Chromium launcher had no installed browser binary.
+Preparation, apex, contact, residue and recovery frames plus dark/light scene stills were inspected. The first cleaned effect pass had flattened the size progression; it was rebuilt with one sheet-wide transform. Partial-alpha status marks were moved out of the crisp pixel fade path. The published self-contained player then ran to terminal state at normal and half speed in Chromium. Live pause held at 594 ms, seeking to 2500 ms emitted no cues, replay cleared history, and both backgrounds rendered.
 
-Remaining limits: target actors are labelled placeholders, no sound is supplied, continuous live browser playback remains unverified, no human-observed continuous GUI art approval is claimed, and the battle engine has not consumed the cue or assets. Treat this as a technically validated draft, not production approval.
+Remaining limits: target actors are labelled placeholders, no sound is supplied, project artistic approval is still open, and the battle engine has not consumed the cue or assets. Treat this as a technically validated draft with one completed live playback pass, not production approval.

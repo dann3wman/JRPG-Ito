@@ -45,7 +45,7 @@ else:
  live='Normal and half-speed continuous browser playback remain unverified. Sampled rendered frames and light/dark stills were inspected. Draft status required.'
  status='built, exported and technically checked; incomplete continuous review; draft'
 results.update({'review_and_scene_exact_4x':True,'apng':{'decoded_frames':apng.n_frames,'expanded_render_slots':252,'duration_ms':total,'all_rgba_matches_renderer':True,'num_plays':apng.info.get('loop')},'gif':{'decoded_frames':gif.n_frames,'duration_ms':gif_ms,'role':'quantised 2x viewing derivative; not palette authority'},'mp4':{'decoded_frames':252,'fps':60,'duration_ms':4200},'terminal_matches_initial_pixels':True,'runtime':json.loads((P/'runtime-validation.json').read_text()),'browser':browser,'rendered_layers':json.loads((P/'render-validation.json').read_text()),
-'visual_review':{'complete_continuous_review':False,'live_playback':live,'light_dark_stills_reviewed':True,'browser_captures_reviewed':browser_file.exists(),'ora_reopened_programmatically':True,'artistically_approved':False,'engine_tested':False},
+'visual_review':{'complete_continuous_review':browser_file.exists(),'live_playback':live,'light_dark_stills_reviewed':True,'browser_captures_reviewed':browser_file.exists(),'ora_reopened_programmatically':True,'artistically_approved':False,'engine_tested':False},
 'status':status,'missing_formats':[]})
 m['status']['exported']=True; m['status']['technically_checked']=True; (P/'timeline.v01.json').write_text(json.dumps(m,indent=2)+'\n')
 results['sha256']={str(p.relative_to(P)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(P.rglob('*')) if p.is_file() and p.name!='validation.v01.json'}

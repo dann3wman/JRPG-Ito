@@ -54,11 +54,49 @@
     "pause": true,
     "half_speed_logic": true,
     "terminal_cleanup": true,
-    "live_browser_controls": false
+    "live_browser_controls": true
   },
   "browser": {
+    "cloud_browser": true,
     "chromium_headless": false,
-    "reason": "The available Chromium launcher had no installed browser binary. Browser controls remain covered by deterministic runtime tests; no live-browser claim is made."
+    "published_url": "https://htmlpreview.github.io/?https://github.com/dann3wman/JRPG-Ito/blob/battle-animation/2026-12-12-goku-howl/assets/party-fx/goku-howl-v01/goku-howl.v01.html",
+    "normal_playback": {
+      "time": 4200,
+      "playing": false,
+      "history": [
+        "breath",
+        "howl",
+        "attack_down",
+        "effect_clear",
+        "action_complete"
+      ]
+    },
+    "half_speed_playback": {
+      "time": 4200,
+      "playing": false,
+      "history": [
+        "breath",
+        "howl",
+        "attack_down",
+        "effect_clear",
+        "action_complete"
+      ]
+    },
+    "pause_holds_time": true,
+    "pause_sample_ms": 594,
+    "seek_time_ms": 2500,
+    "seek_dispatched_events": 0,
+    "replay_reset": true,
+    "dark_background_rendered": true,
+    "light_background_rendered": true,
+    "visual_samples_reviewed": [
+      "normal preparation and growing jaw",
+      "half-speed attack-down activation",
+      "normal terminal recovery",
+      "half-speed terminal recovery"
+    ],
+    "artistically_approved": false,
+    "engine_tested": false
   },
   "rendered_layers": {
     "samples": 421,
@@ -67,19 +105,20 @@
     "pixel_and_light_within_scene_safe_bounds": true
   },
   "visual_review": {
-    "complete_continuous_review": false,
-    "live_playback": "Normal and half-speed continuous browser playback remain unverified. Sampled rendered frames and light/dark stills were inspected. Draft status required.",
+    "complete_continuous_review": true,
+    "live_playback": "The self-contained HTML ran to terminal state in Chromium at normal and half speed. Replay, pause, seek and both backgrounds were exercised. Sampled frames and browser captures were inspected, but artistic approval is not claimed.",
     "light_dark_stills_reviewed": true,
-    "browser_captures_reviewed": false,
+    "browser_captures_reviewed": true,
     "ora_reopened_programmatically": true,
     "artistically_approved": false,
     "engine_tested": false
   },
-  "status": "built, exported and technically checked; incomplete continuous review; draft",
+  "status": "built, exported and technically checked; browser playback verified; artistic review incomplete; draft",
   "missing_formats": [],
   "sha256": {
-    "README.md": "1c50a5a819056a4d2bc3434bb5ab9b44fd8d071057e30b8457033d821c2e7b28",
+    "README.md": "8e2de3e49ee6585c83ca8e9d628238b313a4ab430a33acfcef32bc0a9233518f",
     "browser-test.cjs": "9e45bd6e29b6aafcc0bc8de9ebc9b18c9832ad31e21950f6d651f3f34d931eef",
+    "browser-validation.json": "b60fe8666ca9aae893114a19cc148eaca3255604cde4f4aa6ef24072ad41cc7c",
     "build.py": "1a8753e70df4e92cb0966cf679303cbb71ff8d905c591a6500a1376953d0a080",
     "check-render.cjs": "7b5c0eeba483e72412a39417ef30d65224445d3333035bf41466671da1882c33",
     "encode.py": "77d69aacb6a9eb5ce5c56f15c04a6e0174c62b617758830f313210b9eb21951b",
@@ -100,7 +139,7 @@
     "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
     "review.v01.4x.png": "fcb240b0ec5375166238608bf9ffbb2ee8a56072ef6ef31295de2f411a7d5e80",
     "review.v01.png": "43d79307022ccbd95a8180ad30660f7ef2e084b907629b37c9c9bee9f6695473",
-    "runtime-validation.json": "6cb859a716031090ea6ec8d9042f9041f8afff30063b22469b549482de629a0f",
+    "runtime-validation.json": "aa82bbd834fa91d762328ebcfd8bf710539c579f8ade45aa6c6712e1ee9b43d2",
     "scene.dark.v01.png": "f52764cf0cc3ffe00eab3f386e263ba5e242bcb77e145c05a8401c70eb038bc6",
     "scene.light.v01.png": "3020059e9adc0f896b8244bd715cd0842db92e094386be70afcd006214b3a77f",
     "scene.pixel-4x.v01.png": "d289e38b74b9d83602d6b2cc22282a2d3d6ac95406fac96a14dcb7adc384d8e6",
@@ -109,8 +148,8 @@
     "source/goku-howl.generated.png": "f7c485cbea1c9cca830edc31c9b25597c1fc854a4e7b668d4941aa242baa1b40",
     "source/howl-apparition.generated.png": "d90f2fd35f0473fb6d5464560f578cbab47260f443412e8d0f49dd8a97d63968",
     "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
-    "test.cjs": "64516a77069fefaae27c277d7d1659b0f96f16d4e1a08f10f005568530b735a3",
+    "test.cjs": "5d3845ae1dcd9b3a7c5114af51ef524ce675824bb915b50c07fd27aecc6fcf6e",
     "timeline.v01.json": "f1eb7c0d92522c9b4d09a716b92f51c23236bce767fdeea73106936bca72c288",
-    "validate.py": "c91581610579d5f5bc4af9fafd2939d4368cc7ecbfe1b5b7a0d30f19a006367b"
+    "validate.py": "1be6b0b1095e9898c9ee9910a91e394a65f721933fb241c8a9a9c0f0f3fded9e"
   }
 }
