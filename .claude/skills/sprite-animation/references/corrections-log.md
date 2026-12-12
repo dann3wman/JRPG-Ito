@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-12 · Sayo · Haste fork prongs
+- **Reported problem:** SH07 closes the fork tips, SH09 loses the left prong highlight/tip, and SH10 reads as a closed ring during recovery.
+- **Original generation:** twelve independently drawn keys in Haste v01. The upright fork changes topology and contrast while the hand follows its authored arc.
+- **Root cause:** inconsistent equipment raster, separate from intended wrist motion and held singing poses.
+- **Solution implemented:** 16 pixel edits in SH07/09/10, using cap and highlight colours sampled from SH04. Exact coordinates and old/new RGBA values are in assets/player-sheets/sayo-haste-v02/timeline.v02.json; build.py reproduces PNG and matching editable ORA layers. All other pixels and timing are unchanged.
+- **Verification:** all twelve before/after static poses and fork crops inspected. Native bounds, palette, binary alpha, original feet, unchanged regions, ORA recomposition, exact4x and decoded GIF pixels/durations pass. Live normal/slow source samples inspected; revised playback and final checks are recorded in the review. Full artistic continuity and engine compatibility are not approved.
+- **Rule for next time:** compare rigid equipment topology across drawn keys, especially when dark shading hides a prong. Repair the instrument without flattening hand arcs or held poses.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
