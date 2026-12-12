@@ -1,0 +1,116 @@
+{
+  "goku-howlcast": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_sole_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "howl-apparition": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_sole_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 125,
+    "expanded_render_slots": 252,
+    "duration_ms": 4199.999999999998,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 125,
+    "duration_ms": 4200,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 252,
+    "fps": 60,
+    "duration_ms": 4200
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 4200,
+    "integer_states": 4201,
+    "event_count": 5,
+    "attack_down_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "browser": {
+    "chromium_headless": false,
+    "reason": "The available Chromium launcher had no installed browser binary. Browser controls remain covered by deterministic runtime tests; no live-browser claim is made."
+  },
+  "rendered_layers": {
+    "samples": 421,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "live_playback": "Normal and half-speed continuous browser playback remain unverified. Sampled rendered frames and light/dark stills were inspected. Draft status required.",
+    "light_dark_stills_reviewed": true,
+    "browser_captures_reviewed": false,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built, exported and technically checked; incomplete continuous review; draft",
+  "missing_formats": [],
+  "sha256": {
+    "README.md": "1c50a5a819056a4d2bc3434bb5ab9b44fd8d071057e30b8457033d821c2e7b28",
+    "browser-test.cjs": "9e45bd6e29b6aafcc0bc8de9ebc9b18c9832ad31e21950f6d651f3f34d931eef",
+    "build.py": "1a8753e70df4e92cb0966cf679303cbb71ff8d905c591a6500a1376953d0a080",
+    "check-render.cjs": "7b5c0eeba483e72412a39417ef30d65224445d3333035bf41466671da1882c33",
+    "encode.py": "77d69aacb6a9eb5ce5c56f15c04a6e0174c62b617758830f313210b9eb21951b",
+    "export.cjs": "448e663842b30a8b47aa475368d3f956fb83bc154fd5859bfcedc89e934a3013",
+    "goku-howl.v01.apng": "6219fb30ffe94345c33223b50d4f395bfef5b8d9a162fa58693a32d399c3b183",
+    "goku-howl.v01.gif": "9b6e9e67c4da03c1472dd5342589d5114b3bbbeed8b03efe8079fd690e8258b8",
+    "goku-howl.v01.html": "0e7a591e570fa43d1a0276cef76807bce88a68e55e8a665b1a5e42afb3c76efa",
+    "goku-howl.v01.mp4": "baf693f30d8f82a8c79afe43a6b412e13a2191fd116536089db7edfa22cb931d",
+    "goku-howlcast.v01.4x.png": "90a03d09cdd911b9c47a7f47d153441f08d04362e96938692d2a40a6b4a0087d",
+    "goku-howlcast.v01.ora": "e84c45d4e6937068d218a9ad8e7665d892d24d3441ea8e80f79586abb1f77e1c",
+    "goku-howlcast.v01.png": "c04d59eda45d0142627f57ff7bb8d69fc619b258d3dc563fd81fa7d530d2f8b5",
+    "howl-apparition.v01.4x.png": "a95d7a621b8e29966296c1222c6ae88387d0ea72d08b35649a0af783adc36dbd",
+    "howl-apparition.v01.ora": "96be800038a5ef8b008ac308149271923fc06e5444e8542d67d59a5fa544fb65",
+    "howl-apparition.v01.png": "2b653f61d600d8292caf18e1d944e5f3ea265e4d7d06603a38cc82b0a9202481",
+    "player.template.html": "7b9d349c1198286e8292bb06bacda314501ce63b4718a1fcad14687f20e1e0bc",
+    "render-validation.json": "83ba3e0723ba5f462bf77895f88023aab17871cf281d9bd9aec942792398e1d4",
+    "render.js": "74f4b19015db096f4c7078c6acfff14e3d2106fa756a49c75659cffe2000be3e",
+    "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
+    "review.v01.4x.png": "fcb240b0ec5375166238608bf9ffbb2ee8a56072ef6ef31295de2f411a7d5e80",
+    "review.v01.png": "43d79307022ccbd95a8180ad30660f7ef2e084b907629b37c9c9bee9f6695473",
+    "runtime-validation.json": "6cb859a716031090ea6ec8d9042f9041f8afff30063b22469b549482de629a0f",
+    "scene.dark.v01.png": "f52764cf0cc3ffe00eab3f386e263ba5e242bcb77e145c05a8401c70eb038bc6",
+    "scene.light.v01.png": "3020059e9adc0f896b8244bd715cd0842db92e094386be70afcd006214b3a77f",
+    "scene.pixel-4x.v01.png": "d289e38b74b9d83602d6b2cc22282a2d3d6ac95406fac96a14dcb7adc384d8e6",
+    "scene.pixel-native.v01.png": "a778859a064491e08d9b8440f8d3c475cf6457954f19c1f77aaf3f456a83a7f2",
+    "source/creation-prompts.txt": "0cc00294d6557ee7c58dc7095f1191c1bffba13e7d2cc287349209c645835286",
+    "source/goku-howl.generated.png": "f7c485cbea1c9cca830edc31c9b25597c1fc854a4e7b668d4941aa242baa1b40",
+    "source/howl-apparition.generated.png": "d90f2fd35f0473fb6d5464560f578cbab47260f443412e8d0f49dd8a97d63968",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "64516a77069fefaae27c277d7d1659b0f96f16d4e1a08f10f005568530b735a3",
+    "timeline.v01.json": "f1eb7c0d92522c9b4d09a716b92f51c23236bce767fdeea73106936bca72c288",
+    "validate.py": "c91581610579d5f5bc4af9fafd2939d4368cc7ecbfe1b5b7a0d30f19a006367b"
+  }
+}

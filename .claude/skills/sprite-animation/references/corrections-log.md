@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-12 · Goku · Howl apparition scale and status alpha
+- **Reported problem:** the first cleaned pass independently normalized every effect cell, so the small breath knot displayed almost as large as the apparition apex. Fading pixel-layer status chevrons also introduced partial alpha into a crisp import layer.
+- **Original generation:** the source effect sheet used one common 384x512 cell scale and a clear small-to-large-to-small progression. The initial cleanup fitted every occupied box separately into a 112x112 destination area, and the renderer applied opacity directly to pixel status marks.
+- **Root cause:** tooling and compositing, not unsuitable generated drawings. Per-cell fitting erased authored scale progression; pixel-layer opacity violated binary-alpha rules.
+- **Solution implemented:** every effect cell now uses one shared 112x149 nearest-neighbor source transform anchored to pivot (64,64). Pixel chevrons remain binary and disappear on their authored hold; only the separate 768x432 smooth-light layer fades.
+- **Verification:** cleaned atlas bounds, binary alpha, common pivots, exact 4x output and ORA recomposition pass. Light/dark scenes and preparation, apex, contact, residue and recovery samples were inspected. The local Chromium launcher lacked an installed binary, so continuous playback, artistic approval and engine integration remain open.
+- **Rule for next time:** preserve effect size progression with one sheet-wide transform unless per-frame scaling is explicitly authored. Never fade the crisp pixel import layer; put opacity animation on a separate smooth/light layer.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
