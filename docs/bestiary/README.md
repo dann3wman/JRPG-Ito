@@ -1,45 +1,41 @@
 # Bestiary refinement queue
 
-Updated 2026-12-06. Generation22, revision47. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-12. Generation28, revision59. [Tracker](refinement-queue.json).
 
-No entry changed: the refreshed bounded audit found no new confirmed refinement. **Actionable pending:0. Blocked:6.** Next: outstanding visual checks when feasible, otherwise a fresh source audit. All25 prior task records and delivery states preserved.
+B029: Hundred Listeners lore now describes the monastery and monks waiting for the Ear, preserving the visible coffin and bell. Delivered for review. **Actionable pending:0. Blocked:6.** Next: editorial/browser layout review, then fresh audit before new implementation.
 
-[Review](reviews/2026-12-06-audit.md) · [Audit evidence](reviews/2026-12-06-audit.json) · [Checks](reviews/2026-12-06-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/87). Commit: `a82ea73d7a5acdefc1607a642f765fef7d4f0e2a`.
+[Review](reviews/2026-12-12-listeners-lore.md) · [Inventory](reviews/2026-12-12-inventory.json) · [Checks](reviews/2026-12-12-checks.txt). PR: https://github.com/dann3wman/JRPG-Ito/pull/106. Commit: `5bd60fc26f8f904bed62406936c9b674636d78f5`.
 
-| ID | Entry | Task | Status | Delivery |
-| --- | --- | --- | --- | --- |
-| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/22) |
-| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/26) |
-| B003 | Tide-Widow | Shorten the overlong chapter-five fight while preserving its Stress lesson | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/29) |
-| B004 | Lamp Hollow | Connect the existing Lamp Hollow rig to its battle entry | blocked | See tracker history |
-| B005 | The Grey Hound | Connect the existing Grey Hound rig to its battle entry | blocked | See tracker history |
-| B006 | Lake Hen | Connect Lake Hen surfacing and diving to the battle state | blocked | See tracker history |
-| B007 | The Well-Rested | Align its viewer lore with the original and copy reveal | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/32) |
-| B008 | Archbishop Orlen | Review and, if confirmed, close ancestor-chain joint gaps | blocked | See tracker history |
-| B009 | The Tongue (licker / tongue2) | Make the swallow-turn action change legible before execution | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/35) |
-| B010 | The Hellstar finale | Resolve the sequential-versus-simultaneous finale design before implementation | blocked | See tracker history |
-| B011 | The Puppeteers | Implement its fight after required encounter capabilities are ready | blocked | See tracker history |
-| B012 | Archbishop Orlen | Make the half-HP action replan visible before execution | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/38) |
-| B013 | Ruri | Reveal when copy losses invalidate the displayed Jealousy | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/41) |
-| B014 | Resonance Engine Mk. IV | Warn when overclocking invalidates the stored Stomp preview | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/44) |
-| B015 | The Congregation | Reveal the pending split action replan | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/47) |
-| B016 | Resonance Engine Mk. IV | Keep Resonance on its documented turn during the phase-entry replan | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/50) |
-| B017 | The Whisperer | Keep Read Aloud on its documented turn through phase entry | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/53) |
-| B018 | Taste of Ostrel | Reveal the pending phase-entry action replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/56) |
-| B019 | The Whisperer | Apply the two-ally hiding rule on the half-health transition turn | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/59) |
-| B020 | The Face Thief | Reveal the half-health Stare target replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/62) |
-| B021 | The Mirens | Show Jump when copy losses trigger phase two | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/65) |
-| B022 | The Abbot | Disclose the half-health action replacement | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/68) |
-| B023 | The Abbot | Count the phase-entry turn toward sealed-coffin reopening | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/71) |
-| B024 | Last Beastcaller's Pelt | Keep Put On on cadence when the hound releases Goku | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/74) |
-| B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/80) |
+Queue metadata comes from PR10327/57; all28 earlier records retained. Unmerged lore code remains in its own PRs. Historical tracker labels are not new merge/acceptance claims.
 
-## Audit and workflow
-
-Current default: `b5d0e9f9ac45c21b2acf28784d75fd977d35eb91`. Incoming tracker: PR85 generation21/revision45. New PR86 concerns Natsu Cura party art without bestiary overlap. Historical evidence absent from default remains in its linked delivery PRs. No unmerged implementation copied.
-
-Fresh counts:45 enemy records,37 encounters,22 rigs,88 clips,6 battle mappings. All22 sheet hashes and viewer/script metadata match December5. tools/check.sh passed with two existing drift warnings and16 attachment notices. This does not certify artwork visually.
-
-B004/5/6/8 need normal/slow playback and visual validation; Chromium remains missing. B010 needs the finale design decision; B011 needs encounter capabilities. Original blocker history is preserved.
-
-Each run reconciles current default and bestiary heads, checks overlapping work, and selects one justified independent task. An empty queue triggers a new audit. Do not reimplement delivered tasks, manufacture changes, merge, or count draft work as accepted.
+| ID | Entry | Task | Status |
+| --- | --- | --- | --- |
+| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | Visual review outstanding; historical state in tracker |
+| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | Visual review outstanding; historical state in tracker |
+| B003 | Tide-Widow | Shorten the overlong chapter-five fight while preserving its Stress lesson | implemented_pending_balance_and_visual_review |
+| B004 | Lamp Hollow | Connect the existing Lamp Hollow rig to its battle entry | blocked |
+| B005 | The Grey Hound | Connect the existing Grey Hound rig to its battle entry | blocked |
+| B006 | Lake Hen | Connect Lake Hen surfacing and diving to the battle state | blocked |
+| B007 | The Well-Rested | Align its viewer lore with the original and copy reveal | delivered_for_review |
+| B008 | Archbishop Orlen | Review and, if confirmed, close ancestor-chain joint gaps | blocked |
+| B009 | The Tongue (licker / tongue2) | Make the swallow-turn action change legible before execution | implemented_pending_visual_review |
+| B010 | The Hellstar finale | Resolve the sequential-versus-simultaneous finale design before implementation | blocked |
+| B011 | The Puppeteers | Implement its fight after required encounter capabilities are ready | blocked |
+| B012 | Archbishop Orlen | Make the half-HP action replan visible before execution | implemented_pending_visual_review |
+| B013 | Ruri | Reveal when copy losses invalidate the displayed Jealousy | implemented_pending_visual_review |
+| B014 | Resonance Engine Mk. IV | Warn when overclocking invalidates the stored Stomp preview | implemented_pending_visual_review |
+| B015 | The Congregation | Reveal the pending split action replan | implemented_pending_visual_review |
+| B016 | Resonance Engine Mk. IV | Keep Resonance on its documented turn during the phase-entry replan | implemented_pending_visual_review |
+| B017 | The Whisperer | Keep Read Aloud on its documented turn through phase entry | implemented_pending_visual_review |
+| B018 | Taste of Ostrel | Reveal the pending phase-entry action replacement | implemented_pending_visual_review |
+| B019 | The Whisperer | Apply the two-ally hiding rule on the half-health transition turn | implemented_pending_balance_and_visual_review |
+| B020 | The Face Thief | Reveal the half-health Stare target replacement | implemented_pending_visual_review |
+| B021 | The Mirens | Show Jump when copy losses trigger phase two | implemented_pending_visual_review |
+| B022 | The Abbot | Disclose the half-health action replacement | implemented_pending_visual_review |
+| B023 | The Abbot | Count the phase-entry turn toward sealed-coffin reopening | implemented_pending_balance_and_visual_review |
+| B024 | Last Beastcaller's Pelt | Keep Put On on cadence when the hound releases Goku | implemented_pending_visual_review |
+| B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review |
+| B026 | Lamp Hollow | Replace visible rig terminology with the canonical hair-wick premise | delivered_for_review |
+| B027 | The Grey Hound | Ground the viewer lore in Goku and the final call | delivered_for_review |
+| B028 | Lake Hen | Restore the ranch spiral and silent Bell to viewer lore | delivered_for_review |
+| B029 | The Hundred Listeners | Restore the sunken monastery and monks listening for the Ear | delivered_for_review |

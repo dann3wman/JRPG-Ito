@@ -58,6 +58,10 @@ Answer as a designer: the verdict, the precedent behind it, and the trade-off. B
 
 Newest first. Each entry: the fight, what the numbers or a playtest showed, the cause, what changed (exact values), and the rule it suggests.
 
+### 2026-12-12 · Hundred Listeners lore
+
+The viewer described a jaw hinge but omitted the monastery and the monks' purpose. Restore Chapter15's setting and the already-dead listeners, preserving the coffin, listening hand and bell. Keep rig mechanics in a source comment. A lore correction does not approve the art or resolve B022/B023 validation.
+
 ### 2026-12-03 · Orlen Lament description
 
 - **Seen:** Kiri95 receives Lament ahead of Natsu150 despite the description saying most Stress. **Cause:** the shared stress selector measures distance to100/200, not absolute Stress. **Changed:** description and generated reference now name the nearest Stress Check or flee among listeners. Six live-script scenarios and200 before/after battles per policy confirm unchanged mechanics. **Rule:** check target prose on both sides of the Stress Check threshold; the info panel must agree with the selector. Browser acceptance remains outstanding.
