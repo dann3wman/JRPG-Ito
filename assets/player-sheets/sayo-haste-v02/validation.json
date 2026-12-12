@@ -1,0 +1,33 @@
+{
+  "source_sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+  "output_sha256": "653c9f8eed726d295f609463176ac9e4e4241d730a166bd3c0f057f05052c2c3",
+  "changed_pixels": 16,
+  "changed_frames": [
+    "SH07",
+    "SH09",
+    "SH10"
+  ],
+  "unchanged_frames": 9,
+  "cell": [
+    96,
+    96
+  ],
+  "sheet": [
+    384,
+    288
+  ],
+  "colours": 24,
+  "binary_alpha": true,
+  "padding_8px": true,
+  "bounds_unchanged": true,
+  "feet_unchanged": true,
+  "ora_recomposition_exact": true,
+  "scale_4x_nearest": true,
+  "gif_exposures_exact": 13,
+  "gif_pixels_exact": true,
+  "normal_ms": 4600,
+  "slow_ms": 9200,
+  "timing_changed": false,
+  "engine_tested": false,
+  "artistically_approved": false
+}
