@@ -17,7 +17,7 @@ From repository root: `python assets/player-sheets/sayo-haste-v02/build.py`. Ori
 
 Asset checks pass: same cell geometry/order/count,8px padding, unchanged measured bounds,24 original colours, binary alpha, no resampling or antialiasing, identical feet and unedited pixels, ORA recomposition, exact4x, all13 GIF exposures and authored delays. `tools/check.sh` passed with existing design-data warnings and unrelated creature attachment advisories. See `repository-checks.txt` and `validation.json`.
 
-Original normal/slow browser playback was sampled. Revised live playback inspection is pending publication. Full continuous motion approval, broader head/hand/choir-face continuity, actor/effect composition and engine compatibility remain incomplete. Keep the PR draft. No polished-animation pass is claimed.
+Original and revised normal/slow browser playback was sampled. The published side-by-side exports show the corrected SH07/09 prongs; SH10 was checked in enlarged stills. These samples do not establish a complete continuous motion-quality pass. Full continuous motion approval, broader head/hand/choir-face continuity, actor/effect composition and engine compatibility remain incomplete. Keep the PR draft. No polished-animation pass is claimed.
 
 ## Saved outputs
 
@@ -31,3 +31,7 @@ Original normal/slow browser playback was sampled. Revised live playback inspect
 - [timeline.v02.json](https://chatgpt.com/library?file_id=libfile_fde3_f-402d381cae3881919ecb2be7f5c40bdd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [validation.json](https://chatgpt.com/library?file_id=libfile_fde3_f-fb4642332300819188409d29ecc30e3e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [repository-checks.txt](https://chatgpt.com/library?file_id=libfile_fde3_f-65df567d0f1c8191a504488b5485dff5_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
+
+## Publication
+
+[Draft PR104](https://github.com/dann3wman/JRPG-Ito/pull/104), branch `animation-review/2026-12-12-sayo-haste`, artifact commit `bea07155b13b387b7b3c48f64fb79ef19ca2b939`. Local inspected tree equals published artifact tree. Retry on this branch and PR. No merge or auto-merge.
