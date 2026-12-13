@@ -947,7 +947,8 @@ lastnote: {
 // ---------------------------------------------------------------- LAST BEASTCALLER'S PELT
 pelt: {
   name: "Last Beastcaller's Pelt", short: 'Pelt', accent: '#cfc2a2', bones: GEN.pelt,
-  lore: 'An empty wolf-skin hanging from two hooks. The arms, lower hide and tail swing as pendulums, each a beat behind the one above.',
+  // Rig: arms, lower hide and tail swing as pendulums, each lagging the part above.
+  lore: 'In the cliffside temple\'s lowest room, the last Beastcaller\'s hide hangs from two hooks. It is empty, and still warm. Goku\'s hound bites in and holds it open. When the hide finds someone to wear, it can be hurt.',
   anims: {
     idle: { label: 'Hanging', dur: 4, fn(t, P) {
       P.hookL.r = osc(t, 4, 1.5); P.hookR.r = osc(t, 4, 1.5, 0.2);
