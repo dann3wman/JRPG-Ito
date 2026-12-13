@@ -54,7 +54,7 @@ if(s.flash){const cx=(s.tx-40)*4,cy=(s.ty-48)*4;ctx.save();ctx.globalCompositeOp
 ctx.save();ctx.scale(4,4);ctx.fillStyle=light?'#18151a':'#e4dde3';ctx.font='6px monospace';ctx.textAlign='left';ctx.fillText('KUGAI / NEW ACTION ART',8,12);ctx.fillText('KIRI / REUSED SUPPORT ART',8,21);ctx.fillText('PREVIEW STRIKE / NO HP EVENT',8,30);ctx.textAlign='center';ctx.fillText(s.phase,192,207);ctx.restore();seek.value=Math.round(t);clock.value=`${Math.round(t)} ms`;events.textContent=fired.length?fired.join('\n'):'No cues yet.'}
 function reset(){t=0;playing=true;fired=[];last=performance.now();render()}
 function advance(dt){const old=t;t=clamp(t+dt*speed,0,M.duration_ms);for(const cue of M.cues)if(cue.ms>old&&cue.ms<=t)fired.push(`${cue.ms} ms  ${cue.name}${cue.gameplay===false?' (preview only)':''}`);if(t>=M.duration_ms)playing=false}
-function loop(now){if(playing)advance(Math.min(50,now-last));last=now;render();requestAnimationFrame(loop)}
+function loop(now){if(playing)advance(now-last);last=now;render();requestAnimationFrame(loop)}
 document.querySelector('#replay').onclick=reset;document.querySelector('#pause').onclick=()=>{playing=!playing;document.querySelector('#pause').textContent=playing?'Pause':'Play';last=performance.now()};
 document.querySelector('#speed').onchange=e=>speed=Number(e.target.value);document.querySelector('#bg').onchange=e=>{bg=e.target.value;render()};seek.oninput=e=>{t=Number(e.target.value);playing=false;document.querySelector('#pause').textContent='Play';fired=M.cues.filter(c=>c.ms<=t).map(c=>`${c.ms} ms  ${c.name} (seek, not dispatched)`);render()};
 </script></main></body></html>
