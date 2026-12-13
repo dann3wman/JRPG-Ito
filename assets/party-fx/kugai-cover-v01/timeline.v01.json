@@ -1,0 +1,720 @@
+{
+  "action": "Kugai: Cover",
+  "version": 1,
+  "duration_ms": 3800,
+  "fps": 60,
+  "loop": false,
+  "preview_loop": "manual replay only; rendered GIF loops for review convenience",
+  "gameplay_one_shot": true,
+  "terminal": "ward hidden; preview strike hidden; Kiri idle; Kugai guard-ready at home",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_home_feet": [
+      286,
+      180
+    ],
+    "actor_guard_feet": [
+      232,
+      180
+    ],
+    "target_feet": [
+      326,
+      180
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "actor": {
+      "file": "kugai-cover-actors.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "pivot": [
+        48,
+        86
+      ],
+      "gutter": 0,
+      "margin": 0,
+      "alpha": [
+        0,
+        255
+      ],
+      "palette": [
+        "#C6AFA1",
+        "#AC9284",
+        "#957C70",
+        "#836B62",
+        "#7A6159",
+        "#6A5750",
+        "#7F3336",
+        "#604340",
+        "#564743",
+        "#513B39",
+        "#433735",
+        "#352A2A",
+        "#491E22",
+        "#2E1C1F",
+        "#251A1C",
+        "#1D1718",
+        "#191214",
+        "#170F12",
+        "#120E10",
+        "#100C0E",
+        "#0F0B0D",
+        "#0D0A0C",
+        "#0C080B",
+        "#080608"
+      ]
+    },
+    "ward": {
+      "file": "kugai-cover-ward.v01.png",
+      "size": [
+        512,
+        224
+      ],
+      "cell": [
+        128,
+        112
+      ],
+      "columns": 4,
+      "rows": 2,
+      "pivot": [
+        64,
+        56
+      ],
+      "gutter": 0,
+      "margin": 0,
+      "alpha": [
+        0,
+        255
+      ],
+      "palette": [
+        "#F0E5D7",
+        "#D6BFAE",
+        "#BD9F90",
+        "#9F857C",
+        "#8D645F",
+        "#705555",
+        "#624C4D",
+        "#5B4346",
+        "#752F39",
+        "#55393E",
+        "#48393B",
+        "#472F34",
+        "#39292D",
+        "#2C1D22",
+        "#201519",
+        "#181314"
+      ]
+    },
+    "glow": {
+      "file": "kugai-cover-glow.v01.png",
+      "size": [
+        512,
+        224
+      ],
+      "cell": [
+        128,
+        112
+      ],
+      "columns": 4,
+      "rows": 2,
+      "pivot": [
+        64,
+        56
+      ],
+      "gutter": 0,
+      "margin": 0,
+      "alpha": "continuous"
+    },
+    "supporting_target": {
+      "file": "kiri-support.v01.png",
+      "size": [
+        192,
+        96
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 2,
+      "rows": 1,
+      "pivot": [
+        48,
+        86
+      ],
+      "source": "installed Kiri sheet idle1 and hurt1"
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 350,
+      "beat": "guard ready"
+    },
+    {
+      "frame": 1,
+      "ms": 250,
+      "beat": "notice ally"
+    },
+    {
+      "frame": 2,
+      "ms": 180,
+      "beat": "pivot"
+    },
+    {
+      "frame": 3,
+      "ms": 220,
+      "beat": "cross-step"
+    },
+    {
+      "frame": 4,
+      "ms": 500,
+      "beat": "intercept brace"
+    },
+    {
+      "frame": 5,
+      "ms": 180,
+      "beat": "impact compression"
+    },
+    {
+      "frame": 4,
+      "ms": 400,
+      "beat": "hold line"
+    },
+    {
+      "frame": 6,
+      "ms": 240,
+      "beat": "rebound"
+    },
+    {
+      "frame": 7,
+      "ms": 300,
+      "beat": "recover"
+    },
+    {
+      "frame": 0,
+      "ms": 1180,
+      "beat": "ready hold"
+    }
+  ],
+  "actor_motion": {
+    "x_keys": [
+      [
+        0,
+        286
+      ],
+      [
+        350,
+        286
+      ],
+      [
+        600,
+        276
+      ],
+      [
+        780,
+        256
+      ],
+      [
+        1000,
+        232
+      ],
+      [
+        2080,
+        232
+      ],
+      [
+        2620,
+        286
+      ],
+      [
+        3800,
+        286
+      ]
+    ],
+    "y_keys": [
+      [
+        0,
+        180
+      ],
+      [
+        780,
+        178
+      ],
+      [
+        1000,
+        180
+      ],
+      [
+        3800,
+        180
+      ]
+    ],
+    "interpolation": "smoothstep with integer native positions"
+  },
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 160
+    },
+    {
+      "frame": 1,
+      "ms": 180
+    },
+    {
+      "frame": 2,
+      "ms": 220
+    },
+    {
+      "frame": 3,
+      "ms": 320
+    },
+    {
+      "frame": 4,
+      "ms": 120
+    },
+    {
+      "frame": 5,
+      "ms": 220
+    },
+    {
+      "frame": 6,
+      "ms": 240
+    },
+    {
+      "frame": 7,
+      "ms": 340
+    }
+  ],
+  "effect_start_ms": 620,
+  "effect_hide_ms": 2420,
+  "effect_anchor": {
+    "world": [
+      258,
+      143
+    ],
+    "pivot": [
+      64,
+      56
+    ]
+  },
+  "target_motion": {
+    "x_keys": [
+      [
+        0,
+        326
+      ],
+      [
+        1500,
+        326
+      ],
+      [
+        1570,
+        330
+      ],
+      [
+        1840,
+        326
+      ],
+      [
+        3800,
+        326
+      ]
+    ],
+    "y_keys": [
+      [
+        0,
+        180
+      ],
+      [
+        1500,
+        180
+      ],
+      [
+        1570,
+        178
+      ],
+      [
+        1840,
+        180
+      ],
+      [
+        3800,
+        180
+      ]
+    ],
+    "frame": "hurt1 during 1500..1800 ms, otherwise idle1"
+  },
+  "cues": [
+    {
+      "name": "cover_activate",
+      "ms": 1180
+    },
+    {
+      "name": "preview_strike",
+      "ms": 1500,
+      "gameplay": false
+    },
+    {
+      "name": "ward_clear",
+      "ms": 2420
+    },
+    {
+      "name": "return",
+      "ms": 2620
+    },
+    {
+      "name": "action_complete",
+      "ms": 3800
+    }
+  ],
+  "gameplay_events": [
+    {
+      "name": "cover_activate",
+      "count": 1,
+      "meaning": "target ally takes half damage from next hit"
+    }
+  ],
+  "preview_only_events": [
+    {
+      "name": "preview_strike",
+      "count": 1,
+      "meaning": "visual readability test; no HP or status mutation"
+    }
+  ],
+  "layers": [
+    {
+      "name": "battle background",
+      "authored_resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "scale": 4
+    },
+    {
+      "name": "supporting target",
+      "authored_resolution": [
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "blend": "source-over",
+      "filter": "nearest",
+      "scale": 4
+    },
+    {
+      "name": "ward glow",
+      "authored_resolution": [
+        128,
+        112
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "scale": 4
+    },
+    {
+      "name": "Kugai actor",
+      "authored_resolution": [
+        96,
+        96
+      ],
+      "alpha": "binary",
+      "blend": "source-over",
+      "filter": "nearest",
+      "scale": 4
+    },
+    {
+      "name": "crisp ward",
+      "authored_resolution": [
+        128,
+        112
+      ],
+      "alpha": "binary",
+      "blend": "source-over",
+      "filter": "nearest",
+      "scale": 4
+    }
+  ],
+  "frames": {
+    "actor": [
+      {
+        "id": "KC01",
+        "rect": [
+          0,
+          0,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          10,
+          6,
+          87,
+          86
+        ]
+      },
+      {
+        "id": "KC02",
+        "rect": [
+          96,
+          0,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          10,
+          9,
+          86,
+          86
+        ]
+      },
+      {
+        "id": "KC03",
+        "rect": [
+          192,
+          0,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          10,
+          9,
+          87,
+          86
+        ]
+      },
+      {
+        "id": "KC04",
+        "rect": [
+          288,
+          0,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          6,
+          11,
+          89,
+          86
+        ]
+      },
+      {
+        "id": "KC05",
+        "rect": [
+          0,
+          96,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          11,
+          11,
+          85,
+          86
+        ]
+      },
+      {
+        "id": "KC06",
+        "rect": [
+          96,
+          96,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          10,
+          16,
+          86,
+          86
+        ]
+      },
+      {
+        "id": "KC07",
+        "rect": [
+          192,
+          96,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          10,
+          8,
+          87,
+          86
+        ]
+      },
+      {
+        "id": "KC08",
+        "rect": [
+          288,
+          96,
+          96,
+          96
+        ],
+        "bounds_exclusive": [
+          9,
+          8,
+          87,
+          86
+        ]
+      }
+    ],
+    "ward": [
+      {
+        "id": "KE01",
+        "rect": [
+          0,
+          0,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          42,
+          14,
+          86,
+          104
+        ]
+      },
+      {
+        "id": "KE02",
+        "rect": [
+          128,
+          0,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          37,
+          15,
+          91,
+          104
+        ]
+      },
+      {
+        "id": "KE03",
+        "rect": [
+          256,
+          0,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          24,
+          11,
+          103,
+          104
+        ]
+      },
+      {
+        "id": "KE04",
+        "rect": [
+          384,
+          0,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          23,
+          8,
+          105,
+          104
+        ]
+      },
+      {
+        "id": "KE05",
+        "rect": [
+          0,
+          112,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          13,
+          9,
+          117,
+          104
+        ]
+      },
+      {
+        "id": "KE06",
+        "rect": [
+          128,
+          112,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          19,
+          9,
+          110,
+          104
+        ]
+      },
+      {
+        "id": "KE07",
+        "rect": [
+          256,
+          112,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          17,
+          11,
+          111,
+          104
+        ]
+      },
+      {
+        "id": "KE08",
+        "rect": [
+          384,
+          112,
+          128,
+          112
+        ],
+        "bounds_exclusive": [
+          20,
+          10,
+          108,
+          104
+        ]
+      }
+    ]
+  },
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

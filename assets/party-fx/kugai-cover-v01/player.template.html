@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kugai Cover v01</title>
+<style>
+:root{color-scheme:dark;--paper:#ecebe6;--ink:#151515;--violet:#5c4874}
+*{box-sizing:border-box}body{margin:0;background:#0b1117;color:#ecebe6;font:14px ui-monospace,monospace}
+main{max-width:1580px;margin:auto;padding:14px}.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+button,select,input{font:inherit;background:#20262c;color:#ecebe6;border:1px solid #756d78;padding:7px 10px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d6cee0;outline-offset:2px}
+.stage{overflow:auto;border:2px solid #666;background:#101d26}canvas{display:block;width:1536px;height:864px;image-rendering:pixelated}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.panel{border:1px solid #554f58;padding:10px;background:#151a20}
+.bar{width:min(720px,100%)}small{color:#c8c0c8}.events{min-height:5em;white-space:pre-wrap}
+@media(max-width:900px){.meta{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<h1>Kugai · Cover v01</h1>
+<p>Standalone one-shot battle study. New Kugai interception drawings and new ward art protect reused Kiri support art. The staged strike is visual-only and does not apply gameplay damage.</p>
+<div class="controls">
+  <button id="replay">Replay</button><button id="pause">Pause</button>
+  <label>Speed <select id="speed"><option value="1">Normal</option><option value="0.5">Half</option></select></label>
+  <label>Background <select id="bg"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+  <label class="bar">Seek <input id="seek" type="range" min="0" max="3800" value="0" step="1"></label>
+  <output id="clock">0 ms</output>
+</div>
+<div class="stage"><canvas id="view" width="1536" height="864" aria-label="Kugai Cover battle animation"></canvas></div>
+<div class="meta">
+ <section class="panel"><strong>Preview labels</strong><p>KUGAI: new generated actor art. KIRI: reused installed project art. PREVIEW STRIKE: visual-only response cue.</p><small>Gameplay: Cover applies once at 1180 ms. Seeking never dispatches cues. Replay resets actor, ward, target, and cue history.</small></section>
+ <section class="panel"><strong>Cue history</strong><div class="events" id="events">No cues yet.</div></section>
+</div>
+<script>
+const M=__TIMELINE__;
+const sources={actor:'__ACTOR__',ward:'__WARD__',glow:'__GLOW__',target:'__TARGET__'};
+const images={};let ready=0;
+for(const [key,src] of Object.entries(sources)){const im=new Image;im.onload=()=>{images[key]=im;if(++ready===4){reset();requestAnimationFrame(loop)}};im.src=src}
+const canvas=document.querySelector('#view'),ctx=canvas.getContext('2d'),pixel=document.createElement('canvas'),p=pixel.getContext('2d');pixel.width=384;pixel.height=216;
+const seek=document.querySelector('#seek'),events=document.querySelector('#events'),clock=document.querySelector('#clock');
+let t=0,playing=true,last=0,speed=1,bg='dark',fired=[];
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),ease=u=>{u=clamp(u);return u*u*(3-2*u)};
+function keys(ms,list){for(let i=1;i<list.length;i++)if(ms<list[i][0]){const a=list[i-1],b=list[i];return a[1]+(b[1]-a[1])*ease((ms-a[0])/(b[0]-a[0]))}return list.at(-1)[1]}
+function track(ms,list,start=0){ms-=start;if(ms<0)return-1;for(const item of list){if(ms<item.ms)return item.frame;ms-=item.ms}return-1}
+function sprite(c,img,cell,cols,frame,x,y,pivot){if(frame<0)return;c.drawImage(img,(frame%cols)*cell[0],Math.floor(frame/cols)*cell[1],cell[0],cell[1],Math.round(x-pivot[0]),Math.round(y-pivot[1]),cell[0],cell[1])}
+function state(ms){const pose=Math.max(0,track(ms,M.actor_track)),fx=track(ms,M.effect_track,M.effect_start_ms);return{pose,fx,ax:Math.round(keys(ms,M.actor_motion.x_keys)),ay:Math.round(keys(ms,M.actor_motion.y_keys)),tx:Math.round(keys(ms,M.target_motion.x_keys)),ty:Math.round(keys(ms,M.target_motion.y_keys)),targetFrame:(ms>=1500&&ms<1800)?1:0,flash:(ms>=1500&&ms<1620),phase:ms<350?'PREPARE':ms<620?'NOTICE':ms<1180?'INTERCEPT':ms<1500?'COVER SET':ms<1840?'IMPACT':ms<2420?'RESIDUE':ms<2620?'CLEAR':'RECOVERY'}}
+function render(){const s=state(t),light=bg==='light';p.clearRect(0,0,384,216);p.fillStyle=light?'#c4c2b4':'#101d26';p.fillRect(0,0,384,216);p.fillStyle=light?'#aaa89f':'#14242b';p.fillRect(0,184,384,32);p.fillStyle=light?'#88877f':'#0a141a';p.fillRect(210,180,138,3);p.imageSmoothingEnabled=false;
+sprite(p,images.target,[96,96],2,s.targetFrame,s.tx,s.ty,[48,86]);
+sprite(p,images.actor,[96,96],4,s.pose,s.ax,s.ay,[48,86]);
+if(s.fx>=0)sprite(p,images.ward,[128,112],4,s.fx,258,143,[64,56]);
+ctx.clearRect(0,0,1536,864);ctx.imageSmoothingEnabled=false;ctx.drawImage(pixel,0,0,1536,864);
+if(s.fx>=0){ctx.save();ctx.globalCompositeOperation='screen';ctx.globalAlpha=.72;ctx.imageSmoothingEnabled=true;ctx.drawImage(images.glow,(s.fx%4)*128,Math.floor(s.fx/4)*112,128,112,(258-64)*4,(143-56)*4,512,448);ctx.restore();ctx.imageSmoothingEnabled=false;ctx.drawImage(images.ward,(s.fx%4)*128,Math.floor(s.fx/4)*112,128,112,(258-64)*4,(143-56)*4,512,448)}
+if(s.flash){const cx=(s.tx-40)*4,cy=(s.ty-48)*4;ctx.save();ctx.globalCompositeOperation='screen';ctx.strokeStyle='rgba(236,235,230,.82)';ctx.lineWidth=8;ctx.beginPath();for(const [ex,ey] of [[s.tx-61,s.ty-63],[s.tx-20,s.ty-69],[s.tx-8,s.ty-46],[s.tx-24,s.ty-28],[s.tx-63,s.ty-31]]){ctx.moveTo(cx,cy);ctx.lineTo(ex*4,ey*4)}ctx.stroke();ctx.globalCompositeOperation='source-over';ctx.fillStyle='rgba(123,35,48,.92)';ctx.beginPath();ctx.arc(cx,cy,10,0,Math.PI*2);ctx.fill();ctx.restore()}
+ctx.save();ctx.scale(4,4);ctx.fillStyle=light?'#18151a':'#e4dde3';ctx.font='6px monospace';ctx.textAlign='left';ctx.fillText('KUGAI / NEW ACTION ART',8,12);ctx.fillText('KIRI / REUSED SUPPORT ART',8,21);ctx.fillText('PREVIEW STRIKE / NO HP EVENT',8,30);ctx.textAlign='center';ctx.fillText(s.phase,192,207);ctx.restore();seek.value=Math.round(t);clock.value=`${Math.round(t)} ms`;events.textContent=fired.length?fired.join('\n'):'No cues yet.'}
+function reset(){t=0;playing=true;fired=[];last=performance.now();render()}
+function advance(dt){const old=t;t=clamp(t+dt*speed,0,M.duration_ms);for(const cue of M.cues)if(cue.ms>old&&cue.ms<=t)fired.push(`${cue.ms} ms  ${cue.name}${cue.gameplay===false?' (preview only)':''}`);if(t>=M.duration_ms)playing=false}
+function loop(now){if(playing)advance(Math.min(50,now-last));last=now;render();requestAnimationFrame(loop)}
+document.querySelector('#replay').onclick=reset;document.querySelector('#pause').onclick=()=>{playing=!playing;document.querySelector('#pause').textContent=playing?'Pause':'Play';last=performance.now()};
+document.querySelector('#speed').onchange=e=>speed=Number(e.target.value);document.querySelector('#bg').onchange=e=>{bg=e.target.value;render()};seek.oninput=e=>{t=Number(e.target.value);playing=false;document.querySelector('#pause').textContent='Play';fired=M.cues.filter(c=>c.ms<=t).map(c=>`${c.ms} ms  ${c.name} (seek, not dispatched)`);render()};
+</script></main></body></html>

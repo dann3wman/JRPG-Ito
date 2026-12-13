@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-13 · Kugai Cover · generated source cleanup and contact readability
+- **Reported problem:** direct source slicing retained partial-alpha haze and uneven occupied heights, and the first rendered target contact read as a translucent rectangle rather than a shield impact.
+- **Original generation:** two four-by-two generated source sheets supplied eight Kugai poses and eight ward keys. The source sheets used anti-aliased transparency and differently sized drawings; the first renderer added a rectangular 72-alpha contact wash around the target.
+- **Root cause:** generated sheet art needed import cleanup and common registration. The contact defect was renderer tooling, not missing art.
+- **Solution implemented:** threshold actor alpha at 180 and ward alpha at 90, use one fitted scale per sheet, quantize actors to 24 colours and wards to 16, register actor baseline 86 and ward pivot (64,56), and derive the partial-alpha glow as a separately filtered screen layer. Replace the rectangular wash with a deterministic ivory-and-crimson starburst anchored to the ward contact edge.
+- **ChatGPT revision:** no regeneration was needed after cleanup; the two generated sheets were retained as source evidence.
+- **Rule for next time:** review the contact silhouette in the composed scene, not only the effect cell. Separate smooth light from crisp import art and use one measured registration policy for a generated sheet.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
