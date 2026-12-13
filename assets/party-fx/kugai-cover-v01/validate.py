@@ -146,14 +146,18 @@ results["rendered_animation"] = {"mp4_frames": expected_frames, "mp4_fps": 60,
                                  "gif_frames": gif.n_frames, "gif_duration_ms": gif_total,
                                  "gif_role": "looping 2x review derivative at 15 fps"}
 
+browser_path = P / "browser-validation.v01.json"
+browser_review = json.loads(browser_path.read_text()) if browser_path.exists() else None
 results["visual_review"] = {
     "sampled_stills": [0, 350, 620, 980, 1180, 1500, 1620, 2080, 2420, 2620, 3200, 3799],
     "light_dark_stills_reviewed": True,
-    "continuous_browser_normal": False,
-    "continuous_browser_half_speed": False,
+    "continuous_browser_normal": bool(browser_review and browser_review["normal_dark"]["completed"]),
+    "continuous_browser_half_speed": bool(browser_review and browser_review["half_light"]["completed"]),
+    "pause_seek_replay_controls_checked": bool(browser_review),
     "artistically_approved": False,
     "engine_tested": False,
-    "status": "technical exports complete; published-browser playback pending"}
+    "status": "technical exports and published-browser playback checked; artistic and engine approval pending"
+              if browser_review else "technical exports complete; published-browser playback pending"}
 results["missing_formats"] = []
 results["source_hashes"] = json.loads((P / "source-hashes.v01.json").read_text())
 results["sha256"] = {str(path.relative_to(P)): sha(path) for path in sorted(P.rglob("*"))

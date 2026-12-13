@@ -92,11 +92,12 @@
       3799
     ],
     "light_dark_stills_reviewed": true,
-    "continuous_browser_normal": false,
-    "continuous_browser_half_speed": false,
+    "continuous_browser_normal": true,
+    "continuous_browser_half_speed": true,
+    "pause_seek_replay_controls_checked": true,
     "artistically_approved": false,
     "engine_tested": false,
-    "status": "technical exports complete; published-browser playback pending"
+    "status": "technical exports and published-browser playback checked; artistic and engine approval pending"
   },
   "missing_formats": [],
   "source_hashes": {
@@ -104,7 +105,8 @@
     "source/kugai-cover-ward.generated.png": "c7a231392854dfe12d04e886fef90cf0d2942ece971e69c394a00292a7c782a3"
   },
   "sha256": {
-    "README.md": "686d806e0aa9e3ccf570c392609137023a90f9bb511d652a48ca15f342f1aaf9",
+    "README.md": "b74cadaed51d8010cbf9621f1559dde540697244dd986f1553d39391c9a300bb",
+    "browser-validation.v01.json": "712235f0e9cd9ed3942a34db2ef6df8e0b04a95af8bdddeeaa9b8af776c2a65b",
     "build.py": "6d559b4bb5421257cc1d401a5565513a103a4ffe24ed2cba34f369555643119f",
     "kiri-support.v01.png": "49cff0fddaf25ee81c858008f650fd8050fac2ed4bd7419da54aad8eeddce8a8",
     "kugai-cover-actors.v01.4x.png": "fe72f2d9455b00940218d080b4e83757276e5a016192903384bbbdcc01e33c28",
@@ -134,6 +136,6 @@
     "source/kugai-cover-ward.generated.png": "c7a231392854dfe12d04e886fef90cf0d2942ece971e69c394a00292a7c782a3",
     "source-hashes.v01.json": "9ce4528580a3c16a39acb9741ccb8e893d3b6f40a91b23739c0d2442ad2998f8",
     "timeline.v01.json": "d4c9f00335174893e16c231b9e4736527d75d45e77a595f093f57dc0310a7adf",
-    "validate.py": "604b86155b8312f5d173d96f47f1fa0f82f347c59ce914649ed4416a8842f1a4"
+    "validate.py": "51c38f25cdf705501975056b3f2b3702fa803b44976de08c27c33965cb297099"
   }
 }

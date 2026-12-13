@@ -20,11 +20,11 @@ The actor and crisp ward use binary alpha, nearest filtering, and exact 4× asse
 
 The scene is 384 × 216 native and 1536 × 864 output. Top-left is the origin. Baseline is y=180. Kugai starts at feet `(286,180)`, intercepts at `(232,180)`, and returns home. Kiri is at `(326,180)`. The ward pivot `(64,56)` sits at world `(258,143)`.
 
-Gameplay is one-shot and holds the cleaned terminal state. The HTML preview loops only when Replay is pressed. The GIF loops for convenient review. Replay resets actors, effects, target response, and cue history. Seeking updates imagery and records cues as non-dispatched history; it never applies gameplay events.
+Gameplay and HTML playback are one-shot and hold the cleaned terminal state. The HTML does not auto-loop; Replay starts a new pass and resets actors, effects, target response, and cue history. The GIF alone loops for convenient review. Seeking updates imagery and records cues as non-dispatched history; it never applies gameplay events.
 
 ## Files
 
-`kugai-cover.v01.html` is the self-contained player with Replay, Pause, normal/half speed, seek, and light/dark backgrounds. `kugai-cover.v01.mp4`, `.apng`, and `.gif` are rendered derivatives. `timeline.v01.json` is the import and choreography record. `validation.v01.json` records actual checks. The ORA files hold one editable full-atlas layer per unique drawing. Original generated sources and exact prompts are retained under `source/`.
+`kugai-cover.v01.html` is the self-contained player with Replay, Pause, normal/half speed, seek, and light/dark backgrounds. `kugai-cover.v01.mp4`, `.apng`, and `.gif` are rendered derivatives. `timeline.v01.json` is the import and choreography record. `validation.v01.json` records automated checks, while `browser-validation.v01.json` records the published continuous playback and control review. The ORA files hold one editable full-atlas layer per unique drawing. Original generated sources and exact prompts are retained under `source/`.
 
 ## Rebuild and validate
 
