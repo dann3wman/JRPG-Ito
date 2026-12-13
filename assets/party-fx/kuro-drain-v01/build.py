@@ -56,6 +56,8 @@ for i,im in enumerate(actor):
 sole=actor[0].crop((30,80,66,86))
 for im in actor: im.paste(sole,(30,80))
 actor,pal_actor=palette_map(actor,24)
+# Preserve merged review72: remove detached sleeve speck, not authored hair/FX.
+actor[3].putpixel((35,67),(0,0,0,0))
 
 fx=[]
 for i,src in enumerate(source_cells('drain-folds.generated.png',2)):

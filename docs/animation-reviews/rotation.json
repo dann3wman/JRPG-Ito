@@ -104,7 +104,7 @@
       "reviewed_at_utc": "2026-11-06T04:45:26.892342+00:00",
       "character": "Natsu",
       "source_library_file_id": "libfile_e687144b34488191bac515e07c4176f7",
-      "source_name": "Natsu’s Haloed Healer Sprite Sheet.png",
+      "source_name": "Natsu\u2019s Haloed Healer Sprite Sheet.png",
       "source_version": "Exact source SHA256 retained; numeric source revision unavailable",
       "source_sha256": "2bffcf6cd43b1fe6baa7b8700c9b9d1479a24efd0a935e83c609e6992f363d8c",
       "selection_reason": "Unreviewed full 54-pose sheet distinct from earlier Cure prototype; prior character Kiri. Other resolved candidates mixed-character or enemy rig sheets.",
@@ -4738,7 +4738,7 @@
         "output_opaque_colors": 5994
       },
       "repository_checks": "tools/check.sh passed; existing2 drift warnings and unrelated creature art advisories.",
-      "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12–15.5s; not live playback or measured rhythm.",
+      "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12\u201315.5s; not live playback or measured rhythm.",
       "remaining_issues": [
         "Live before/after playback unavailable: cloud player ERR_CONNECTION_REFUSED, failed-page observation denied by URL policy.",
         "5994-colour source shading and head/hair/hand/boot volume drift remain; no professional-animation pass.",
@@ -4897,6 +4897,138 @@
       "publication_status": "Draft required. Final commit SHA and PR URL recorded in persistent Library rotation after publication.",
       "persistent_rotation_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
       "next_selection": "Rotate to next eligible character; do not repeat this boot-pixel repair or count this partial review as a pass."
+    },
+    {
+      "review_id": "2026-12-13-kuro-drain",
+      "review_date_local": "2026-12-13",
+      "character": "Kuro",
+      "action": "Drain",
+      "status": "partial_correction_canonical_delivery_not_artistically_approved",
+      "source": {
+        "repository": "dann3wman/JRPG-Ito",
+        "commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "path": "assets/party-fx/kuro-drain-v01/kuro-draincast.v01.png",
+        "sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+        "prior_review_pr": 72,
+        "prior_review_merge_commit": "7b68e5e457ff3101de36cbf448a0a697ee20e89a"
+      },
+      "selection": "Kuro and Miren tied least-recently-reviewed named characters on December1. Miren Quick Hit PR99 remains open. Kuro Drain chosen for confirmed delivery defect: merged review72 corrected only the versioned actor, leaving canonical builder/player on old raster. No open Kuro review found among18 open PRs89..106; December12 Sayo Haste104 preserved. This is integration of merged work, not a duplicate cleanup.",
+      "reconciliation": {
+        "library_rotation_version": 40,
+        "library_entries_before": 40,
+        "repository_entries_before": 34,
+        "corrected_library_native_sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+        "corrected_library_native_file_id": "libfile_fde3_f-d3a4a40e0c84819186569cd03c9ea331_5857d73f1cec8191b4bdff001e4a3037",
+        "result": "Freshly materialized Library v02 PNG is byte-identical to merged repository v02 PNG and rebuilt canonical PNG. Original canonical PNG differed by one pixel. Both independent histories retained; no pending correction overwritten."
+      },
+      "geometry": {
+        "sheet": [
+          384,
+          288
+        ],
+        "cell": [
+          96,
+          96
+        ],
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major KR01..KR12",
+        "gutter": 0,
+        "pivot": [
+          48,
+          86
+        ],
+        "boot_row": 85,
+        "safe_inset": 8
+      },
+      "sequences": [
+        "Drain: ready, inhale, raise elbow, open palm, extend half, extend full, draw inward, pull, receive, close palm, lower, settle, ready"
+      ],
+      "timing": {
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          0
+        ],
+        "exposures_ms": [
+          300,
+          200,
+          200,
+          250,
+          150,
+          200,
+          200,
+          800,
+          300,
+          250,
+          250,
+          300,
+          1200
+        ],
+        "duration_ms": 4600,
+        "loop": false,
+        "assumptions": [],
+        "slow_multiplier": 2,
+        "review_gif_loop_only": true
+      },
+      "defects": [
+        "KR04 detached sleeve pixel remained in canonical package after merged review72.",
+        "Head/hand contour and robe highlight variation across generated keys remains an artistic continuity concern."
+      ],
+      "changes": [
+        "Applied existing one-pixel fix at atlas(323,67), cell(35,67) in canonical builder; no new pose redraw.",
+        "Regenerated canonical PNG, layered ORA, exact4x and labeled review sheets, embedded HTML, APNG, GIF and MP4.",
+        "Preserved all11 unaffected cells, palette, pivots, timing, layout, effects and import names. Versioned v02 retained."
+      ],
+      "inspection": {
+        "static": "All12 poses and sleeve before/after crop inspected. Planted feet remain fixed; anticipation raises elbow, palm extends then pulls toward chest. Hair follows extension and remains intentional. KR08 800ms pull and terminal1200ms ready are authored holds. No physical weapon/contact is specified. Target extraction1600ms and healing2700ms remain unchanged. Full-scene12 sampled states inspected after rebuild; effect overlap near receiving hand remains a readability consideration.",
+        "playback": "Before/after actor GIFs at1x and0.5x sampled live in browser. Corrected ready/open-palm states and original ready/extended arm states observed. These are actual playback samples, not continuous observation of every transition. Existing preview pixels/exposures reconstructed exactly from reopened final canonical PNG.",
+        "reference": "Existing contact-sheet samples from20150123_0qY82e8qugk.mp4 inspected for stationary preparation, held keys and recipient clarity. No timing copied; continuous reference playback not performed."
+      },
+      "validation": {
+        "canonical_source_sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+        "canonical_corrected_sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+        "merged_v02_byte_identical": true,
+        "changed_pixels": 1,
+        "changed_frame": "KR04",
+        "coordinate": [
+          323,
+          67
+        ],
+        "other_11_cells_unchanged": true,
+        "timeline_byte_equivalent_json": true,
+        "html_embedded_png_exact": true,
+        "existing_before_after_previews_reconstructed_exactly": true,
+        "normal_ms": 4600,
+        "slow_ms": 9200,
+        "artistic_approval": false,
+        "engine_tested": false
+      },
+      "repository_checks": "tools/check.sh passed,0 errors,2 pre-existing Quick Song/Delay drift warnings plus unrelated creature attachment advisories. Canonical runtime tests and461 render states passed. APNG276 expanded slots exact to renderer,4600ms; GIF4600ms; MP4 decoded276frames60fps4.6sec; ORA, palette, binary alpha, bounds and nearest4x pass.",
+      "remaining_issues": [
+        "Full continuous artistic motion review and live HTML controls remain unverified.",
+        "Head/hand/robe volume continuity and receiving-effect overlap need further artistic review; no full professional-animation approval claimed.",
+        "Standalone package not tested in battle engine; original placeholder target remains."
+      ],
+      "branch": "animation-review/2026-12-13-kuro-drain",
+      "commit_sha": null,
+      "pr_url": null,
+      "library_outputs": {
+        "kuro-drain-reviewed-2026-12-13.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-e22569e483d08191a8862c72361d7390_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-drain-reviewed-2026-12-13.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-508178eee7dc8191879bdf7087ea4652_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-drain-reviewed-2026-12-13.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-fa3d472dd0cc8191aaacd63f8b69c633_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-drain-reviewed-2026-12-13.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-27e636ba98f8819191f1943684fa6ef4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      }
     }
   ]
 }

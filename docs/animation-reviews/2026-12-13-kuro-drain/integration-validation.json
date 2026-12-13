@@ -1,0 +1,19 @@
+{
+  "canonical_source_sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+  "canonical_corrected_sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+  "merged_v02_byte_identical": true,
+  "changed_pixels": 1,
+  "changed_frame": "KR04",
+  "coordinate": [
+    323,
+    67
+  ],
+  "other_11_cells_unchanged": true,
+  "timeline_byte_equivalent_json": true,
+  "html_embedded_png_exact": true,
+  "existing_before_after_previews_reconstructed_exactly": true,
+  "normal_ms": 4600,
+  "slow_ms": 9200,
+  "artistic_approval": false,
+  "engine_tested": false
+}
