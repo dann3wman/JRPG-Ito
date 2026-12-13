@@ -105,6 +105,7 @@ for path in [P / "kugai-cover-actors.v01.png", P / "kugai-cover-ward.v01.png",
 assert 'Seeking never dispatches cues' in html and 'No cues yet.' in html
 assert 'const M={"action":"Kugai: Cover"' in html
 assert 'advance(now-last)' in html and 'Math.min(50,now-last)' not in html
+assert "if(t>=M.duration_ms){playing=false;document.querySelector('#pause').textContent='Play'}" in html
 results["player"] = {"self_contained": True, "embedded_assets_exact": True,
                      "replay_resets": True, "pause": True, "normal_half_speed": True,
                      "light_dark_backgrounds": True, "seek_does_not_dispatch_gameplay": True,
