@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-13. Generation29, revision60. [Tracker](refinement-queue.json).
+Updated 2026-12-13. Generation29, revision61. [Tracker](refinement-queue.json).
 
 B030 restores the Last Beastcaller's Pelt temple setting, still-warm hide and hound connection. Delivered for review. **Actionable pending:0. Blocked:6.** Next: editorial/browser layout review and fresh audit before further implementation.
 
-[Review](reviews/2026-12-13-pelt-lore.md) · [Inventory](reviews/2026-12-13-inventory.json) · [Checks](reviews/2026-12-13-checks.txt). PR: PENDING_PR. Commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-13-pelt-lore.md) · [Inventory](reviews/2026-12-13-inventory.json) · [Checks](reviews/2026-12-13-checks.txt). PR: https://github.com/dann3wman/JRPG-Ito/pull/109. Commit: `69e159d4b14cf231c08d0b40fa44b6309d664105`.
 
 Latest queue metadata from PR10628/59; all29 previous records preserved. Independent unmerged source edits remain in their PRs. Historical labels are not new merge/acceptance claims.
 
