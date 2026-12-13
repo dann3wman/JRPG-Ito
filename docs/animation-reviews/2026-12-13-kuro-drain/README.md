@@ -23,3 +23,5 @@ Original and corrected GIF playback was sampled live at1x and0.5x. Every preview
 Canonical runtime checks and461 render states passed. Lossless APNG matches all276 render slots;GIF andMP4 preserve4600ms. Binary alpha,24-colour actor palette,8px padding, unchanged pivots and boot registration, ORA recomposition and exact nearest4x all pass. tools/check.sh passed with existing Quick Song/Delay warnings and unrelated attachment advisories retained.
 
 Rebuild using canonical README commands, then run `python docs/animation-reviews/2026-12-13-kuro-drain/check-integration.py`. This checks the one-pixel diff, versioned sheet parity, unchanged metadata, HTML embedding and both preview speeds. The original is recoverable from the base commit; v02 remains the versioned corrected source.
+
+Published as [draft PR107](https://github.com/dann3wman/JRPG-Ito/pull/107) on branch `animation-review/2026-12-13-kuro-drain`. Artifact commit `c7396fc27bba8314545dae0c6231b84b78d84271`. Regenerated full-scene GIF was sampled live after publication: ready, palm preparation and receiving bloom observed. Continuous review remains incomplete.

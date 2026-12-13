@@ -93,7 +93,8 @@
   "inspection": {
     "static": "All12 poses and sleeve before/after crop inspected. Planted feet remain fixed; anticipation raises elbow, palm extends then pulls toward chest. Hair follows extension and remains intentional. KR08 800ms pull and terminal1200ms ready are authored holds. No physical weapon/contact is specified. Target extraction1600ms and healing2700ms remain unchanged. Full-scene12 sampled states inspected after rebuild; effect overlap near receiving hand remains a readability consideration.",
     "playback": "Before/after actor GIFs at1x and0.5x sampled live in browser. Corrected ready/open-palm states and original ready/extended arm states observed. These are actual playback samples, not continuous observation of every transition. Existing preview pixels/exposures reconstructed exactly from reopened final canonical PNG.",
-    "reference": "Existing contact-sheet samples from20150123_0qY82e8qugk.mp4 inspected for stationary preparation, held keys and recipient clarity. No timing copied; continuous reference playback not performed."
+    "reference": "Existing contact-sheet samples from20150123_0qY82e8qugk.mp4 inspected for stationary preparation, held keys and recipient clarity. No timing copied; continuous reference playback not performed.",
+    "published_scene_playback": "Regenerated full-scene GIF at artifact commit opened and sampled live: ready, palm preparation and receiving bloom observed. Continuous viewing remains incomplete."
   },
   "validation": {
     "canonical_source_sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
@@ -121,12 +122,23 @@
     "Standalone package not tested in battle engine; original placeholder target remains."
   ],
   "branch": "animation-review/2026-12-13-kuro-drain",
-  "commit_sha": null,
-  "pr_url": null,
+  "commit_sha": "c7396fc27bba8314545dae0c6231b84b78d84271",
+  "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/107",
   "library_outputs": {
     "kuro-drain-reviewed-2026-12-13.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-e22569e483d08191a8862c72361d7390_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
     "kuro-drain-reviewed-2026-12-13.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-508178eee7dc8191879bdf7087ea4652_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
     "kuro-drain-reviewed-2026-12-13.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-fa3d472dd0cc8191aaacd63f8b69c633_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
-    "kuro-drain-reviewed-2026-12-13.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-27e636ba98f8819191f1943684fa6ef4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
-  }
+    "kuro-drain-reviewed-2026-12-13.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-27e636ba98f8819191f1943684fa6ef4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "native_png": "https://chatgpt.com/library?file_id=libfile_fde3_f-d3a4a40e0c84819186569cd03c9ea331_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "native_ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-56308b6a19608191b15b7702a83755aa_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "nearest_4x": "https://chatgpt.com/library?file_id=libfile_fde3_f-6657e61736208191915b6de4207e53ea_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timing": "https://chatgpt.com/library?file_id=libfile_fde3_f-abace74b5a2c8191a51864f5dffb141f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "before_normal": "https://chatgpt.com/library?file_id=libfile_fde3_f-23097d3472b881919a6030e51667146a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "after_normal": "https://chatgpt.com/library?file_id=libfile_fde3_f-52aec73db4808191b0f3f0a741636908_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "before_slow": "https://chatgpt.com/library?file_id=libfile_fde3_f-d99b540f17088191ac5b771472638d0c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "after_slow": "https://chatgpt.com/library?file_id=libfile_fde3_f-87f7c5c2f96481919dfbb3ac71f31363_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "review_report": "https://chatgpt.com/library?file_id=libfile_fde3_f-770483e98d70819194c9fe53630cce05_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "pr_number": 107,
+  "pr_draft": true
 }
