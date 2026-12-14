@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-14 · Hisui · Double Cut afterimage layer
+- **Reported problem:** the first render validation found partial alpha in the native pixel layer at 540 ms.
+- **Original generation:** runtime dash afterimages were drawn into the 384x216 actor/effect canvas at alpha 0.18, 0.30, and 0.16.
+- **Root cause:** draw order and layer ownership. Fractional-opacity ghosts belong to the separately authored smooth trail layer, not the binary-alpha import layer.
+- **Solution implemented:** remove all translucent ghost draws from the pixel canvas and redraw the identical actor frames and offsets on the 768x432 smooth-light canvas. Actor/effect atlas pixels, poses, timing, contacts, and motion keys are unchanged.
+- **ChatGPT revision:** none. The generated raster source was suitable after deterministic cleanup; this defect was runtime compositing.
+- **Rule for next time:** validate composited native alpha before encoding. Any fractional trail or ghost must be assigned to an explicitly smooth/light layer, leaving the crisp import layer binary.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.

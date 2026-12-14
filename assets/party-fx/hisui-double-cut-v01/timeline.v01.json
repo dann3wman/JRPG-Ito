@@ -1,0 +1,723 @@
+{
+  "action": "Hisui: Double Cut",
+  "version": 1,
+  "duration_ms": 4200,
+  "fps": 60,
+  "loop": false,
+  "terminal": "effects hidden; Hisui ready at home; target recovered",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      280,
+      180
+    ],
+    "target_feet": [
+      104,
+      180
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "hisui-double-cut-actor": {
+      "file": "hisui-double-cut-actor.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#F2D8C8",
+        "#D0A89B",
+        "#A57872",
+        "#B85457",
+        "#995251",
+        "#6A5252",
+        "#9C3D41",
+        "#883539",
+        "#6A3537",
+        "#4F3D40",
+        "#483538",
+        "#3E2E30",
+        "#64262A",
+        "#4A2225",
+        "#36272A",
+        "#361F21",
+        "#2D2225",
+        "#2A1E21",
+        "#291B1D",
+        "#251B1D",
+        "#23191C",
+        "#22181A",
+        "#201719",
+        "#1D1316"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "DC01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            18,
+            9,
+            78,
+            87
+          ]
+        },
+        {
+          "id": "DC02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            18,
+            9,
+            78,
+            87
+          ]
+        },
+        {
+          "id": "DC03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            13,
+            9,
+            83,
+            87
+          ]
+        },
+        {
+          "id": "DC04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            9,
+            26,
+            88,
+            87
+          ]
+        },
+        {
+          "id": "DC05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            18,
+            9,
+            78,
+            87
+          ]
+        },
+        {
+          "id": "DC06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            14,
+            9,
+            81,
+            87
+          ]
+        },
+        {
+          "id": "DC07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            8,
+            10,
+            88,
+            87
+          ]
+        },
+        {
+          "id": "DC08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            87
+          ],
+          "bounds_exclusive": [
+            17,
+            9,
+            79,
+            87
+          ]
+        }
+      ]
+    },
+    "double-cut-cross": {
+      "file": "double-cut-cross.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#F9F1DC",
+        "#F4E5CC",
+        "#ECD6BE",
+        "#B28B82",
+        "#94293B",
+        "#8F1C33",
+        "#592A35",
+        "#621B2D",
+        "#7A172D",
+        "#771329",
+        "#69162A",
+        "#681226",
+        "#5A1427",
+        "#580F22",
+        "#451121",
+        "#1D1019"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "CX01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            10,
+            8,
+            117,
+            120
+          ]
+        },
+        {
+          "id": "CX02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            10,
+            8,
+            117,
+            120
+          ]
+        },
+        {
+          "id": "CX03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            10,
+            8,
+            119,
+            120
+          ]
+        },
+        {
+          "id": "CX04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            8,
+            9,
+            120,
+            119
+          ]
+        },
+        {
+          "id": "CX05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            8,
+            9,
+            120,
+            119
+          ]
+        },
+        {
+          "id": "CX06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            8,
+            12,
+            120,
+            117
+          ]
+        },
+        {
+          "id": "CX07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            8,
+            12,
+            120,
+            117
+          ]
+        },
+        {
+          "id": "CX08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            10,
+            8,
+            119,
+            120
+          ]
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 240
+    },
+    {
+      "frame": 2,
+      "ms": 200
+    },
+    {
+      "frame": 3,
+      "ms": 220
+    },
+    {
+      "frame": 4,
+      "ms": 280
+    },
+    {
+      "frame": 5,
+      "ms": 200
+    },
+    {
+      "frame": 6,
+      "ms": 260
+    },
+    {
+      "frame": 7,
+      "ms": 360
+    },
+    {
+      "frame": 0,
+      "ms": 2140
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 70
+    },
+    {
+      "frame": 1,
+      "ms": 90
+    },
+    {
+      "frame": 2,
+      "ms": 140
+    },
+    {
+      "frame": 3,
+      "ms": 380
+    },
+    {
+      "frame": 4,
+      "ms": 70
+    },
+    {
+      "frame": 5,
+      "ms": 90
+    },
+    {
+      "frame": 6,
+      "ms": 180
+    },
+    {
+      "frame": 7,
+      "ms": 300
+    }
+  ],
+  "effect_start_ms": 700,
+  "effect_hide_ms": 2020,
+  "cues": [
+    {
+      "name": "contact_1",
+      "ms": 860
+    },
+    {
+      "name": "damage_1",
+      "ms": 860
+    },
+    {
+      "name": "contact_2",
+      "ms": 1540
+    },
+    {
+      "name": "damage_2",
+      "ms": 1540
+    },
+    {
+      "name": "effect_clear",
+      "ms": 2020
+    },
+    {
+      "name": "recovery_complete",
+      "ms": 2800
+    },
+    {
+      "name": "action_complete",
+      "ms": 4200
+    }
+  ],
+  "gameplay_events": "Two damage cues only. No balance, HP, status, Stress, or turn-delay mutation.",
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        280
+      ],
+      [
+        300,
+        280
+      ],
+      [
+        540,
+        270
+      ],
+      [
+        740,
+        166
+      ],
+      [
+        960,
+        160
+      ],
+      [
+        1240,
+        174
+      ],
+      [
+        1440,
+        162
+      ],
+      [
+        1700,
+        158
+      ],
+      [
+        2060,
+        180
+      ],
+      [
+        2800,
+        280
+      ],
+      [
+        4200,
+        280
+      ]
+    ],
+    "target_x_keys": [
+      [
+        0,
+        104
+      ],
+      [
+        860,
+        104
+      ],
+      [
+        960,
+        94
+      ],
+      [
+        1180,
+        104
+      ],
+      [
+        1540,
+        104
+      ],
+      [
+        1650,
+        92
+      ],
+      [
+        1920,
+        104
+      ],
+      [
+        4200,
+        104
+      ]
+    ],
+    "interpolation": "smoothstep, rounded native pixels",
+    "target_top": 123,
+    "effect_pivot_offset_from_target": [
+      12,
+      -41
+    ],
+    "actor_motion": "authored key poses plus deterministic translation"
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear trail light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "target, actor, crossing cut",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "contact glow",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

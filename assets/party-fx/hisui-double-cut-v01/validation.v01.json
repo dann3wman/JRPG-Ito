@@ -1,0 +1,108 @@
+{
+  "hisui-double-cut-actor": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "double-cut-cross": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 138,
+    "expanded_render_slots": 252,
+    "duration_ms": 4199.999999999997,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 138,
+    "duration_ms": 4200,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 252,
+    "fps": 60,
+    "duration_ms": 4200
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 4200,
+    "integer_states": 4201,
+    "event_count": 7,
+    "damage_count": 2,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "rendered_layers": {
+    "samples": 421,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "normal_speed": false,
+    "half_speed": false,
+    "light_background": false,
+    "dark_background": false,
+    "live_controls": false,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built, exported, and technically checked; live visual review pending; not artistically approved or engine tested",
+  "missing_formats": [],
+  "sha256": {
+    "build.py": "0571e89436af33e757697fb5082eeb924b5613f7c92cb6adb27ab7430ca45f0b",
+    "check-render.cjs": "b69d5198443acac5bd6fae6279aa6362ba8a0a0b33c0407a8dcd639d7063bd2c",
+    "double-cut-cross.v01.4x.png": "ec0527293afd99ec3b4dd6e8c49830084725fc84d41aec0341a338d77f202271",
+    "double-cut-cross.v01.ora": "09967024793e2b25c66586f5eea6797cce42aaa7947bae629faa8843dba30e09",
+    "double-cut-cross.v01.png": "c82ba919640933f106bc705c630bb25b8d837d0b90e7d44860e0c9094b41cba4",
+    "encode.py": "af8092b7c902ab2d417bd9ce5837833dbcc757cd2fe43ad773d3f6b2c728ea0a",
+    "export.cjs": "ef1dbfc0eb63fa254bad10b36c1941057b0fa608e4228a06018e3a85a49225b0",
+    "hisui-double-cut-actor.v01.4x.png": "5cd85704e7232bef63813dea9d2b49703bb70af8db87a88db78642dd75d3144d",
+    "hisui-double-cut-actor.v01.ora": "54b16507116b0ff5c43e3d068eb20b53ff810babfa8664df1a0966f0a61992c0",
+    "hisui-double-cut-actor.v01.png": "23b54f10d9813a61506a6dc272a1dc1b882a63b94a76235b55639aebbf00d3f0",
+    "hisui-double-cut.v01.apng": "53e062de32625dc3b4170d8e45286d1131ec177cfb887ef039b4feecc1ec7289",
+    "hisui-double-cut.v01.gif": "4dc3966a1f2c82222c001a0d95e6398a119c77b0e0b8fe2c23d1c62278ef157d",
+    "hisui-double-cut.v01.html": "e1b8cb9ef429c0225959615d861349096f1ada2ef28e3c5b57e6e4f360f3a839",
+    "hisui-double-cut.v01.mp4": "4e80af4c19fffb451d799d3a7917410e020d0ec3abaae3f9f85c185c79d94adb",
+    "player.template.html": "9f695c7f9177a381a87c33985318105554de5026513de414d9f98fa5a8f8cb8d",
+    "render-validation.json": "83ba3e0723ba5f462bf77895f88023aab17871cf281d9bd9aec942792398e1d4",
+    "render.js": "b30a757880589c89ae916122cd028b1057bc59f42af96b1b6c36ef663dd21442",
+    "review.v01.4x.png": "cb48ad0c7a3f9d06117678eb32d1657185046abb9ce2b844724ed0ecf0dce125",
+    "review.v01.png": "639980d0bc6952a3aea95081a9dd533472e1d2d426d26c0e32c91f120254fceb",
+    "runtime-validation.json": "5bc174795eafef32d29156f08e25e654be3cc24a76cbc169415ea81539680f42",
+    "scene.dark.v01.png": "eb9dc845debf461d767e1078b63d95f57364c59c0d6c8f961009c0db4383bd88",
+    "scene.light.v01.png": "066171e3d9931d341b6657ece6ce82c7f179a7ba72dc08eb3e3981a7586fee1d",
+    "scene.pixel-4x.v01.png": "1b22ded5f2c704dd3b78f08932aea3c879bd3ef31bb840a3dbfad247332d31cc",
+    "scene.pixel-native.v01.png": "01934e2b656e5d89ed36d708e3b03f5e9a6db9fb63dde58306c246bc975fe167",
+    "source/double-cut-cross.generated.png": "517cdcdbae91ff8ec5bfd398bbc0c9366b05ac4c395b86cd3363c13db9f780bb",
+    "source/hisui-double-cut-actor.generated.png": "6ddc199d3b5cab803f39a10cbcdf1dec8e797c355ee49505df225a38a7416375",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "30ea610b3011708a16832d4e9d5a4523fe7a9552c4bedf4313de7294b485c503",
+    "timeline.v01.json": "fe90625ec6a606118a79183876c9c9c212860ff3d48cd5082bdf9fcaa5ab9856",
+    "validate.py": "1c3f6b3b496dd711c1abcf040cc572ed017d7f9872a794c6a0f6c483fbe9fb5a"
+  }
+}

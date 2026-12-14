@@ -107,3 +107,4 @@ Distilled from the corrections log. Check every new generation against these.
 - Keep the viewer and embedded battle sampling block identical; the animation checker enforces code and sampled pose/FX parity. Preserve the single-file battle prototype (2026-10-25 correction).
 - Inspect off-parent attachment warnings against the assembled reference and extreme poses. A bounding-box warning is not proof of a visible joint gap; never move fitted parts solely to silence it (2026-10-25 correction).
 - During held weapon contact, sample both the weapon tip and wound against target recoil; preserve the release position when detaching (2026-11-12 Miren contact correction).
+- Keep fractional-opacity afterimages on an explicitly smooth/light layer; validate the composited native pixel layer remains binary before encoding (2026-12-14 Hisui Double Cut correction).
