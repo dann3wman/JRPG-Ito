@@ -24,7 +24,7 @@ Exactly one new action is in scope: preparation, forward burst, two opposite bla
 
 ## Timing and behavior
 
-The action lasts 4200 ms and is one-shot. Actor exposures total 4200 ms. The effect starts at 700 ms and hides at 2020 ms. Contacts and damage cues occur at 860 and 1540 ms. Hisui returns home by 2800 ms and holds ready through completion. Replay resets all state and cue history. Seeking changes visual state and disarms passed cues without dispatching gameplay events.
+The action lasts 3600 ms and is one-shot. Actor exposures total 3600 ms. The effect starts at 700 ms and hides at 2020 ms. Contacts and damage cues occur at 860 and 1540 ms. Hisui returns home by 2800 ms and holds ready for 800 ms. Replay resets all state and cue history. Seeking changes visual state and disarms passed cues without dispatching gameplay events.
 
 The complete copy-ready actor and effect prompts are preserved in `source/generation-prompts.txt`. The actual generated rasters, deterministic build, renderer, editable ORA files, atlases, controlled player, MP4/APNG/GIF, review sheet, timeline, and validation report are in the package.
 

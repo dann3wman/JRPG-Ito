@@ -26,20 +26,20 @@ for frame in ImageSequence.Iterator(apng):
     duration=frame.info['duration'];total+=duration;count=round(duration*60/1000);assert abs(count*1000/60-duration)<.001
     arr=np.array(frame.convert('RGBA'))
     for _ in range(count):assert np.array_equal(arr,np.array(Image.open(F/f'{render_index:04d}.png').convert('RGBA')));render_index+=1
-assert render_index==252 and abs(total-4200)<.001
-assert np.array_equal(np.array(Image.open(F/'0000.png')),np.array(Image.open(F/'0251.png')))
-gif=Image.open(P/'hisui-double-cut.v01.gif');gif_ms=sum(frame.info['duration'] for frame in ImageSequence.Iterator(gif));assert gif_ms==4200
+assert render_index==216 and abs(total-3600)<.001
+assert np.array_equal(np.array(Image.open(F/'0000.png')),np.array(Image.open(F/'0215.png')))
+gif=Image.open(P/'hisui-double-cut.v01.gif');gif_ms=sum(frame.info['duration'] for frame in ImageSequence.Iterator(gif));assert gif_ms==3600
 video=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json',str(P/'hisui-double-cut.v01.mp4')]))['streams'][0]
-assert video['nb_frames']=='252' and video['r_frame_rate']=='60/1' and abs(float(video['duration'])-4.2)<.001
+assert video['nb_frames']=='216' and video['r_frame_rate']=='60/1' and abs(float(video['duration'])-3.6)<.001
 subprocess.run(['ffmpeg','-v','error','-i',str(P/'hisui-double-cut.v01.mp4'),'-f','null','-'],check=True)
 m['status']['technically_checked']=True;(P/'timeline.v01.json').write_text(json.dumps(m,indent=2)+'\n')
 html=P/'hisui-double-cut.v01.html';html.write_text(html.read_text().replace('"technically_checked":false','"technically_checked":true').replace('"exported":false','"exported":true'))
 runtime=json.loads((P/'runtime-validation.json').read_text());rendered=json.loads((P/'render-validation.json').read_text())
 results.update({
   'review_and_scene_exact_4x':True,
-  'apng':{'decoded_frames':apng.n_frames,'expanded_render_slots':252,'duration_ms':total,'all_rgba_matches_renderer':True,'num_plays':apng.info.get('loop')},
+  'apng':{'decoded_frames':apng.n_frames,'expanded_render_slots':216,'duration_ms':total,'all_rgba_matches_renderer':True,'num_plays':apng.info.get('loop')},
   'gif':{'decoded_frames':gif.n_frames,'duration_ms':gif_ms,'role':'quantised 2x viewing derivative; not palette authority'},
-  'mp4':{'decoded_frames':252,'fps':60,'duration_ms':4200},
+  'mp4':{'decoded_frames':216,'fps':60,'duration_ms':3600},
   'terminal_matches_initial_pixels':True,'runtime':runtime,'rendered_layers':rendered,
   'visual_review':{'complete_continuous_review':False,'normal_speed':False,'half_speed':False,'light_background':False,'dark_background':False,'live_controls':False,'ora_reopened_programmatically':True,'artistically_approved':False,'engine_tested':False},
   'status':'built, exported, and technically checked; live visual review pending; not artistically approved or engine tested','missing_formats':[]})

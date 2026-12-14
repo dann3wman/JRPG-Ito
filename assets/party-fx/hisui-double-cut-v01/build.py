@@ -101,10 +101,10 @@ for cells, size, oy, prefix in [(actor, 96, 24, "DC"), (fx, 128, 256, "CX")]:
 review.save(P / "review.v01.png")
 review.resize((2208, 2208), NN).save(P / "review.v01.4x.png")
 
-actor_track = [(0,300),(1,240),(2,200),(3,220),(4,280),(5,200),(6,260),(7,360),(0,2140)]
+actor_track = [(0,300),(1,240),(2,200),(3,220),(4,280),(5,200),(6,260),(7,360),(0,1540)]
 effect_ms = [70,90,140,380,70,90,180,300]
 meta = {
-    "action": "Hisui: Double Cut", "version": 1, "duration_ms": 4200, "fps": 60,
+    "action": "Hisui: Double Cut", "version": 1, "duration_ms": 3600, "fps": 60,
     "loop": False, "terminal": "effects hidden; Hisui ready at home; target recovered",
     "scene": {"native": [384,216], "output": [1536,864], "origin": "top-left", "baseline": 180,
               "safe_bounds_inclusive": [8,8,375,207], "actor_feet": [280,180], "target_feet": [104,180], "facing": "left"},
@@ -116,12 +116,12 @@ meta = {
         {"name":"contact_1","ms":860},{"name":"damage_1","ms":860},
         {"name":"contact_2","ms":1540},{"name":"damage_2","ms":1540},
         {"name":"effect_clear","ms":2020},{"name":"recovery_complete","ms":2800},
-        {"name":"action_complete","ms":4200}
+        {"name":"action_complete","ms":3600}
     ],
     "gameplay_events": "Two damage cues only. No balance, HP, status, Stress, or turn-delay mutation.",
     "motion": {
-        "actor_x_keys": [[0,280],[300,280],[540,270],[740,166],[960,160],[1240,174],[1440,162],[1700,158],[2060,180],[2800,280],[4200,280]],
-        "target_x_keys": [[0,104],[860,104],[960,94],[1180,104],[1540,104],[1650,92],[1920,104],[4200,104]],
+        "actor_x_keys": [[0,280],[300,280],[540,270],[740,166],[960,160],[1240,174],[1440,162],[1700,158],[2060,180],[2800,280],[3600,280]],
+        "target_x_keys": [[0,104],[860,104],[960,94],[1180,104],[1540,104],[1650,92],[1920,104],[3600,104]],
         "interpolation": "smoothstep, rounded native pixels", "target_top": 123,
         "effect_pivot_offset_from_target": [12,-41], "actor_motion": "authored key poses plus deterministic translation"
     },

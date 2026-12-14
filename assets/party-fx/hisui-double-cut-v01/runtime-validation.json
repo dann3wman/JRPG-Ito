@@ -1,6 +1,6 @@
 {
-  "duration_ms": 4200,
-  "integer_states": 4201,
+  "duration_ms": 3600,
+  "integer_states": 3601,
   "event_count": 7,
   "damage_count": 2,
   "replay_reset": true,

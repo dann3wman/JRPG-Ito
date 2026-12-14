@@ -1,6 +1,6 @@
 # Hisui: Double Cut v01
 
-New standalone 4.2-second battle action built 2026-12-14. Hisui lowers into anticipation, bursts toward the target, cuts on two opposite diagonals with one blade per contact, holds the crossed wound briefly, and returns to ready. The target recoils separately on both damage cues.
+New standalone 3.6-second battle action built 2026-12-14. Hisui lowers into anticipation, bursts toward the target, cuts on two opposite diagonals with one blade per contact, holds the crossed wound briefly, and returns to ready. The target recoils separately on both damage cues.
 
 [Playable player](hisui-double-cut.v01.html) | [MP4](hisui-double-cut.v01.mp4) | [APNG](hisui-double-cut.v01.apng) | [GIF](hisui-double-cut.v01.gif) | [Timeline](timeline.v01.json) | [Validation](validation.v01.json) | [4x review](review.v01.4x.png)
 
@@ -16,7 +16,7 @@ Top-left origin. Actor faces left. Native scene 384x216, output 1536x864. Baseli
 
 Pixel composition order: opaque stage, target, actor, crossing cut. Pixel alpha is 0/255, blending source-over, filtering nearest, and preview scaling exactly 4x. Smooth composition: 768x432 rear trail and contact glow with continuous alpha, source-over or screen blend, linear filtering, and 2x authored scale before the 1536x864 output.
 
-Duration 4200 ms, one-shot. Contacts and damage cues at 860 and 1540 ms. Effect hides at 2020 ms. Hisui returns home at 2800 ms and holds ready. Preview does not auto-loop; the APNG/GIF viewing derivatives repeat once where decoder semantics require it. Replay resets actor, target, effects, and cue history. Seeking applies no events.
+Duration 3600 ms, one-shot. Contacts and damage cues at 860 and 1540 ms. Effect hides at 2020 ms. Hisui returns home at 2800 ms and holds ready for 800 ms. Preview does not auto-loop; the APNG/GIF viewing derivatives repeat once where decoder semantics require it. Replay resets actor, target, effects, and cue history. Seeking applies no events.
 
 ## Source and reproduction
 

@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-14 · Hisui · Double Cut terminal hold
+- **Reported problem:** continuous normal and half-speed browser playback showed a 1400 ms ready hold after Hisui had already returned home, padding the cleanup.
+- **Original generation:** the final DC01 exposure was 2140 ms in a 4200 ms action; return motion ended at 2800 ms, leaving 1400 ms of static ready pose.
+- **Root cause:** clip motion timing. The terminal verification hold was longer than the visual recovery needed.
+- **Solution implemented:** shorten the final DC01 exposure 2140 to 1540 ms and total duration 4200 to 3600 ms. Preserve both contacts, damage cues, all effect timings, target recoil, travel keys through return, and the 800 ms post-return verification hold.
+- **ChatGPT revision:** none. No source raster or pose changed.
+- **Rule for next time:** inspect the time between return completion and action completion during continuous playback; retain enough terminal hold to verify cleanup without padding the move.
+
 ### 2026-12-14 · Hisui · Double Cut afterimage layer
 - **Reported problem:** the first render validation found partial alpha in the native pixel layer at 540 ms.
 - **Original generation:** runtime dash afterimages were drawn into the 384x216 actor/effect canvas at alpha 0.18, 0.30, and 0.16.
