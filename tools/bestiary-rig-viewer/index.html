@@ -695,7 +695,8 @@ congregation: {
 // ---------------------------------------------------------------- THE FACE THIEF
 facethief: {
   name: 'The Face Thief', short: 'Face Thief', accent: '#e0a77f', bones: GEN.facethief,
-  lore: 'A stitched girl with a blank head. Her eyes, nose and mouth are borrowed, and each is its own bone so she can take them off.',
+  // Eyes, nose and mouth use separate bones so Return can peel each feature away.
+  lore: "A stitched girl with a blank head takes faces from the sleepers in Ostrel's empty houses. Her eyes, nose and mouth are borrowed. Now she wants Kiri's face.",
   anims: {
     idle: { label: 'Creep', dur: 2.8, fn(t, P) {
       const c = TAU * t / 2.8;
