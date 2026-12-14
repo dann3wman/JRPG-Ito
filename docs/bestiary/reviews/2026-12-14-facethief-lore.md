@@ -42,7 +42,7 @@ The viewer now conveys the documented setting and threat in plain present-tense 
 ## Delivery
 
 Branch: `bestiary/2026-12-14-facethief-lore`.
-Implementation commit: `PENDING_COMMIT`.
-Draft PR: PENDING_PR.
+Implementation commit: `e8428f481ce8588acf517c3a6f36651606ebf96b`.
+Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/111.
 
 B031 is delivered for review, not merged or fully accepted. Actionable pending: **0**. Blocked: **6**. Next: editorial/browser acceptance when feasible, then reevaluate current sources and PR heads before selecting another independent refinement.

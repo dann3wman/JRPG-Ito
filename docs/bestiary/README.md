@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-14. Generation 30, revision 62. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-14. Generation 30, revision 63. [Canonical tracker](refinement-queue.json).
 
 The Face Thief now connects its borrowed features to Ostrel's sleepers and the threat to Kiri. Bone-authoring detail is retained only in a source comment. **Actionable pending: 0. Blocked: 6.** Delivered for review, not merged or fully accepted.
 
-[Review](reviews/2026-12-14-facethief-lore.md) · [Inventory](reviews/2026-12-14-inventory.json) · [Checks](reviews/2026-12-14-checks.txt) · Draft PR: PENDING_PR. Implementation commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-14-facethief-lore.md) · [Inventory](reviews/2026-12-14-inventory.json) · [Checks](reviews/2026-12-14-checks.txt) · Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/111. Implementation commit: `e8428f481ce8588acf517c3a6f36651606ebf96b`.
 
 | ID | Entry | Task | Status | Delivery |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ The Face Thief now connects its borrowed features to Ostrel's sleepers and the t
 | B028 | Lake Hen | Restore the ranch spiral and silent Bell to viewer lore | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/103) |
 | B029 | The Hundred Listeners | Restore the sunken monastery and monks listening for the Ear | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/106) |
 | B030 | Last Beastcaller's Pelt | Restore the still-warm hide and temple setting | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/109) |
-| B031 | The Face Thief | Restore the Ostrel sleepers and personal threat to Kiri | delivered_for_review | PENDING_PR |
+| B031 | The Face Thief | Restore the Ostrel sleepers and personal threat to Kiri | delivered_for_review | https://github.com/dann3wman/JRPG-Ito/pull/111 |
 
 ## Audit and workflow
 

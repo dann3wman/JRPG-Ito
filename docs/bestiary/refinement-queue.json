@@ -7,7 +7,7 @@
   "created_at": "2026-11-14",
   "updated_at": "2026-12-14",
   "generation": 30,
-  "revision": 62,
+  "revision": 63,
   "tracker_path": "docs/bestiary/refinement-queue.json",
   "initial_branch": "bestiary/2026-11-14-tongue-rescue-telegraph",
   "selection_policy": "Confirmed correctness/readability defects first, then measured encounter problems, existing asset integration, canon alignment, and evidence-led visual review. Prefer one feasible entry per run; notices alone are not proven defects.",
@@ -1083,8 +1083,8 @@
         "remaining": "Editorial and browser layout review. Chromium launch failed because the executable is missing. No playback, art approval or B020 acceptance claimed."
       },
       "delivery": {
-        "pr_url": "PENDING_PR",
-        "implementation_commit": "PENDING_COMMIT",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/111",
+        "implementation_commit": "e8428f481ce8588acf517c3a6f36651606ebf96b",
         "state": "draft",
         "merged": false
       }
