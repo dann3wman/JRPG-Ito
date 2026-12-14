@@ -35,5 +35,6 @@ The complete copy-ready actor and effect prompts are preserved in `source/genera
 - Generated and built: yes.
 - Exported: yes.
 - Technically checked: yes, subject to final repository check.
-- Artistically approved: no. Live playback review is recorded separately in validation.
+- Artistically reviewed: yes, at normal and half speed on light and dark backgrounds. The padded terminal hold found during review was removed before publication.
+- Artistically approved: no. This remains a standalone action study pending project-owner approval.
 - Engine tested: no. This is a standalone import study.

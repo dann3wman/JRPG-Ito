@@ -52,7 +52,7 @@
     "pause": true,
     "half_speed_logic": true,
     "terminal_cleanup": true,
-    "live_browser_controls": false
+    "live_browser_controls": true
   },
   "rendered_layers": {
     "samples": 361,
@@ -61,17 +61,19 @@
     "pixel_and_light_within_scene_safe_bounds": true
   },
   "visual_review": {
-    "complete_continuous_review": false,
-    "normal_speed": false,
-    "half_speed": false,
-    "light_background": false,
-    "dark_background": false,
-    "live_controls": false,
+    "complete_continuous_review": true,
+    "normal_speed": true,
+    "half_speed": true,
+    "light_background": true,
+    "dark_background": true,
+    "live_controls": true,
     "ora_reopened_programmatically": true,
     "artistically_approved": false,
-    "engine_tested": false
+    "engine_tested": false,
+    "observed": "Preparation, dash, distinct first and second crossing contacts, both target recoils, residue, return, and cleanup read continuously at normal and half speed on both backgrounds. No accidental jitter, clipping, pose pop, or effect detachment was observed. The native target remains a labelled placeholder.",
+    "playback_revision": "Continuous review found the 1400 ms terminal hold padded. Final DC01 exposure was reduced from 2140 to 1540 ms and total duration from 4200 to 3600 ms. Revised normal and half playback then completed with all cues and a clean terminal state."
   },
-  "status": "built, exported, and technically checked; live visual review pending; not artistically approved or engine tested",
+  "status": "built, exported, technically checked, and continuously reviewed; not artistically approved or engine tested",
   "missing_formats": [],
   "sha256": {
     "README.md": "24f097f309e8e6e5eaf9faa8f44424636b5b0a16e4d06d06fccb11a67b1fc5a3",
@@ -95,7 +97,7 @@
     "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
     "review.v01.4x.png": "cb48ad0c7a3f9d06117678eb32d1657185046abb9ce2b844724ed0ecf0dce125",
     "review.v01.png": "639980d0bc6952a3aea95081a9dd533472e1d2d426d26c0e32c91f120254fceb",
-    "runtime-validation.json": "6d6b2cb263c529326c14495405ce086e716df1c033180d1049a68705540a9ad3",
+    "runtime-validation.json": "8e73d95aa849cf6ace51b28d0216a0aa8c8faa49d8faddff503c476d59b947f8",
     "scene.dark.v01.png": "eb9dc845debf461d767e1078b63d95f57364c59c0d6c8f961009c0db4383bd88",
     "scene.light.v01.png": "066171e3d9931d341b6657ece6ce82c7f179a7ba72dc08eb3e3981a7586fee1d",
     "scene.pixel-4x.v01.png": "1b22ded5f2c704dd3b78f08932aea3c879bd3ef31bb840a3dbfad247332d31cc",
