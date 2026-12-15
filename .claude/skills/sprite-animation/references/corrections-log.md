@@ -20,6 +20,14 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-15 · Shio · Foresee generated-grid registration
+- **Reported problem:** the generated 4x2 sheets were 1774x887, so an importer that assumed evenly divisible source dimensions failed before any atlas could be built. The eight actor keys also had small planted-boot variation.
+- **Original generation:** eight new Shio palm-eye poses and eight broken-turn omen keys were generated on visually regular 4x2 transparent sheets. The first builder inherited a fixed 384x512 source-slot assumption and a copied boot-strip repair from an older action.
+- **Root cause:** tooling assumptions and generated raster registration, not authored motion.
+- **Solution implemented:** derive rounded cell boundaries from the actual sheet width and height, resample every complete slot with one shared transform, and align only the measured lower-foot centroid. Do not copy another action's boot pixels. The resulting eight foot centroids span less than two native pixels and preserve each pose's robe and hand art.
+- **Verification:** source segmentation, binary alpha, 24/16-colour atlases, pivots, safe bounds, exact 4x previews, ORA recomposition, 252-frame renders and decoded outputs pass. Continuous browser playback review is recorded in the package validation.
+- **Rule for next time:** derive generated-grid boundaries from measured sheet dimensions, because a visually regular grid is not guaranteed to divide evenly. Register planted feet by a narrow measured feature and preserve action-specific pixels.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.

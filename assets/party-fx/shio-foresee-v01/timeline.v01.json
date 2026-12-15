@@ -1,0 +1,688 @@
+{
+  "action": "Shio: Foresee",
+  "version": 1,
+  "duration_ms": 4200,
+  "fps": 60,
+  "loop": false,
+  "terminal": "omen and smooth light hidden; Shio ready; lost-turn response remains removed only as review context",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      278,
+      180
+    ],
+    "effect_pivot": [
+      164,
+      108
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "shio-foresee": {
+      "file": "shio-foresee.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        4,
+        4,
+        91,
+        91
+      ],
+      "palette": [
+        "#D0C1B6",
+        "#C2B3AA",
+        "#AFA19A",
+        "#9E9796",
+        "#938A8A",
+        "#837F83",
+        "#7A7274",
+        "#6E6C74",
+        "#635F65",
+        "#59545B",
+        "#544C50",
+        "#4A4850",
+        "#454147",
+        "#423B3F",
+        "#3B383F",
+        "#373238",
+        "#342D32",
+        "#2E2B31",
+        "#2A262B",
+        "#272127",
+        "#231E24",
+        "#201A1F",
+        "#1C171D",
+        "#171117"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "SS01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            10,
+            74,
+            86
+          ],
+          "state": "guarded ready"
+        },
+        {
+          "id": "SS02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            10,
+            74,
+            86
+          ],
+          "state": "eyes stir"
+        },
+        {
+          "id": "SS03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            10,
+            73,
+            86
+          ],
+          "state": "hand to sternum"
+        },
+        {
+          "id": "SS04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            16,
+            10,
+            75,
+            86
+          ],
+          "state": "palm turns"
+        },
+        {
+          "id": "SS05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            11,
+            9,
+            81,
+            86
+          ],
+          "state": "all eyes align"
+        },
+        {
+          "id": "SS06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            13,
+            9,
+            77,
+            86
+          ],
+          "state": "sustained focus"
+        },
+        {
+          "id": "SS07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            20,
+            9,
+            77,
+            86
+          ],
+          "state": "controlled recoil"
+        },
+        {
+          "id": "SS08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            9,
+            74,
+            86
+          ],
+          "state": "eyes close"
+        }
+      ]
+    },
+    "foresee-omen": {
+      "file": "foresee-omen.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        4,
+        4,
+        123,
+        123
+      ],
+      "palette": [
+        "#FBF6E1",
+        "#F1E6CF",
+        "#DAC9B6",
+        "#C1AFA2",
+        "#AB9A96",
+        "#968B8C",
+        "#877A7F",
+        "#736E76",
+        "#6A636C",
+        "#645662",
+        "#56555B",
+        "#4E494E",
+        "#4E3C4D",
+        "#3E363F",
+        "#352638",
+        "#261728"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "SM01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            39,
+            34,
+            91,
+            80
+          ],
+          "state": "ticks and slit"
+        },
+        {
+          "id": "SM02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            32,
+            33,
+            97,
+            100
+          ],
+          "state": "partial eye clock"
+        },
+        {
+          "id": "SM03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            27,
+            34,
+            105,
+            101
+          ],
+          "state": "lost tooth caught"
+        },
+        {
+          "id": "SM04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            11,
+            33,
+            109,
+            104
+          ],
+          "state": "full omen"
+        },
+        {
+          "id": "SM05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            14,
+            29,
+            104,
+            99
+          ],
+          "state": "tooth tears free"
+        },
+        {
+          "id": "SM06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            11,
+            36,
+            103,
+            97
+          ],
+          "state": "missing turn hold"
+        },
+        {
+          "id": "SM07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            26,
+            45,
+            98,
+            94
+          ],
+          "state": "collapsing eye"
+        },
+        {
+          "id": "SM08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            40,
+            38,
+            88,
+            82
+          ],
+          "state": "last ticks"
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 350
+    },
+    {
+      "frame": 1,
+      "ms": 300
+    },
+    {
+      "frame": 2,
+      "ms": 300
+    },
+    {
+      "frame": 3,
+      "ms": 350
+    },
+    {
+      "frame": 4,
+      "ms": 500
+    },
+    {
+      "frame": 5,
+      "ms": 650
+    },
+    {
+      "frame": 6,
+      "ms": 300
+    },
+    {
+      "frame": 5,
+      "ms": 150
+    },
+    {
+      "frame": 4,
+      "ms": 200
+    },
+    {
+      "frame": 3,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 200
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 7,
+      "ms": 200
+    },
+    {
+      "frame": 0,
+      "ms": 300
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 180
+    },
+    {
+      "frame": 1,
+      "ms": 220
+    },
+    {
+      "frame": 2,
+      "ms": 280
+    },
+    {
+      "frame": 3,
+      "ms": 400
+    },
+    {
+      "frame": 4,
+      "ms": 600
+    },
+    {
+      "frame": 5,
+      "ms": 350
+    },
+    {
+      "frame": 6,
+      "ms": 300
+    },
+    {
+      "frame": 7,
+      "ms": 170
+    }
+  ],
+  "effect_start_ms": 900,
+  "effect_hide_ms": 3400,
+  "cues": [
+    {
+      "name": "cast",
+      "ms": 900
+    },
+    {
+      "name": "foresee_armed",
+      "ms": 1800
+    },
+    {
+      "name": "lost_turn_removed",
+      "ms": 2100
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3400
+    },
+    {
+      "name": "action_complete",
+      "ms": 4200
+    }
+  ],
+  "gameplay_events": "Cues expose Foresee activation and one lost_turn_removed request. Preview never edits turn order, HP, status, inventory or balance rules.",
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        278
+      ],
+      [
+        4200,
+        278
+      ]
+    ],
+    "omen_anchor": [
+      164,
+      108
+    ],
+    "turn_response_ms": 2100,
+    "interpolation": "smoothstep integer native pixels",
+    "light_envelope_ms": [
+      1080,
+      2050,
+      2600,
+      3400
+    ],
+    "light_radius_native": 62,
+    "runtime_transforms": "No actor or effect translation, rotation, camera shake or scale animation. Drawn keys provide body gesture and omen shape change; smoothstep changes only the separate light opacity. Turn-order tokens switch at the activation cue."
+  },
+  "layers": [
+    {
+      "name": "background and turn-order context",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear omen light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "actor, omen, turn tokens",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}
