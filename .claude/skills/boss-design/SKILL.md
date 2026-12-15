@@ -58,6 +58,10 @@ Answer as a designer: the verdict, the precedent behind it, and the trade-off. B
 
 Newest first. Each entry: the fight, what the numbers or a playtest showed, the cause, what changed (exact values), and the rule it suggests.
 
+### 2026-12-15 · Congregation lore
+
+The viewer described head bones but left the crowd's hostility to Natsu unnamed. Restore the Chapter 21 crowd, square and stare while retaining its banner and fused-body identity. Keep independent head movement in a source comment. Following Hellstar Remina's persecuting-crowd premise, the description names the threat without explaining the fusion. No battle or visual data changed; editorial and browser layout review remain outstanding.
+
 ### 2026-12-03 · Orlen Lament description
 
 - **Seen:** Kiri95 receives Lament ahead of Natsu150 despite the description saying most Stress. **Cause:** the shared stress selector measures distance to100/200, not absolute Stress. **Changed:** description and generated reference now name the nearest Stress Check or flee among listeners. Six live-script scenarios and200 before/after battles per policy confirm unchanged mechanics. **Rule:** check target prose on both sides of the Stress Check threshold; the info panel must agree with the selector. Browser acceptance remains outstanding.

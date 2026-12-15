@@ -662,7 +662,8 @@ neighbour: {
 // ---------------------------------------------------------------- THE CONGREGATION
 congregation: {
   name: 'The Congregation', short: 'Congregation', accent: '#a882d8', bones: GEN.congregation,
-  lore: 'A crowd that moves as one body under a banner of the girl they are waiting for. Every head is its own bone, so they bob and turn out of step.',
+  // Separate head bones let the crowd bob and turn out of step.
+  lore: 'The crowd that wanted Natsu burned has grown together in the square where she speaks. Beneath a banner of the girl, it moves as one body. It is still staring at her.',
   anims: {
     idle: { label: 'Waiting', dur: 4, fn(t, P) {
       breathe(P, 'crowd', t, 2, 0.012);
