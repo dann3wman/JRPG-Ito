@@ -41,7 +41,7 @@ The source comment retains the independent head-bone detail. Chapters 17 and 21 
 ## Delivery
 
 Branch: `bestiary/2026-12-15-congregation-lore`.
-Implementation commit: `PENDING_COMMIT`.
-Draft PR: PENDING_PR.
+Implementation commit: `2fef15bc926740903e6874d1769e7f1ade722780`.
+Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/115.
 
 Delivered for review, not merged or fully accepted. Actionable pending: **0**. Blocked: **6**. Next: editorial/browser acceptance when feasible, then reevaluate current sources and open heads for the next justified independent task.

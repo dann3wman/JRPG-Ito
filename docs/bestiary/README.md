@@ -1,10 +1,10 @@
 # Bestiary refinement queue
 
-Updated 2026-12-15. Generation 31, revision 64. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-15. Generation 31, revision 65. [Canonical tracker](refinement-queue.json).
 
 The Congregation lore now names the hostile crowd and its stare at Natsu. Technical head-bone detail moved to a source comment. **Actionable pending: 0. Blocked: 6.** Delivered for review, not merged or accepted.
 
-[Review](reviews/2026-12-15-congregation-lore.md) · [Inventory](reviews/2026-12-15-inventory.json) · [Checks](reviews/2026-12-15-checks.txt) · Draft PR: PENDING_PR. Implementation commit: `PENDING_COMMIT`.
+[Review](reviews/2026-12-15-congregation-lore.md) · [Inventory](reviews/2026-12-15-inventory.json) · [Checks](reviews/2026-12-15-checks.txt) · Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/115. Implementation commit: `2fef15bc926740903e6874d1769e7f1ade722780`.
 
 | ID | Entry | Task | Status | Delivery |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ The Congregation lore now names the hostile crowd and its stare at Natsu. Techni
 | B029 | The Hundred Listeners | Restore the sunken monastery and monks listening for the Ear | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/106) |
 | B030 | Last Beastcaller's Pelt | Restore the still-warm hide and temple setting | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/109) |
 | B031 | The Face Thief | Restore the Ostrel sleepers and personal threat to Kiri | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/111) |
-| B032 | The Congregation | Restore the fused crowd and its hostility to Natsu | delivered_for_review | PENDING_PR |
+| B032 | The Congregation | Restore the fused crowd and its hostility to Natsu | delivered_for_review | https://github.com/dann3wman/JRPG-Ito/pull/115 |
 
 ## Audit and next work
 
