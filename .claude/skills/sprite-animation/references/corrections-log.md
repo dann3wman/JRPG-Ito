@@ -20,6 +20,13 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-15 · Sayo · Quick Song context alpha and terminal hold
+- **Reported problem:** automated layer validation found partial alpha in the crisp pixel layer, and the first decode rule incorrectly required the terminal scene to match the opening frame.
+- **Original generation:** the supporting ally was composited at global alpha 0.72 and its reused PNG retained soft alpha. The validation script inherited an initial-pixel parity assertion from a self-target spell even though Quick Song intentionally holds the advanced turn token.
+- **Root cause:** unsuitable compositing rule and an action-inappropriate terminal assertion.
+- **Solution implemented:** threshold the supporting ally at alpha 128 and draw it fully opaque; move all translucency to the separate 768x432 light layer. Replace terminal pixel parity with an explicit three-slot token hold and replay-reset check.
+- **Rule for next time:** pixel-layer validation must include supporting context art. Choose terminal checks from the action's documented cleanup or hold policy instead of inheriting initial-pixel parity.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.

@@ -95,6 +95,7 @@ After **every** correction to a generated sprite animation or sheet, whether the
 
 - Inspect the pixels just outside registration-patch boundaries for detached remnants; preserve deliberate particles (Kugai Provoke, 2026-11-18 corrections log).
 - Inspect isolated pixels against adjacent poses and authored effects before deleting them; preserve intentional particles. See Kuro KD03, 2026-11-16, in the corrections log.
+- Validate alpha on supporting context art as well as import atlases, and test the documented terminal hold or cleanup rather than assuming every action returns to opening pixels (Sayo Quick Song, 2026-12-15 corrections log).
 - Preserve intentional internal face/feature turns when stabilizing rigid equipment rims; protect those pixels and replay a freshly imported final export (Natsu Cure, 2026-11-14 corrections log).
 
 Distilled from the corrections log. Check every new generation against these.

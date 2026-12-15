@@ -1,0 +1,842 @@
+{
+  "action": "Sayo: Quick Song",
+  "version": 1,
+  "duration_ms": 4200,
+  "fps": 60,
+  "loop": false,
+  "terminal": "cadence and smooth light hidden; target and turn token settled; Sayo ready",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      280,
+      180
+    ],
+    "effect_pivot": [
+      190,
+      118
+    ],
+    "target_feet": [
+      92,
+      180
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "sayo-quick-song": {
+      "file": "sayo-quick-song.v01.png",
+      "size": [
+        384,
+        288
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 3,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#F3E6DF",
+        "#EDDDD6",
+        "#E5D5D1",
+        "#DDCECB",
+        "#D8C6C2",
+        "#C9BEBF",
+        "#BDB0B2",
+        "#B7A5A6",
+        "#A39BA2",
+        "#968C92",
+        "#908085",
+        "#7E7984",
+        "#766970",
+        "#686470",
+        "#635A63",
+        "#5E5058",
+        "#524F5B",
+        "#4D4751",
+        "#453E48",
+        "#3E353E",
+        "#37313A",
+        "#2C2832",
+        "#201B24",
+        "#120F16"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "QS01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            73,
+            86
+          ],
+          "state": "ready"
+        },
+        {
+          "id": "QS02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            73,
+            86
+          ],
+          "state": "inhale"
+        },
+        {
+          "id": "QS03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            23,
+            8,
+            73,
+            86
+          ],
+          "state": "hand to chest"
+        },
+        {
+          "id": "QS04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            73,
+            86
+          ],
+          "state": "opening note"
+        },
+        {
+          "id": "QS05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            74,
+            86
+          ],
+          "state": "open hand"
+        },
+        {
+          "id": "QS06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            17,
+            8,
+            78,
+            86
+          ],
+          "state": "sustain"
+        },
+        {
+          "id": "QS07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            12,
+            8,
+            83,
+            86
+          ],
+          "state": "vocal apex"
+        },
+        {
+          "id": "QS08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            14,
+            8,
+            80,
+            86
+          ],
+          "state": "release"
+        },
+        {
+          "id": "QS09",
+          "row": 3,
+          "column": 1,
+          "rect": [
+            0,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            75,
+            86
+          ],
+          "state": "soften"
+        },
+        {
+          "id": "QS10",
+          "row": 3,
+          "column": 2,
+          "rect": [
+            96,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            73,
+            86
+          ],
+          "state": "breath out"
+        },
+        {
+          "id": "QS11",
+          "row": 3,
+          "column": 3,
+          "rect": [
+            192,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            73,
+            86
+          ],
+          "state": "lower hands"
+        },
+        {
+          "id": "QS12",
+          "row": 3,
+          "column": 4,
+          "rect": [
+            288,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            8,
+            73,
+            86
+          ],
+          "state": "settle"
+        }
+      ]
+    },
+    "quick-song-cadence": {
+      "file": "quick-song-cadence.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#FCFAF4",
+        "#F9F5ED",
+        "#E6DEDD",
+        "#A38C9E",
+        "#926685",
+        "#8C5F80",
+        "#835B7B",
+        "#675574",
+        "#574062",
+        "#48385A",
+        "#443759",
+        "#433456",
+        "#433254",
+        "#403253",
+        "#3F3051",
+        "#3B2B4D"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "QM01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            54,
+            119,
+            116
+          ],
+          "state": "breath curl"
+        },
+        {
+          "id": "QM02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            33,
+            119,
+            116
+          ],
+          "state": "notes emerge"
+        },
+        {
+          "id": "QM03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            51,
+            119,
+            116
+          ],
+          "state": "staff arc"
+        },
+        {
+          "id": "QM04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            51,
+            119,
+            116
+          ],
+          "state": "three hooks"
+        },
+        {
+          "id": "QM05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            50,
+            119,
+            116
+          ],
+          "state": "full release"
+        },
+        {
+          "id": "QM06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            27,
+            119,
+            116
+          ],
+          "state": "recoil"
+        },
+        {
+          "id": "QM07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            11,
+            12,
+            118,
+            116
+          ],
+          "state": "fragments"
+        },
+        {
+          "id": "QM08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            9,
+            27,
+            119,
+            116
+          ],
+          "state": "last note"
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 200
+    },
+    {
+      "frame": 3,
+      "ms": 250
+    },
+    {
+      "frame": 4,
+      "ms": 200
+    },
+    {
+      "frame": 5,
+      "ms": 250
+    },
+    {
+      "frame": 6,
+      "ms": 450
+    },
+    {
+      "frame": 7,
+      "ms": 250
+    },
+    {
+      "frame": 8,
+      "ms": 250
+    },
+    {
+      "frame": 9,
+      "ms": 250
+    },
+    {
+      "frame": 10,
+      "ms": 250
+    },
+    {
+      "frame": 11,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1050
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 180
+    },
+    {
+      "frame": 1,
+      "ms": 220
+    },
+    {
+      "frame": 2,
+      "ms": 260
+    },
+    {
+      "frame": 3,
+      "ms": 300
+    },
+    {
+      "frame": 4,
+      "ms": 480
+    },
+    {
+      "frame": 5,
+      "ms": 300
+    },
+    {
+      "frame": 6,
+      "ms": 260
+    },
+    {
+      "frame": 7,
+      "ms": 200
+    }
+  ],
+  "effect_start_ms": 850,
+  "effect_hide_ms": 3050,
+  "cues": [
+    {
+      "name": "cast",
+      "ms": 850
+    },
+    {
+      "name": "quick_song_pull",
+      "ms": 2100
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3050
+    },
+    {
+      "name": "action_complete",
+      "ms": 4200
+    }
+  ],
+  "gameplay_events": "Visual Quick Song cue only. Standalone preview shows the established three-slot pull but mutates no queue, balance, status or combat data.",
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        280
+      ],
+      [
+        4200,
+        280
+      ]
+    ],
+    "target_x_keys": [
+      [
+        0,
+        92
+      ],
+      [
+        4200,
+        92
+      ]
+    ],
+    "effect_x_keys": [
+      [
+        850,
+        248
+      ],
+      [
+        1450,
+        220
+      ],
+      [
+        2100,
+        190
+      ],
+      [
+        2700,
+        150
+      ],
+      [
+        3050,
+        132
+      ]
+    ],
+    "target_bob_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        2050,
+        0
+      ],
+      [
+        2180,
+        -3
+      ],
+      [
+        2360,
+        0
+      ],
+      [
+        4200,
+        0
+      ]
+    ],
+    "turn_token_x_keys": [
+      [
+        0,
+        129
+      ],
+      [
+        2100,
+        129
+      ],
+      [
+        2550,
+        69
+      ],
+      [
+        4200,
+        69
+      ]
+    ],
+    "interpolation": "smoothstep; actor and target translations quantised to native integer pixels",
+    "light_envelope_ms": [
+      950,
+      1900,
+      2300,
+      3050
+    ],
+    "light_resolution": [
+      768,
+      432
+    ],
+    "runtime_transforms": "Twelve drawn Sayo gestures and eight drawn cadence keys. Runtime translates the cadence left, eases the supporting ally by three native pixels, moves the review turn token three 20-pixel slots, and animates separate continuous-alpha light."
+  },
+  "layers": [
+    {
+      "name": "battle stage and queue review UI",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear resonance light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "ally context, Sayo actor and cadence pixels",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}
