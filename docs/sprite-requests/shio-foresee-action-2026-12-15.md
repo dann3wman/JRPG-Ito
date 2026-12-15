@@ -35,4 +35,4 @@ Keep optional smooth light separate at 768x432 with continuous alpha, linear fil
 
 ## Status
 
-Generated/built, exported and technically checked. Continuous playback review results are recorded in the package validation. Not artistically approved and not engine-tested. Missing format: Aseprite source; real layered OpenRaster files are supplied instead.
+Generated/built, exported and technically checked. The self-contained player was played continuously at normal and half speed on both dark and light backgrounds. Preparation, activation, Lost Turn response, residue and recovery remained readable without accidental jitter, pose pop, clipping or effect-anchor drift. Pause, replay reset and seek-without-events also passed. No post-playback art correction was needed. Not artistically approved and not engine-tested. Missing format: Aseprite source; real layered OpenRaster files are supplied instead.

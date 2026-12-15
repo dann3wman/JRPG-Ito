@@ -50,4 +50,4 @@ node check-render.cjs
 
 ## Status
 
-Reference available: yes. Specified: yes. Generated/built: yes. Exported: yes. Technically checked: yes. Live browser review: recorded in validation. Artistically approved: no. Engine-tested: no. This is a standalone import-ready study, not production approval. The separate Character Animation Review history and open Shio Shell review are untouched.
+Reference available: yes. Specified: yes. Generated/built: yes. Exported: yes. Technically checked: yes. Live browser review: complete at normal and half speed on dark teal and pale stone backgrounds. Pause, replay reset and clean seek were also exercised. No accidental jitter, pose pop, clipping or effect-anchor drift was observed, so no post-playback art correction was needed. Artistically approved: no. Engine-tested: no. This is a standalone import-ready study, not production approval. The separate Character Animation Review history and open Shio Shell review are untouched.

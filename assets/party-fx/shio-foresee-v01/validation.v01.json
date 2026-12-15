@@ -54,17 +54,18 @@
     "pause": true,
     "half_speed_logic": true,
     "terminal_cleanup": true,
-    "live_browser_controls": false
+    "live_browser_controls": true,
+    "live_browser_review_date": "2026-12-15"
   },
   "visual_review": {
-    "complete_continuous_review": false,
-    "live_playback": "Continuous browser review pending. Exported dark and light stills inspected.",
+    "complete_continuous_review": true,
+    "live_playback": "Self-contained HTML played continuously at normal and half speed on dark teal and pale stone backgrounds in Chrome on 2026-12-15. Preparation, palm gesture, omen growth, Lost Turn removal, residue and recovery were readable. No accidental jitter, pose pop, clipping or effect-anchor drift was observed. Pause held at 1785 ms, Replay cleared cue history, and a clean seek to 2300 ms emitted no cues.",
     "light_dark_stills_reviewed": true,
     "ora_reopened_programmatically": true,
     "artistically_approved": false,
     "engine_tested": false
   },
-  "status": "built and technically checked; continuous browser review pending; draft",
+  "status": "built, exported, technically checked and continuously browser-reviewed; not artistically approved or engine-tested",
   "missing_formats": [
     "Aseprite source not produced; real layered OpenRaster alternative provided"
   ],
@@ -75,7 +76,7 @@
     "pixel_and_light_within_scene_safe_bounds": true
   },
   "sha256": {
-    "README.md": "ac95e4d262468d6f727c99874bf4dd8e1fc3e25cf21f56e378198c56acf36fab",
+    "README.md": "478bdc45e2364e5c6b3b3c7c1e0b4392e727a5656fd50a9c294eb69171775ce8",
     "build.py": "51b3b71e4fd9b4c3382af7929933d40fd90ab0ba91ba853508f3e36cc4170e6b",
     "check-render.cjs": "f4c5e4ac7147b7a00183afed46ecfd86364a1d805071f263b1ce11b442761fe7",
     "encode.py": "49a66931d0a2cd30db2130c44d595104ab271f5a6a41c4677cf80bee6940c37e",
@@ -89,7 +90,7 @@
     "repository-checks.txt": "76314b2254c135bf1b8319c36d1afc04cb89234b31967f5c670ea801746727f1",
     "review.v01.4x.png": "4ba9e716b0834a1e2666b954d858be7b95d423f2b368b6bc519871c01ee1740a",
     "review.v01.png": "539f212810012c62608760702cb52650a3d955042be9597afa178aefb1b2ca93",
-    "runtime-validation.json": "21a83abe84d1752ec52e61d30312b781e85dc779c1023b738d60aaf887e5903c",
+    "runtime-validation.json": "577d673cf5fd24916264b805888320a34dc56d6ff0790c860025af1a45d06b17",
     "scene.dark.v01.png": "020303e8c66c8358dcba85054ab48fbdd0571c4f34e9686131eeeddcd303bc85",
     "scene.light.v01.png": "1e6eddf1f09ee65aa43d8cae1f053b618664944dbcdc357c86bae31a0d7a6407",
     "scene.pixel-4x.v01.png": "c4f9c84bcb056ba90812b37eb6ee8ecb45b9f905676393c8e2b13ab5b384c162",
@@ -105,8 +106,8 @@
     "source/generation-prompts.txt": "0efc05997d49cc01297e99df8dac424c22c9e01f64afb91734ab25abe10e5b6e",
     "source/provenance.json": "6f8308425e2025d80da84a9583278ae84bd15d63051fc25eb15d0b7474e33333",
     "source/shio-foresee.generated.png": "e92945fe9749cacf3e8ecdb5f992fb195c1f4cc23bde0ed679d7826197e93478",
-    "test.cjs": "3cbf388fa31d80942f828c7d556efb72fe02d41cd61793484d931b0abe8def96",
+    "test.cjs": "7a5d9c90f250e8d4a3f91f60a9a827707a913260582ba4ae04cd3140f423daca",
     "timeline.v01.json": "5fa939816059e78b9e2eef1035192d04baaa4dcba7b346a07378ed822fdfa8fb",
-    "validate.py": "021fba921b621f40de85a47a6a169d0cca76825f2d4b63bff7e57fca7d9a2351"
+    "validate.py": "4232968f6f87acc1201749c63c253edbe5e6f1139b42e8930d33cd4781575af3"
   }
 }
