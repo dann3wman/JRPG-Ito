@@ -144,8 +144,7 @@
   "remaining_issues": [
     "Full continuous motion inspection, live HTML controls, artistic cleanup of head/spear/volume transitions remain incomplete.",
     "Study silver hair/oxblood costume differs from canonical pale-gold hair/red armor; preserve source identity, not canonical-approved art.",
-    "Standalone six-pose study not installed or tested in54-frame engine contract. Five airborne turn slots remain scheduler-driven;700ms preview suspension is not engine timing.",
-    "Full repository check against complete current-head checkout not completed."
+    "Standalone six-pose study not installed or tested in54-frame engine contract. Five airborne turn slots remain scheduler-driven;700ms preview suspension is not engine timing."
   ],
   "branch": "animation-review/2026-12-15-miren-jump",
   "commit_sha": "6a65d181d07545eac77fd60ae19e9950d8183017",
@@ -168,5 +167,11 @@
     "motion-validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-b19fcfc5f3608191bddb80667ec235cb_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
     "miren-jump-review-2026-12-15.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-fc7792f7ff1481918921346c41ab7a43_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
   },
-  "next_selection": "Rotate to next least-recently-reviewed eligible character. Reuse branch/PR112 for retries of this review; do not count partial review as pass or repeat this recovery correction."
+  "next_selection": "Rotate to next least-recently-reviewed eligible character. Reuse branch/PR112 for retries of this review; do not count partial review as pass or repeat this recovery correction.",
+  "publication_commit_sha": "ec816d16b928747a654dde80fa6b5e9a77377b51",
+  "repository_ci": {
+    "tools_check": "passed",
+    "head_sha": "ec816d16b928747a654dde80fa6b5e9a77377b51",
+    "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/49471993955/job/152294371050"
+  }
 }

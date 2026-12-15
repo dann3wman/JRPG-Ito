@@ -69,3 +69,9 @@ Branch animation-review/2026-12-15-miren-jump. Artifact commit6a65d181d07545eac7
 - [review.html](https://chatgpt.com/library?file_id=libfile_fde3_f-0d141bf6ebe081919c156ec6e208fb70_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [asset-validation.json](https://chatgpt.com/library?file_id=libfile_fde3_f-079adab4a6e08191802d65cf079ee9ab_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
 - [motion-validation.json](https://chatgpt.com/library?file_id=libfile_fde3_f-b19fcfc5f3608191bddb80667ec235cb_5857d73f1cec8191b4bdff001e4a3037&account_id=personal)
+
+## Publication validation update
+
+GitHub Actions tools/check.sh passed on published review commit ec816d16b928747a654dde80fa6b5e9a77377b51, based on current default98dd195aeba2c73e7c2726251a20ee7966f413a1. This supersedes the earlier local-check limitation. Artistic review, live controls and engine testing remain incomplete.
+
+[Check result](https://github.com/dann3wman/JRPG-Ito/actions/runs/49471993955/job/152294371050). All17 published files matched local Git blob hashes exactly. No originals or unrelated assets were changed.
