@@ -20,6 +20,15 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-15 · Miren · Jump recovery
+- **Reported problem:** MJ06 spread-leg recoil holds until an abrupt MJ01 switch at3300ms; prior December1 review left this unresolved.
+- **Original generation:** six64×64 poses; return2550–3300ms always used pose5 despite the decelerating arc.
+- **Root cause:** clip motion, missing recovery pose selection within the return phase.
+- **Solution implemented:** reuse compact MJ04 at3000–3180ms, then MJ01 from3180ms. Preserve all coordinates, contact/cues,4400ms duration and PNG bytes. Artifact commit6a65d181d07545eac77fd60ae19e9950d8183017; draft PR112.
+- **ChatGPT revision:** no raster regeneration. Source identity and all six cells preserved.
+- **Verification:** 4401 integer-ms states checked, only300 pose states changed; native bounds/alpha/palette/4x and GIF duration checks pass. All six poses and recovery stills inspected, live playback sampled at1x/0.5x. Continuous artistic review, engine testing and complete current-head repository checks remain outstanding.
+- **Rule for next time:** inspect pose selection through the deceleration phase, not only anchor continuity. Reuse an existing suitable silhouette before adding indiscriminate frames, and keep partial playback evidence distinct from motion approval.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
@@ -315,3 +324,4 @@ New generated actor and ward sources retain their originals in `assets/party-fx/
 - **Solution implemented:** shared continuous-idle/action sampling, 160 ms interruption blend, 120/220 ms action edge envelopes, cached position/velocity seam correction and whole-cycle warps. Visible frames up to 250 ms retain elapsed time; suspension pauses visual clocks. Ghost history is clamped to the action's past. Bounds sample all body clips. Smoothing is consistent and isolated part canvases have two-pixel padding. Sheets are decoded and parts prewarmed before battle; low detail reduces decorative cost without changing bone poses or duration. bodyB now uses pivot `[90,140]` and attachment `[140,269]`, preserving its rest placement. Whisperer upper-arm fit changed from `[212,212,32,0.66,false]` to `[224,199,16,0.86,false]`; forearm fit from `[286,190,-55,0.62,false]` to `[282,205,0,0.86,false]`, with elbow pivot `[36,108]` replacing `[90,120]`. Ostrel smoke uses a two-second sine drift. Undertow overshoots to 1.12 with a 90 ms tail/fin lag; hair and ancestors settle after impact; Offbeat retains a brief 60 ms snap.
 - **Verification:** Node checks sample all 22 rigs / 88 clips, including six shared battle rigs, loop derivatives, action boundaries and interrupted transitions. Chromium checks render all clips and exercise controls, missing-sheet fallback, reduced motion, suspension and a six-rig CPU-throttled profile. `snap.js` supports seam, extrema and continuous-idle sequence captures. Attachment-box warnings remain visual review prompts; they do not establish a missing painted joint. Performance results are machine-specific.
 - **Rule for next time:** keep preview and battle sampling in parity, compare seam velocity as well as pose, and test transitions at a nonzero idle phase. Do not use still samples as proof of frame pacing. Preserve intentional discontinuities inside horror clips; correct accidental wrap and transition discontinuities.
+

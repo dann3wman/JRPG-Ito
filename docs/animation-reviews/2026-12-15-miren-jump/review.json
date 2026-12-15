@@ -1,0 +1,172 @@
+{
+  "review_date_local": "2026-12-15",
+  "character": "Miren",
+  "sequences": [
+    "Jump: hover, coil, ascend, suspend, dive, contact, recoil, return, hover"
+  ],
+  "status": "recovery_choreography_corrected_partial_review_not_approved",
+  "output_version": "v04",
+  "selection": "Least-recently-reviewed named character in Library rotation v41, last reviewed December1. Known abrupt recoil-to-hover change prioritized. Open PR99 covers Quick Hit, not Jump; open PRs through111 inspected. No pending Jump correction found.",
+  "source": {
+    "repository": "dann3wman/JRPG-Ito",
+    "default_branch": "ccr-d8829a5a-ays4x1",
+    "default_head": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+    "path": "assets/player-sheets/miren-jump-v03/poses.png",
+    "library_file_id": "libfile_53187fce6504819180fbda566f8b1746",
+    "library_filename": "miren_jump_v02_poses.png",
+    "sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+    "reconciliation": "Actual Library and current repository PNG bytes match exactly. v03 renderer/rebuild/target Git object hashes also matched current default. No source conflict for selected package. Library rotation has41 prior entries; repository has34. Preserve each independently, do not overwrite either history."
+  },
+  "geometry": {
+    "sheet": [
+      192,
+      128
+    ],
+    "cell": [
+      64,
+      64
+    ],
+    "grid": [
+      3,
+      2
+    ],
+    "pivot": [
+      32,
+      56
+    ],
+    "order": [
+      "MJ01 hover",
+      "MJ02 coil",
+      "MJ03 ascend",
+      "MJ04 suspend",
+      "MJ05 dive",
+      "MJ06 recoil"
+    ],
+    "duration_ms": 4400,
+    "loop": false,
+    "preview_gif_loop_only": true
+  },
+  "defects": [
+    "MJ06 spread-leg recoil held through return until abrupt MJ01 switch at3300ms.",
+    "Six-pose study still has coarse head/weapon and costume/volume transitions; canonical identity remains provisional."
+  ],
+  "changes": [
+    "Reuse MJ04 for3000\u20133180ms and MJ01 from3180ms, giving180ms compact recovery and120ms hover settling before3300ms completion.",
+    "Preserve PNG bytes, palette, cell order/count/pivots, stage positions, target recoil, impact synchronization, cues and total4400ms.",
+    "Create v04 package, full staged before/after GIFs, editable renderer/export scripts and self-contained review HTML. v03 untouched."
+  ],
+  "inspection": {
+    "frames": "All six enlarged native poses and before/after recovery states at2967,3100,3233ms visually inspected. Coil provides anticipation, ascent/dive establish spear-first silhouette, suspension is intended held timing. Airborne character has no planted-foot phase. v03 target-following contact retained. Compact MJ04 reduces the direct spread-leg-to-hover silhouette jump. Weapon/head transitions remain coarse and are not approved.",
+    "playback": "Published normal and0.5x staged GIFs loaded and sampled live. Observed normal return2867ms/finalhover3867ms and slow recoil2633ms/coil600ms. Samples are actual playback observations but do not establish continuous inspection of every transition.",
+    "reference": "Inspected existing static contact-sheet samples from20150123_0qY82e8qugk.mp4 for preparation/hold rhythm. Continuous reference playback not completed; no timing copied."
+  },
+  "validation": {
+    "asset": {
+      "native_sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+      "native_unchanged": true,
+      "sheet": [
+        192,
+        128
+      ],
+      "cell": [
+        64,
+        64
+      ],
+      "count": 6,
+      "opaque_colours": 21,
+      "binary_alpha": true,
+      "safe_padding_8px": true,
+      "bounds": [
+        [
+          20,
+          18,
+          45,
+          51
+        ],
+        [
+          14,
+          21,
+          48,
+          48
+        ],
+        [
+          16,
+          11,
+          44,
+          51
+        ],
+        [
+          24,
+          16,
+          45,
+          51
+        ],
+        [
+          14,
+          17,
+          47,
+          52
+        ],
+        [
+          19,
+          16,
+          45,
+          48
+        ]
+      ],
+      "nearest4x": true,
+      "normal_ms": 4400,
+      "slow_ms": 8800,
+      "preview_frames": 132,
+      "preview_fps": 30,
+      "gif_timing": "30/30/40ms cadence approximates30fps; slow doubles every exposure",
+      "artistic_approval": false,
+      "engine_tested": false
+    },
+    "motion": {
+      "integer_ms_states_checked": 4401,
+      "changed_pose_states": 300,
+      "changed_interval_ms": [
+        3000,
+        3300
+      ],
+      "all_coordinates_cues_and_contact_unchanged": true,
+      "all_states_outside_interval_identical": true,
+      "artistic_approval": false,
+      "engine_tested": false
+    },
+    "continuous_playback_verified": false,
+    "live_samples_inspected": true,
+    "engine_tested": false,
+    "production_pass": false
+  },
+  "repository_checks": "tools/check.sh passed on available older checkout5c6e4bfc55362271e12bc15a57238a4fc0b061b1 only. Not current-default validation. Normal Git fetch failed: SSL certificate problem: self-signed certificate in certificate chain. Connected GitHub API used for exact-head source inspection and publication; certificate validation was not bypassed.",
+  "remaining_issues": [
+    "Full continuous motion inspection, live HTML controls, artistic cleanup of head/spear/volume transitions remain incomplete.",
+    "Study silver hair/oxblood costume differs from canonical pale-gold hair/red armor; preserve source identity, not canonical-approved art.",
+    "Standalone six-pose study not installed or tested in54-frame engine contract. Five airborne turn slots remain scheduler-driven;700ms preview suspension is not engine timing.",
+    "Full repository check against complete current-head checkout not completed."
+  ],
+  "branch": "animation-review/2026-12-15-miren-jump",
+  "commit_sha": "6a65d181d07545eac77fd60ae19e9950d8183017",
+  "commit_role": "Artifact commit; later documentation commit records this review without self-referential SHA.",
+  "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/112",
+  "pr_number": 112,
+  "pr_draft": true,
+  "library_outputs": {
+    "poses.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-99b54605e9ac81919ba6b000b0e456d0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "poses.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-f1e1103c49288191b0b5c5c5fd574f0f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timeline.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-8c473f99804081918a20b8b176eba3da_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "render.js": "https://chatgpt.com/library?file_id=libfile_fde3_f-4244f082c1108191a350deec81267d33_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "rebuild.cjs": "https://chatgpt.com/library?file_id=libfile_fde3_f-9f79f8f6e444819180544646806d4f40_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "export.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-a973d8b61a488191ba8921fe7fca619c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "jump.before-after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-33d3b882ce5c81918be00285d4faa2a6_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "jump.before-after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-5a1c615d38008191a92975efc267f773_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "recovery-comparison.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-e897f5950e908191ba8b0063479d161d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "review.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-0d141bf6ebe081919c156ec6e208fb70_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "asset-validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-079adab4a6e08191802d65cf079ee9ab_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "motion-validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-b19fcfc5f3608191bddb80667ec235cb_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "miren-jump-review-2026-12-15.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-fc7792f7ff1481918921346c41ab7a43_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "next_selection": "Rotate to next least-recently-reviewed eligible character. Reuse branch/PR112 for retries of this review; do not count partial review as pass or repeat this recovery correction."
+}
