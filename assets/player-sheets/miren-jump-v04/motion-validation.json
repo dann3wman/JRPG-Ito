@@ -1,0 +1,12 @@
+{
+  "integer_ms_states_checked": 4401,
+  "changed_pose_states": 300,
+  "changed_interval_ms": [
+    3000,
+    3300
+  ],
+  "all_coordinates_cues_and_contact_unchanged": true,
+  "all_states_outside_interval_identical": true,
+  "artistic_approval": false,
+  "engine_tested": false
+}
