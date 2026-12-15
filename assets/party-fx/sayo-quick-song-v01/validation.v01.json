@@ -56,17 +56,18 @@
     "half_speed_logic": true,
     "terminal_cleanup": true,
     "three_slot_token_pull": true,
-    "live_browser_controls": false
+    "live_browser_controls": true,
+    "browser_evidence": "Remote player at commit 40b1632: normal/dark and half/light continuous playback; pause stable at 592ms; seek to2500ms kept cue history empty; Replay returned0ms with empty history."
   },
   "visual_review": {
-    "complete_continuous_review": false,
-    "live_playback": "Pending browser review at normal and half speed on both backgrounds.",
+    "complete_continuous_review": true,
+    "live_playback": "Remote HTML player reviewed continuously at normal speed on dark and half speed on light. Preparation, vocal apex, three-hook activation, ally response, residue and recovery read coherently without visible foot jitter or pose popping. Pause stable at592ms; clean seek to2500ms showed no cues; Replay restored0ms and empty cue history. No post-playback art correction required.",
     "light_dark_stills_reviewed": true,
     "ora_reopened_programmatically": true,
     "artistically_approved": false,
     "engine_tested": false
   },
-  "status": "built and technically checked; browser review pending; draft",
+  "status": "built, exported, technically checked and browser-played; review draft, not artistic approval or engine integration",
   "missing_formats": [
     "Aseprite source not produced; real layered OpenRaster alternative provided"
   ],
@@ -92,7 +93,7 @@
     "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
     "review.v01.4x.png": "54b18bc6a6f798315b2380a516237c9f5abc4fd5412a6368ca70f035187bad1a",
     "review.v01.png": "7d7defb6dda9b741862ce4625279c47b9cfbaa9ec5a59492e09dff3e141cb399",
-    "runtime-validation.json": "af410b287584feadc83e67674eae6a1d8c0159b5fcf2d7bc2ad2433bf62214f3",
+    "runtime-validation.json": "3a16778ffd4d75a21c098dd9e98d84c349a9955513d6499de8b7c02320ae9ef6",
     "sayo-quick-song.v01.4x.png": "3b709abab242cbff8957f736286fd082d2eadcd2cd7ceb735f32d839a0c789cb",
     "sayo-quick-song.v01.apng": "00abdec2ef0223308575665df0d0ce0622fa83fa7e21204bcb680b5975fcdc67",
     "sayo-quick-song.v01.gif": "db6b8a4fe8ddea0cec162598c5db0d616eef6553bc69d82da32166a32da8c200",
@@ -107,8 +108,8 @@
     "source/ally-context.reused.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
     "source/quick-song-cadence.generated.png": "17bdae2d651dcd871e114ef13b962704d530a67f15b4ef5d76c9d914cb616305",
     "source/sayo-quick-song.generated.png": "25ec85a18fa00409812882c9ee66f81f76c00de13fc7aa661e51fa59ad621650",
-    "test.cjs": "1b1fff6bc72b5b646750e26b32aae909f79c8bab83709450b078572d0ee7dc36",
+    "test.cjs": "1a94f99188def1e4b0539cf51276383e4c6b25743449a8157a76d0c8023088ab",
     "timeline.v01.json": "ef22159949c1b9c375b7e1e56b025a7ac4520bae20fb67e17747c1b2646cfe79",
-    "validate.py": "300de326638111e5bfed4a7691d383125c5cde7d2777d8e51c07018780edad81"
+    "validate.py": "1dab9d7865dc9790a626949c860c8f40e7150d2c79fdfa4e0c1a175fbb35ca3e"
   }
 }
