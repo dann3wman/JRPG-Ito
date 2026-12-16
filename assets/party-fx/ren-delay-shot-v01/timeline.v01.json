@@ -628,8 +628,28 @@
         0
       ]
     ],
-    "shot": "muzzle(246,139) to contact(104,150) during1500..1600ms; effect follows target thereafter",
-    "interpolation": "smoothstep integer native pixels"
+    "shot": "muzzle held at (250,135) during1500..1550ms; projectile travels to (104,150) during1550..1600ms; target-follow thereafter",
+    "interpolation": "smoothstep integer native pixels",
+    "shot_x_keys": [
+      [
+        1550,
+        250
+      ],
+      [
+        1600,
+        104
+      ]
+    ],
+    "shot_y_keys": [
+      [
+        1550,
+        135
+      ],
+      [
+        1600,
+        150
+      ]
+    ]
   },
   "layers": [
     {
@@ -687,6 +707,13 @@
     "exported": true,
     "technically_checked": true,
     "artistically_approved": false,
+    "engine_tested": false
+  },
+  "review": {
+    "integration_date": "2026-12-08",
+    "correction_source": "assets/player-sheets/ren-delay-shot-v02/render.v02.js",
+    "actor_pixels_changed": false,
+    "live_playback_inspected": false,
     "engine_tested": false
   }
 }
