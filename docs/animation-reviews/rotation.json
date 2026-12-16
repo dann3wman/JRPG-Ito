@@ -104,7 +104,7 @@
       "reviewed_at_utc": "2026-11-06T04:45:26.892342+00:00",
       "character": "Natsu",
       "source_library_file_id": "libfile_e687144b34488191bac515e07c4176f7",
-      "source_name": "Natsu’s Haloed Healer Sprite Sheet.png",
+      "source_name": "Natsu\u2019s Haloed Healer Sprite Sheet.png",
       "source_version": "Exact source SHA256 retained; numeric source revision unavailable",
       "source_sha256": "2bffcf6cd43b1fe6baa7b8700c9b9d1479a24efd0a935e83c609e6992f363d8c",
       "selection_reason": "Unreviewed full 54-pose sheet distinct from earlier Cure prototype; prior character Kiri. Other resolved candidates mixed-character or enemy rig sheets.",
@@ -4738,7 +4738,7 @@
         "output_opaque_colors": 5994
       },
       "repository_checks": "tools/check.sh passed; existing2 drift warnings and unrelated creature art advisories.",
-      "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12–15.5s; not live playback or measured rhythm.",
+      "reference_inspection": "Eight static samples of supplied20150123_0qY82e8qugk.mp4 at12\u201315.5s; not live playback or measured rhythm.",
       "remaining_issues": [
         "Live before/after playback unavailable: cloud player ERR_CONNECTION_REFUSED, failed-page observation denied by URL policy.",
         "5994-colour source shading and head/hair/hand/boot volume drift remain; no professional-animation pass.",
@@ -4897,6 +4897,50 @@
       "publication_status": "Draft required. Final commit SHA and PR URL recorded in persistent Library rotation after publication.",
       "persistent_rotation_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-e3bd1f9d5db0819185bc1c703e5bf682_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
       "next_selection": "Rotate to next eligible character; do not repeat this boot-pixel repair or count this partial review as a pass."
+    },
+    {
+      "review_id": "2026-12-06-goku-quake-followup",
+      "date": "2026-12-06",
+      "character": "Goku",
+      "selected_sheet_count": 1,
+      "source_path": "assets/party-fx/goku-quake-v01/goku-casting.v01.png",
+      "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+      "source_sha256": "e7f2087312d7c409fd775312967be40a69efbea1187c32d019d3c2476437949c",
+      "source_parity": "Default source matches pinned PR52 and previous review hash; no matching native Library sheet resolved. Library/repository byte parity unknown.",
+      "selection": "Least recently reviewed named character in Library rotation v34. All previous PRs now merged; fresh open PR list empty.",
+      "sequences": [
+        "Quake: GQ01..GQ08,GQ01; 3600ms one-shot, slow 7200ms"
+      ],
+      "pixel_changes": 0,
+      "timing_changes": false,
+      "status": "partial_static_review_no_artistic_pass",
+      "changes": [
+        "Built self-contained normal/half-speed frame comparison player with pose stepping, seek and light/dark backgrounds.",
+        "Added enlarged hood continuity diagnostic. No speculative art correction."
+      ],
+      "validation": [
+        "All eight poses and hood crops inspected as stills",
+        "Prior evidence rebuilt from current default source; outputs byte-identical",
+        "Exact decoded GIF pixels/delays, palette/alpha/bounds, fixed boots and ORA recomposition pass",
+        "Player control logic tests pass with mocked canvas; not browser playback",
+        "tools/check.sh exit0; pre-existing drift and attachment warnings retained"
+      ],
+      "live_playback_inspected": false,
+      "production_pass": false,
+      "remaining_issues": [
+        "Live playback inaccessible: native computer APIs disabled; previously denied cloud-local route not retried or bypassed.",
+        "Hood/face/claw/cord continuity and GQ03-to-GQ04 spacing need artistic motion review; no safe pixel repair established.",
+        "No fresh reference-video rhythm review; actor-only evidence cannot validate stone impact at1500ms or engine compatibility."
+      ],
+      "outputs": {
+        "goku-frame-review.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-739569bec6508191a73093a63823cea8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "goku-head-continuity.6x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-f105d0e50e088191bb8e520f14761b79_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "build-inspector.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-c13001ac464c819180252ea541ec749d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "test-player.cjs": "https://chatgpt.com/library?file_id=libfile_fde3_f-4b3ac8672a888191b40398f20a505c92_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-082f020f71d0819189129bbbbbbbd049_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "branch": "animation-review/2026-12-06-goku-quake",
+      "next_selection": "Rotate to another character. Do not repeat this diagnostic-only review without new source changes or restored playback capability."
     }
   ]
 }
