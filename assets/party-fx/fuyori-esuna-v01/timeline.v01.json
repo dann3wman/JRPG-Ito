@@ -1,0 +1,718 @@
+{
+  "action": "Fuyori: Esuna",
+  "version": 1,
+  "duration_ms": 4400,
+  "fps": 60,
+  "loop": false,
+  "preview_loop": "none; Replay resets actors, effects and cue history",
+  "gameplay_policy": "one-shot; hold ready at 4400ms until battle regains control",
+  "terminal": "effect hidden; Fuyori ready; target recovered",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "caster_feet": [
+      270,
+      180
+    ],
+    "target_feet": [
+      112,
+      180
+    ],
+    "effect_pivot": [
+      112,
+      132
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "fuyori-esuna-cast": {
+      "file": "fuyori-esuna-cast.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#D4C1B0",
+        "#AB9684",
+        "#8E7A68",
+        "#817060",
+        "#6F6053",
+        "#5F5249",
+        "#574D46",
+        "#534842",
+        "#4D443F",
+        "#49403C",
+        "#463D38",
+        "#413A36",
+        "#3D3633",
+        "#3A3330",
+        "#36302E",
+        "#342E2B",
+        "#312B29",
+        "#2D2827",
+        "#282322",
+        "#1F1C1B",
+        "#181515",
+        "#141111",
+        "#110F0F",
+        "#0C0A0B"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "FE01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            19,
+            66,
+            86
+          ],
+          "state": "ready"
+        },
+        {
+          "id": "FE02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            32,
+            19,
+            67,
+            86
+          ],
+          "state": "brace and open"
+        },
+        {
+          "id": "FE03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            27,
+            19,
+            66,
+            86
+          ],
+          "state": "raise vial"
+        },
+        {
+          "id": "FE04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            19,
+            65,
+            86
+          ],
+          "state": "guide thread"
+        },
+        {
+          "id": "FE05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            17,
+            19,
+            66,
+            86
+          ],
+          "state": "activate"
+        },
+        {
+          "id": "FE06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            19,
+            19,
+            68,
+            86
+          ],
+          "state": "hold follow-through"
+        },
+        {
+          "id": "FE07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            32,
+            19,
+            66,
+            86
+          ],
+          "state": "cork vial"
+        },
+        {
+          "id": "FE08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            19,
+            66,
+            86
+          ],
+          "state": "lower"
+        }
+      ]
+    },
+    "esuna-unbinding": {
+      "file": "esuna-unbinding.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#F0EBDF",
+        "#D5CDC2",
+        "#C0B5AD",
+        "#B8B0A8",
+        "#B4A8A1",
+        "#AAA19C",
+        "#A49690",
+        "#95908D",
+        "#92827E",
+        "#827C7B",
+        "#836A69",
+        "#6F6666",
+        "#765354",
+        "#5D4E4F",
+        "#52383B",
+        "#311B20"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "EU01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            27,
+            27,
+            101,
+            100
+          ],
+          "state": "thread finds masks"
+        },
+        {
+          "id": "EU02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            25,
+            26,
+            103,
+            103
+          ],
+          "state": "afflictions legible"
+        },
+        {
+          "id": "EU03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            15,
+            110,
+            114
+          ],
+          "state": "ring forms"
+        },
+        {
+          "id": "EU04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            21,
+            9,
+            108,
+            118
+          ],
+          "state": "masks lift"
+        },
+        {
+          "id": "EU05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            16,
+            109,
+            112
+          ],
+          "state": "ivory activation"
+        },
+        {
+          "id": "EU06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            15,
+            14,
+            114,
+            114
+          ],
+          "state": "moths fracture"
+        },
+        {
+          "id": "EU07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            16,
+            14,
+            113,
+            114
+          ],
+          "state": "fragments spiral"
+        },
+        {
+          "id": "EU08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            30,
+            32,
+            98,
+            96
+          ],
+          "state": "clean residue"
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 350
+    },
+    {
+      "frame": 1,
+      "ms": 300
+    },
+    {
+      "frame": 2,
+      "ms": 350
+    },
+    {
+      "frame": 3,
+      "ms": 450
+    },
+    {
+      "frame": 4,
+      "ms": 500
+    },
+    {
+      "frame": 5,
+      "ms": 450
+    },
+    {
+      "frame": 6,
+      "ms": 350
+    },
+    {
+      "frame": 7,
+      "ms": 350
+    },
+    {
+      "frame": 0,
+      "ms": 1300
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 350
+    },
+    {
+      "frame": 1,
+      "ms": 350
+    },
+    {
+      "frame": 2,
+      "ms": 400
+    },
+    {
+      "frame": 3,
+      "ms": 400
+    },
+    {
+      "frame": 4,
+      "ms": 250
+    },
+    {
+      "frame": 5,
+      "ms": 350
+    },
+    {
+      "frame": 6,
+      "ms": 350
+    },
+    {
+      "frame": 7,
+      "ms": 250
+    }
+  ],
+  "effect_start_ms": 700,
+  "effect_hide_ms": 3400,
+  "cues": [
+    {
+      "name": "vial_open",
+      "ms": 550,
+      "kind": "visual"
+    },
+    {
+      "name": "status_clear",
+      "ms": 2200,
+      "kind": "gameplay",
+      "count": 1,
+      "statuses": [
+        "Silence",
+        "Paralyze",
+        "Confuse"
+      ]
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3400,
+      "kind": "visual"
+    },
+    {
+      "name": "action_complete",
+      "ms": 4400,
+      "kind": "visual"
+    }
+  ],
+  "gameplay_events": "Exactly one status_clear cue. No HP, MP, damage, balance, or duration change.",
+  "motion": {
+    "caster": "fixed integer position; distinct drawn poses and held exposures",
+    "target_x_keys": [
+      [
+        0,
+        112
+      ],
+      [
+        2199,
+        112
+      ],
+      [
+        2200,
+        109
+      ],
+      [
+        2380,
+        114
+      ],
+      [
+        2850,
+        112
+      ],
+      [
+        4400,
+        112
+      ]
+    ],
+    "target_y_keys": [
+      [
+        0,
+        180
+      ],
+      [
+        2199,
+        180
+      ],
+      [
+        2200,
+        178
+      ],
+      [
+        2550,
+        176
+      ],
+      [
+        3100,
+        180
+      ],
+      [
+        4400,
+        180
+      ]
+    ],
+    "effect": "target-centred authored drawings; no random offsets",
+    "interpolation": "smoothstep, rounded to native integer pixels"
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "target and caster",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "esuna unbinding",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "reuse": {
+    "kuro-ally.reused.png": "unchanged target context copied from natsu-cura-v01",
+    "runtime": "deterministic scene choreography adapted from established party-fx package structure"
+  },
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}
