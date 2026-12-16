@@ -53,6 +53,11 @@ for i,im in enumerate(actor):
 sole=actor[0].crop((30,80,66,86))
 for im in actor: im.paste(sole,(30,80))
 actor,pal_actor=palette_map(actor,24)
+# Retain the reviewed SS02/03/04/06 hair-tip connections on every rebuild.
+# Coordinates are native cell pixels; reuse each adjacent strand's own colour.
+for i,x,y,sx,sy in [(1,64,42,65,42),(2,65,42,66,42),
+                   (3,66,42,67,42),(5,69,40,70,40)]:
+    actor[i].putpixel((x,y),actor[i].getpixel((sx,sy)))
 
 fx=[]
 for i,src in enumerate(source_cells('shell-membrane.generated.png')):

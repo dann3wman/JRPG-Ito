@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Miren Quick Hit v01</title>
+<style>
+body{margin:0;background:#0b1115;color:#d7cec5;font:14px ui-monospace,monospace}main{max-width:1600px;margin:auto;padding:16px}.stage{overflow:auto;border:1px solid #39464d;background:#101d26}canvas{display:block;width:1536px;height:864px;image-rendering:pixelated}.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:12px 0}button,select,input{font:inherit;background:#202b31;color:#eee;border:1px solid #59666c;padding:6px}input[type=range]{width:360px}.status{white-space:pre-wrap;background:#12191d;padding:10px;border:1px solid #2b383e}.note{color:#aeb8bd}
+</style></head><body><main>
+<h1>Miren: Quick Hit v01</h1><p class="note">Standalone one-shot battle test. Pixel layers render at exact 4x nearest-neighbor. The target is labeled placeholder context.</p>
+<div class="bar"><button id="replay">Replay</button><button id="pause">Pause</button><label>Speed <select id="speed"><option value="1">Normal</option><option value="0.5">Half</option></select></label><label>Background <select id="bg"><option value="dark">Dark</option><option value="light">Light</option></select></label><input id="seek" type="range" min="0" max="3800" value="0" step="1"></div>
+<div class="stage"><canvas id="scene" width="384" height="216"></canvas></div><div id="status" class="status"></div>
+<p><a href="miren-quick-hit.v01.mp4" download>Download rendered MP4</a> · <a href="timeline.v01.json">Timeline/import JSON</a> · <a href="validation.v01.json">Validation</a></p>
+</main><script src="render.js"></script><script>
+const files=['miren-quick-hit-actor.v01.png','miren-quick-hit-effects.v01.png','target-context.png'];
+const load=src=>new Promise((ok,no)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=no;i.src=src});
+Promise.all([fetch('timeline.v01.json').then(r=>r.json()),...files.map(load)]).then(([meta,actor,fx,target])=>{
+ const view=MirenQuickHit.create(scene,{actor,fx,target},meta),play=new MirenQuickHit.Playback(meta);let last=performance.now(),speed=1;
+ function draw(){const s=view.render(play.time,bg.value);seek.value=play.time;status.textContent=`${Math.round(play.time)} ms / ${meta.duration_ms} ms  ·  ${s.phase}\nCues: ${play.history.join(', ')||'none'}\nGameplay: one Delay cue; preview does not mutate CTB order.`;}
+ function loop(now){const dt=now-last;last=now;if(play.playing)play.tick(dt*speed);draw();requestAnimationFrame(loop)}
+ replay.onclick=()=>play.replay();pause.onclick=()=>play.playing=!play.playing;speed.onchange=()=>speed=Number(speed.value);seek.oninput=()=>{play.playing=false;play.seek(Number(seek.value));draw()};bg.onchange=draw;draw();requestAnimationFrame(loop);
+});
+</script></body></html>

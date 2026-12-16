@@ -1,0 +1,778 @@
+{
+  "action": "Goku: Howl",
+  "version": 1,
+  "duration_ms": 4200,
+  "fps": 60,
+  "loop": false,
+  "terminal": "apparition and status light hidden; Goku ready; all target placeholders settled",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      280,
+      180
+    ],
+    "effect_pivot": [
+      120,
+      142
+    ],
+    "target_feet": [
+      [
+        88,
+        180
+      ],
+      [
+        120,
+        164
+      ],
+      [
+        152,
+        180
+      ]
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "goku-howlcast": {
+      "file": "goku-howlcast.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#EFD6BA",
+        "#C8AA89",
+        "#B79674",
+        "#A88C6B",
+        "#9F8162",
+        "#97775A",
+        "#856E54",
+        "#7B624B",
+        "#6E5F4B",
+        "#685444",
+        "#5A4F42",
+        "#55493E",
+        "#4E443A",
+        "#483E36",
+        "#403C36",
+        "#3D3630",
+        "#363330",
+        "#332F2B",
+        "#2E2B28",
+        "#2A2623",
+        "#272522",
+        "#232220",
+        "#201F1D",
+        "#1B1918"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "GH01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            11,
+            72,
+            86
+          ],
+          "state": "ready"
+        },
+        {
+          "id": "GH02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            12,
+            71,
+            86
+          ],
+          "state": "draw breath"
+        },
+        {
+          "id": "GH03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            26,
+            11,
+            71,
+            86
+          ],
+          "state": "open chest"
+        },
+        {
+          "id": "GH04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            14,
+            9,
+            80,
+            86
+          ],
+          "state": "release howl"
+        },
+        {
+          "id": "GH05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            14,
+            9,
+            85,
+            86
+          ],
+          "state": "howl apex"
+        },
+        {
+          "id": "GH06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            16,
+            11,
+            83,
+            86
+          ],
+          "state": "sustain"
+        },
+        {
+          "id": "GH07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            23,
+            13,
+            77,
+            86
+          ],
+          "state": "exhale recoil"
+        },
+        {
+          "id": "GH08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            28,
+            12,
+            74,
+            86
+          ],
+          "state": "settle"
+        }
+      ]
+    },
+    "howl-apparition": {
+      "file": "howl-apparition.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#DFD0D1",
+        "#BDAAAF",
+        "#A48F99",
+        "#97818E",
+        "#927C89",
+        "#8E7986",
+        "#8B7684",
+        "#887381",
+        "#856F7E",
+        "#806C7A",
+        "#7D6776",
+        "#786372",
+        "#725D6B",
+        "#675360",
+        "#5B4954",
+        "#4C3C45"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "HF01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            47,
+            51,
+            85,
+            77
+          ],
+          "state": "breath knot"
+        },
+        {
+          "id": "HF02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            37,
+            40,
+            101,
+            88
+          ],
+          "state": "small jaw"
+        },
+        {
+          "id": "HF03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            29,
+            108,
+            96
+          ],
+          "state": "opening jaw"
+        },
+        {
+          "id": "HF04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            11,
+            20,
+            116,
+            106
+          ],
+          "state": "apparition apex"
+        },
+        {
+          "id": "HF05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            15,
+            23,
+            109,
+            113
+          ],
+          "state": "crossing bands"
+        },
+        {
+          "id": "HF06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            16,
+            31,
+            109,
+            103
+          ],
+          "state": "weakening collar"
+        },
+        {
+          "id": "HF07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            14,
+            31,
+            111,
+            107
+          ],
+          "state": "broken collar"
+        },
+        {
+          "id": "HF08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            28,
+            44,
+            97,
+            97
+          ],
+          "state": "residue"
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 400
+    },
+    {
+      "frame": 1,
+      "ms": 300
+    },
+    {
+      "frame": 2,
+      "ms": 300
+    },
+    {
+      "frame": 3,
+      "ms": 280
+    },
+    {
+      "frame": 4,
+      "ms": 600
+    },
+    {
+      "frame": 5,
+      "ms": 300
+    },
+    {
+      "frame": 6,
+      "ms": 320
+    },
+    {
+      "frame": 7,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1400
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 180
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 250
+    },
+    {
+      "frame": 3,
+      "ms": 350
+    },
+    {
+      "frame": 4,
+      "ms": 400
+    },
+    {
+      "frame": 5,
+      "ms": 420
+    },
+    {
+      "frame": 6,
+      "ms": 320
+    },
+    {
+      "frame": 7,
+      "ms": 280
+    }
+  ],
+  "effect_start_ms": 900,
+  "effect_hide_ms": 3300,
+  "cues": [
+    {
+      "name": "breath",
+      "ms": 700
+    },
+    {
+      "name": "howl",
+      "ms": 900
+    },
+    {
+      "name": "attack_down",
+      "ms": 1900,
+      "targets": "all enemies",
+      "rule": "attack -20% for 3 target turns"
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3300
+    },
+    {
+      "name": "action_complete",
+      "ms": 4200
+    }
+  ],
+  "gameplay_events": "The standalone preview dispatches one attack_down cue only. It does not alter combat stats, status duration, HP or balance.",
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        280
+      ],
+      [
+        4200,
+        280
+      ]
+    ],
+    "effect_x_keys": [
+      [
+        900,
+        250
+      ],
+      [
+        1080,
+        235
+      ],
+      [
+        1280,
+        205
+      ],
+      [
+        1530,
+        160
+      ],
+      [
+        1880,
+        120
+      ],
+      [
+        3300,
+        120
+      ]
+    ],
+    "effect_y_keys": [
+      [
+        900,
+        138
+      ],
+      [
+        1280,
+        136
+      ],
+      [
+        1530,
+        142
+      ],
+      [
+        3300,
+        142
+      ]
+    ],
+    "target_group_x_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        1880,
+        0
+      ],
+      [
+        2020,
+        -4
+      ],
+      [
+        2400,
+        -2
+      ],
+      [
+        2750,
+        0
+      ],
+      [
+        4200,
+        0
+      ]
+    ],
+    "target_group_y_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        1880,
+        0
+      ],
+      [
+        2040,
+        -3
+      ],
+      [
+        2400,
+        1
+      ],
+      [
+        2750,
+        0
+      ],
+      [
+        4200,
+        0
+      ]
+    ],
+    "interpolation": "smoothstep, rounded to native integer pixels; no random shake",
+    "drawn_vs_runtime": "Eight unique actor drawings and eight unique apparition drawings. Runtime only translates the effect, eases one group response, and fades the separate light layer."
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4,
+      "order": 0
+    },
+    {
+      "name": "rear howl light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2,
+      "order": 1
+    },
+    {
+      "name": "targets, actor, apparition and status marks",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4,
+      "order": 2
+    },
+    {
+      "name": "foreground breath light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2,
+      "order": 3
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "source": {
+    "goku_howl_generated_sha256": "f7c485cbea1c9cca830edc31c9b25597c1fc854a4e7b668d4941aa242baa1b40",
+    "howl_apparition_generated_sha256": "d90f2fd35f0473fb6d5464560f578cbab47260f443412e8d0f49dd8a97d63968",
+    "new_drawings": 16,
+    "reused_raster": "target-context.png from Goku Quake v01, displayed three times as labeled secondary placeholders"
+  }
+}

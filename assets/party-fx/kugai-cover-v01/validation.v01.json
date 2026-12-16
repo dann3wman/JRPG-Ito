@@ -1,0 +1,141 @@
+{
+  "actor": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "alpha_values": [
+      0,
+      255
+    ],
+    "safe_bounds": true,
+    "exact_4x": true,
+    "ora_recomposes": true
+  },
+  "ward": {
+    "dimensions": [
+      512,
+      224
+    ],
+    "frames": 8,
+    "alpha_values": [
+      0,
+      255
+    ],
+    "safe_bounds": true,
+    "exact_4x": true,
+    "ora_recomposes": true
+  },
+  "glow": {
+    "dimensions": [
+      512,
+      224
+    ],
+    "partial_alpha_values": 98,
+    "separate_from_pixel_layer": true,
+    "exact_4x_asset_preview": true
+  },
+  "supporting_target": {
+    "reused_project_art": true,
+    "exact_visible_source_pixels": true,
+    "transparent_rgb_normalized": true
+  },
+  "timeline": {
+    "duration_ms": 3800,
+    "actor_total_ms": 3800,
+    "effect_hide_ms": 2420,
+    "cover_events": 1,
+    "preview_only_strikes": 1,
+    "loop": false,
+    "terminal_cleanup": true
+  },
+  "player": {
+    "self_contained": true,
+    "embedded_assets_exact": true,
+    "replay_resets": true,
+    "pause": true,
+    "normal_half_speed": true,
+    "light_dark_backgrounds": true,
+    "seek_does_not_dispatch_gameplay": true,
+    "wall_clock_delta_not_throttled": true
+  },
+  "preview_scaling": {
+    "review_exact_4x": true,
+    "pixel_scene_exact_4x": true,
+    "smooth_scene_layer_explicitly_separate": true
+  },
+  "rendered_animation": {
+    "mp4_frames": 228,
+    "mp4_fps": 60,
+    "mp4_duration_ms": 3800,
+    "apng_frames": 228,
+    "apng_duration_ms": 3800.0000000000005,
+    "apng_plays": 1,
+    "gif_frames": 57,
+    "gif_duration_ms": 3800,
+    "gif_role": "looping 2x review derivative at 15 fps"
+  },
+  "visual_review": {
+    "sampled_stills": [
+      0,
+      350,
+      620,
+      980,
+      1180,
+      1500,
+      1620,
+      2080,
+      2420,
+      2620,
+      3200,
+      3799
+    ],
+    "light_dark_stills_reviewed": true,
+    "continuous_browser_normal": true,
+    "continuous_browser_half_speed": true,
+    "pause_seek_replay_controls_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false,
+    "status": "technical exports and published-browser playback checked; artistic and engine approval pending"
+  },
+  "missing_formats": [],
+  "source_hashes": {
+    "source/kugai-cover-actors.generated.png": "beda36378fb08e161486ec69b63cf09a3f8539fc6a29832b433966d33745063a",
+    "source/kugai-cover-ward.generated.png": "c7a231392854dfe12d04e886fef90cf0d2942ece971e69c394a00292a7c782a3"
+  },
+  "sha256": {
+    "README.md": "b74cadaed51d8010cbf9621f1559dde540697244dd986f1553d39391c9a300bb",
+    "browser-validation.v01.json": "712235f0e9cd9ed3942a34db2ef6df8e0b04a95af8bdddeeaa9b8af776c2a65b",
+    "build.py": "6d559b4bb5421257cc1d401a5565513a103a4ffe24ed2cba34f369555643119f",
+    "kiri-support.v01.png": "49cff0fddaf25ee81c858008f650fd8050fac2ed4bd7419da54aad8eeddce8a8",
+    "kugai-cover-actors.v01.4x.png": "fe72f2d9455b00940218d080b4e83757276e5a016192903384bbbdcc01e33c28",
+    "kugai-cover-actors.v01.ora": "396365e829f5af68ceb564d792d906742471edec1711f40870a7720c9477f0d9",
+    "kugai-cover-actors.v01.png": "95c47e097aae4234a8504ec99783d207b5048a6abec747af2ed6e064ae83e41f",
+    "kugai-cover-glow.v01.4x.png": "6be6b36f720fe6660835c579865be77f077e3e1bf5eb89253c5a5b248ed92e7c",
+    "kugai-cover-glow.v01.png": "10a9d24e970489aad06f9c9195a82f61a9bb5174e41ed96cf68f9e4158f3a0de",
+    "kugai-cover-ward.v01.4x.png": "3495e028ae6271abd4a87b22bd0b3073ea819cdb2e027a408baa8eb30a8cb801",
+    "kugai-cover-ward.v01.ora": "692857c8e5b8c0a5feb68d0afde968932d95a487cf25ef21616061c9d06ae7f4",
+    "kugai-cover-ward.v01.png": "57894c81a40d3d49cd7a08fa4588b280005b280416a666ed439cb646ac83422e",
+    "kugai-cover.v01.apng": "c9c2cc974ad92ffaf0d4114fdd3eb15ad422b1ffcbb94ed381d9a982c67461ef",
+    "kugai-cover.v01.gif": "480257b570395b2439ec48e530b55a24d5e0fcaf26d7f66ace47ffc93542acf3",
+    "kugai-cover.v01.html": "5f512db4e0b48730e8ed8dcd19d3e3a8a7225626053932431d562489acf9d5af",
+    "kugai-cover.v01.mp4": "7f1aba259a5c7ebc45199e069190acba70df006a5acfaa3889aa3ef049a575e0",
+    "player.template.html": "6d04034288ac5ba54ac649c168bdb24d4d0d1ff5c3913f43f08456ebb0f74921",
+    "render-validation.json": "43496beb02e1a3c3e55b824805206eb8a6c742b56d67417ceb4e7d97271ab94d",
+    "render_export.py": "af22c45c658f94903402ec45cdbfb336edff9f2460ba5377ea2a9bb3f621bbf1",
+    "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
+    "review.v01.4x.png": "c885194c02be1947f9f40dca512bce5a3168229282be7f50a2ae1be6e6c0a558",
+    "review.v01.png": "a4bb4485c10603755156693b1a293ffa4a5bfe34b892fdbad95646e1efb605ea",
+    "scene.dark.v01.png": "a02def79276a863d932f8f34f59e331d6b9c985c0f522206845eb57e814088c2",
+    "scene.light.v01.png": "07fdd7d82877e4821a36c23712b5d895c34a637190eeb49bf4aae044eef1fddd",
+    "scene.pixel-4x.v01.png": "007829c1df6a096e321c85614de2d184d41d427a790b97a347870186096d08b7",
+    "scene.pixel-native.v01.png": "d42788b983cc86876b7274478f5b8034a469d94ef8fe3c1969f6a074b6224e6b",
+    "source/creation-prompts.txt": "5018d28a269d1054fcc84c7cfa2028f20e3f24f295d0a08124f41251db25b3eb",
+    "source/kugai-cover-actors.generated.png": "beda36378fb08e161486ec69b63cf09a3f8539fc6a29832b433966d33745063a",
+    "source/kugai-cover-ward.generated.png": "c7a231392854dfe12d04e886fef90cf0d2942ece971e69c394a00292a7c782a3",
+    "source-hashes.v01.json": "9ce4528580a3c16a39acb9741ccb8e893d3b6f40a91b23739c0d2442ad2998f8",
+    "timeline.v01.json": "d4c9f00335174893e16c231b9e4736527d75d45e77a595f093f57dc0310a7adf",
+    "validate.py": "51c38f25cdf705501975056b3f2b3702fa803b44976de08c27c33965cb297099"
+  }
+}

@@ -58,6 +58,22 @@ Answer as a designer: the verdict, the precedent behind it, and the trade-off. B
 
 Newest first. Each entry: the fight, what the numbers or a playtest showed, the cause, what changed (exact values), and the rule it suggests.
 
+### 2026-12-11 · Lake Hen lore
+
+- **Seen:** viewer lore explains the neck rig instead of Chapter3's ranch spiral and silent Bell. **Changed:** visible prose now follows those canonical events; authoring details stay in a comment. No combat or art changes. **Rule:** distinguish a story companion from the ordinary enemy part; Bell's silence does not remove Wet Chick Hum. Live loader and repository checks validate code, not editorial or browser acceptance.
+
+### 2026-12-12 · Hundred Listeners lore
+
+The viewer described a jaw hinge but omitted the monastery and the monks' purpose. Restore Chapter15's setting and the already-dead listeners, preserving the coffin, listening hand and bell. Keep rig mechanics in a source comment. A lore correction does not approve the art or resolve B022/B023 validation.
+
+### 2026-12-13 · Pelt lore
+
+The viewer explained pendulum timing while omitting Chapter4's still-warm hide and temple setting. Restore that identity and the hound/Put On relationship, retaining timing as a comment. Do not imply only Goku can expose it: Put On is the documented fallback. Lore review does not accept B024's outstanding browser check.
+
+### 2026-12-14 · Face Thief lore
+
+The viewer described separate feature bones but omitted the Chapter 18 threat to Ostrel's sleepers and Kiri. Keep the stitched girl, blank head and borrowed features; move the bone detail to a source comment. Ground the lore in the empty houses without repeating the chapter's separate Kiri reveal. This follows the existing bestiary pattern of concrete sightings rather than explanations. No combat or visual data changed. Editorial and browser layout acceptance remain pending.
+
 ### 2026-12-15 · Congregation lore
 
 The viewer described head bones but left the crowd's hostility to Natsu unnamed. Restore the Chapter 21 crowd, square and stare while retaining its banner and fused-body identity. Keep independent head movement in a source comment. Following Hellstar Remina's persecuting-crowd premise, the description names the threat without explaining the fusion. No battle or visual data changed; editorial and browser layout review remain outstanding.

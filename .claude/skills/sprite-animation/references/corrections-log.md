@@ -20,6 +20,124 @@ Copy this block to the top of the Log section and fill in every field.
 
 ## Log
 
+### 2026-12-15 · Shio · Foresee generated-grid registration
+- **Reported problem:** the generated 4x2 sheets were 1774x887, so an importer that assumed evenly divisible source dimensions failed before any atlas could be built. The eight actor keys also had small planted-boot variation.
+- **Original generation:** eight new Shio palm-eye poses and eight broken-turn omen keys were generated on visually regular 4x2 transparent sheets. The first builder inherited a fixed 384x512 source-slot assumption and a copied boot-strip repair from an older action.
+- **Root cause:** tooling assumptions and generated raster registration, not authored motion.
+- **Solution implemented:** derive rounded cell boundaries from the actual sheet width and height, resample every complete slot with one shared transform, and align only the measured lower-foot centroid. Do not copy another action's boot pixels. The resulting eight foot centroids span less than two native pixels and preserve each pose's robe and hand art.
+- **Verification:** source segmentation, binary alpha, 24/16-colour atlases, pivots, safe bounds, exact 4x previews, ORA recomposition, 252-frame renders and decoded outputs pass. Continuous browser playback review is recorded in the package validation.
+- **Rule for next time:** derive generated-grid boundaries from measured sheet dimensions, because a visually regular grid is not guaranteed to divide evenly. Register planted feet by a narrow measured feature and preserve action-specific pixels.
+
+### 2026-12-15 · Sayo · Quick Song context alpha and terminal hold
+- **Reported problem:** automated layer validation found partial alpha in the crisp pixel layer, and the first decode rule incorrectly required the terminal scene to match the opening frame.
+- **Original generation:** the supporting ally was composited at global alpha 0.72 and its reused PNG retained soft alpha. The validation script inherited an initial-pixel parity assertion from a self-target spell even though Quick Song intentionally holds the advanced turn token.
+- **Root cause:** unsuitable compositing rule and an action-inappropriate terminal assertion.
+- **Solution implemented:** threshold the supporting ally at alpha 128 and draw it fully opaque; move all translucency to the separate 768x432 light layer. Replace terminal pixel parity with an explicit three-slot token hold and replay-reset check.
+- **Rule for next time:** pixel-layer validation must include supporting context art. Choose terminal checks from the action's documented cleanup or hold policy instead of inheriting initial-pixel parity.
+
+### 2026-12-15 · Miren · Jump recovery
+- **Reported problem:** MJ06 spread-leg recoil holds until an abrupt MJ01 switch at3300ms; prior December1 review left this unresolved.
+- **Original generation:** six64×64 poses; return2550–3300ms always used pose5 despite the decelerating arc.
+- **Root cause:** clip motion, missing recovery pose selection within the return phase.
+- **Solution implemented:** reuse compact MJ04 at3000–3180ms, then MJ01 from3180ms. Preserve all coordinates, contact/cues,4400ms duration and PNG bytes. Artifact commit6a65d181d07545eac77fd60ae19e9950d8183017; draft PR112.
+- **ChatGPT revision:** no raster regeneration. Source identity and all six cells preserved.
+- **Verification:** 4401 integer-ms states checked, only300 pose states changed; native bounds/alpha/palette/4x and GIF duration checks pass. All six poses and recovery stills inspected, live playback sampled at1x/0.5x. Continuous artistic review, engine testing and complete current-head repository checks remain outstanding.
+- **Rule for next time:** inspect pose selection through the deceleration phase, not only anchor continuity. Reuse an existing suitable silhouette before adding indiscriminate frames, and keep partial playback evidence distinct from motion approval.
+
+### 2026-12-14 · Hisui · Double Cut terminal hold
+- **Reported problem:** continuous normal and half-speed browser playback showed a 1400 ms ready hold after Hisui had already returned home, padding the cleanup.
+- **Original generation:** the final DC01 exposure was 2140 ms in a 4200 ms action; return motion ended at 2800 ms, leaving 1400 ms of static ready pose.
+- **Root cause:** clip motion timing. The terminal verification hold was longer than the visual recovery needed.
+- **Solution implemented:** shorten the final DC01 exposure 2140 to 1540 ms and total duration 4200 to 3600 ms. Preserve both contacts, damage cues, all effect timings, target recoil, travel keys through return, and the 800 ms post-return verification hold.
+- **ChatGPT revision:** none. No source raster or pose changed.
+- **Rule for next time:** inspect the time between return completion and action completion during continuous playback; retain enough terminal hold to verify cleanup without padding the move.
+
+### 2026-12-14 · Hisui · Double Cut afterimage layer
+- **Reported problem:** the first render validation found partial alpha in the native pixel layer at 540 ms.
+- **Original generation:** runtime dash afterimages were drawn into the 384x216 actor/effect canvas at alpha 0.18, 0.30, and 0.16.
+- **Root cause:** draw order and layer ownership. Fractional-opacity ghosts belong to the separately authored smooth trail layer, not the binary-alpha import layer.
+- **Solution implemented:** remove all translucent ghost draws from the pixel canvas and redraw the identical actor frames and offsets on the 768x432 smooth-light canvas. Actor/effect atlas pixels, poses, timing, contacts, and motion keys are unchanged.
+- **ChatGPT revision:** none. The generated raster source was suitable after deterministic cleanup; this defect was runtime compositing.
+- **Rule for next time:** validate composited native alpha before encoding. Any fractional trail or ghost must be assigned to an explicitly smooth/light layer, leaving the crisp import layer binary.
+
+## 2026-12-13: Kuro Drain canonical delivery
+
+Merged actor review72 left the canonical action builder and player on the pre-review raster. Apply the exact KR04 sleeve-pixel repair in the builder, regenerate all delivery formats, and compare the embedded image and decoded previews with the versioned corrected sheet. Do not treat a separate reviewed atlas as integrated until the actual consumer is verified. Full continuous artistic review and engine compatibility remain incomplete.
+
+### 2026-12-13 · Kugai Cover · generated source cleanup and contact readability
+- **Reported problem:** direct source slicing retained partial-alpha haze and uneven occupied heights, the first rendered target contact read as a translucent rectangle rather than a shield impact, and published-browser playback advanced too slowly when requestAnimationFrame was throttled.
+- **Original generation:** two four-by-two generated source sheets supplied eight Kugai poses and eight ward keys. The source sheets used anti-aliased transparency and differently sized drawings; the first renderer added a rectangular 72-alpha contact wash around the target.
+- **Root cause:** generated sheet art needed import cleanup and common registration. The contact defect was renderer tooling, not missing art. The player capped each requestAnimationFrame delta at 50 ms, turning browser throttling into slow motion.
+- **Solution implemented:** threshold actor alpha at 180 and ward alpha at 90, use one fitted scale per sheet, quantize actors to 24 colours and wards to 16, register actor baseline 86 and ward pivot (64,56), and derive the partial-alpha glow as a separately filtered screen layer. Replace the rectangular wash with a deterministic ivory-and-crimson starburst anchored to the ward contact edge. Advance the player from actual elapsed wall time; pause and replay reset the timestamp, so this does not create a resume jump. Set the stopped terminal control label to Play after the 3,800 ms one-shot completes, and restore Pause when Replay starts a new run.
+- **ChatGPT revision:** no regeneration was needed after cleanup; the two generated sheets were retained as source evidence.
+- **Rule for next time:** review the contact silhouette in the composed scene, not only the effect cell. Separate smooth light from crisp import art and use one measured registration policy for a generated sheet.
+
+### 2026-12-12 · Sayo · Haste fork prongs
+- **Reported problem:** SH07 closes the fork tips, SH09 loses the left prong highlight/tip, and SH10 reads as a closed ring during recovery.
+- **Original generation:** twelve independently drawn keys in Haste v01. The upright fork changes topology and contrast while the hand follows its authored arc.
+- **Root cause:** inconsistent equipment raster, separate from intended wrist motion and held singing poses.
+- **Solution implemented:** 16 pixel edits in SH07/09/10, using cap and highlight colours sampled from SH04. Exact coordinates and old/new RGBA values are in assets/player-sheets/sayo-haste-v02/timeline.v02.json; build.py reproduces PNG and matching editable ORA layers. All other pixels and timing are unchanged.
+- **Verification:** all twelve before/after static poses and fork crops inspected. Native bounds, palette, binary alpha, original feet, unchanged regions, ORA recomposition, exact4x and decoded GIF pixels/durations pass. Live normal/slow source samples inspected; revised playback and final checks are recorded in the review. Full artistic continuity and engine compatibility are not approved.
+- **Rule for next time:** compare rigid equipment topology across drawn keys, especially when dark shading hides a prong. Repair the instrument without flattening hand arcs or held poses.
+
+### 2026-12-12 · Goku · Howl apparition scale and status alpha
+- **Reported problem:** the first cleaned pass independently normalized every effect cell, so the small breath knot displayed almost as large as the apparition apex. Fading pixel-layer status chevrons also introduced partial alpha into a crisp import layer.
+- **Original generation:** the source effect sheet used one common 384x512 cell scale and a clear small-to-large-to-small progression. The initial cleanup fitted every occupied box separately into a 112x112 destination area, and the renderer applied opacity directly to pixel status marks.
+- **Root cause:** tooling and compositing, not unsuitable generated drawings. Per-cell fitting erased authored scale progression; pixel-layer opacity violated binary-alpha rules.
+- **Solution implemented:** every effect cell now uses one shared 112x149 nearest-neighbor source transform anchored to pivot (64,64). Pixel chevrons remain binary and disappear on their authored hold; only the separate 768x432 smooth-light layer fades.
+- **Verification:** cleaned atlas bounds, binary alpha, common pivots, exact 4x output and ORA recomposition pass. Light/dark scenes and preparation, apex, contact, residue and recovery samples were inspected. The published player completed at normal and half speed in Chromium; pause, non-event seek, replay reset and both backgrounds were exercised. Artistic approval and engine integration remain open.
+- **Rule for next time:** preserve effect size progression with one sheet-wide transform unless per-frame scaling is explicitly authored. Never fade the crisp pixel import layer; put opacity animation on a separate smooth/light layer.
+
+### 2026-12-10 · Shio · Shell canonical hair-contour integration
+- **Reported problem:** the canonical action still loaded four broken hair contours although the merged v02 review and saved PNG contained their repair.
+- **Original generation:** v01 SS02(64,42), SS03(65,42), SS04(66,42), SS06(69,40) had transparent gaps. The v02 review repaired them but did not update the canonical package or its builder.
+- **Root cause:** incomplete integration of a sheet-art correction, not an authored pose or timing problem.
+- **Solution implemented:** install the byte-identical v02 PNG/ORA/4x in canonical v01 paths; apply the same four adjacent-strand colour copies after palette mapping in build.py; rebuild canonical review, scene exports and player. Original pixels remain in v02/source and Git history.
+- **Verification:** fresh Library PNG equals repository v02 by bytes and SHA256. All eight original/final still poses inspected; normal/half-speed actor GIF playback sampled in browser. Rebuilt GIFs equal existing review evidence exactly. No timing, layout or effect-art changes. Full continuous artistic review, live player controls and engine compatibility remain incomplete; draft required.
+- **Rule for next time:** check the canonical player's actual image inputs and builder against a merged correction, not only a review directory. Rebuild dependent exports and preserve independent unmerged review records.
+
+### 2026-12-10 · Miren · Quick Hit contact registration and draw order
+- **Reported problem:** the first assembled contact still hid the placeholder target behind FX05, and Miren's spear tip did not follow the target's recoil during the held contact.
+- **Original generation:** the effect was composited after the target, while actor x remained 150 through the 1100 to 1180 ms target recoil.
+- **Root cause:** draw order and choreography attachment, not generated source art.
+- **Solution implemented:** composite the contact effect behind the target; add actor x keys 1100:150, 1180:138, 1200:138 so the fused spear follows the 12-pixel target recoil and releases without a pose pop. Rebuild all exports and validation evidence.
+- **Rule for next time:** inspect target silhouette and weapon-tip contact together at recoil extrema. A target-centered wound does not by itself keep the attacking limb connected.
+
+### 2026-12-09 · Fuyori · Mix recovery registration
+- **Reported problem:** FM08 lower-vial body sits one pixel left of the preceding fixed head axis; the copied boots stay in place, then the body snaps back on FM01.
+- **Original generation/root cause:** the source builder aligns each pose to a boot edge and then copies a fixed boot strip. FM08 retains a one-pixel upper-body offset. Registration and the boot patch disagree.
+- **Solution implemented:** assets/player-sheets/fuyori-mix-v02/correct.py translates FM08 local rows0..79 by(+1,0), preserving rows80..95 and all other cells.1423 positions change, with the entire visible RGBA multiset unchanged. Apply the same operation to the existing ORA tone layers. Timing and layout unchanged.
+- **Verification:** all eight before/after stills and final ankle joins inspected; exact unchanged-region/pixel-count/palette/alpha/bounds/ORA/4x and decoded normal/slow GIF checks pass. Public GitHub before/after GIFs sampled live at1x/0.5x. GitHub Actions run48475933756 passes tools/check.sh. Full continuous judgment, vial/hand continuity and engine integration remain incomplete. Draft, not approved.
+- **Rule for next time:** after a fixed-foot patch, compare upper-body registration through recovery and inspect the ankle join. Do not hide body drift behind identical boot pixels.
+
+### 2026-12-08 · Sayo · Counter-Melody source scale
+- **Reported problem:** the initial cleaned actor keys reached local rows 6 and 7, inside the required eight-pixel safety margin.
+- **Original generation:** proportional 4 x 2 source slices were fitted into 96-pixel cells with inset 8 and fixed bottom y=86.
+- **Root cause:** the generated hair and choir silhouette height plus the fixed baseline left only six to seven pixels of top clearance.
+- **Solution implemented:** increase the common actor fit inset from 8 to 10 while preserving bottom y=86, the planted-boot patch, proportions, pivots, and timing; rebuild every derivative.
+- **ChatGPT revision:** none; the original generated raster was retained.
+- **Rule for next time:** validate every cell's actual occupied bounds after registration, not only the requested fit box.
+
+### 2026-12-08 · Ren · Delay Shot canonical player integration
+- **Reported problem:** the merged v02 review fixed muzzle attachment, but the canonical v01 player and exports still used the old renderer.
+- **Original generation:** canonical flash drifted from (246,139) toward the target during1500..1600ms instead of staying on recoil muzzle (250,135) during its50ms exposure.
+- **Root cause:** tooling; correction remained in a review-only package after merge.
+- **Solution implemented:** adopt the existing v02 renderer in the canonical package; synchronize timeline and builder metadata; regenerate HTML, APNG, GIF and MP4. Actor PNG/ORA, pose holds and1600ms impact unchanged.
+- **Verification:** 3601 integer-time states match v02; explicit muzzle hold/contact assertions, builder metadata parity, decoded exports and repository checks pass. All eight actor cells and rebuilt discharge samples inspected as stills. Live playback and engine inspection incomplete; draft, no artistic pass.
+- **Rule for next time:** verify the active player and baked exports contain the correction, not only a review package. Keep a renderer-parity regression check when integrating an existing fix.
+
+### 2026-12-08 · Kugai · Protect canonical cape repair
+- Problem/root cause: merged v02 four-pixel repair remained separate from canonical player; builder recopied stray cape pixels with the boot strip.
+- Fix: adopt v02 PNG/ORA/4x, clear KP06 local(76,80),(77,80),(76,81),(76,82) after palette mapping; rebuild canonical previews.
+- Checks: exact four-pixel delta, palette/alpha/bounds/ORA/4x and decoded exports pass. Live playback, full repository checks and engine approval incomplete; draft.
+- Prevention: integrate review corrections into active player exports and constrain boot tests to boots, not detached cape remnants.
+
+### 2026-12-06 · Natsu Cura · torso registration and alpha haze
+- **Problem:** generated hands have translucent haze; inherited ground pivot would misplace torso contact.
+- **Solution:** alpha220 threshold, shared16-colour palette, full-cell registration and pivot64,64 at world104,140. Preserve PR81 actor pixels.
+- **Verification:** bounds/alpha/ORA/4x and decoder/control tests; static light/dark review only. Live review unverified.
+- **Rule:** choose the attachment anchor for the new effect, not the previous spell; do not equate decode checks with artistic approval.
+
 ### 2026-12-06 · Hisui · Water planted boot contours
 - **Reported problem:** HW03..HW07 boot contact edges and highlights flicker during the held casting phase; see v03 boot comparison.
 - **Original generation:** PR48 v02 inherits per-key boot raster variation from PR46, despite fixed actor position and no foot-lift instruction.
@@ -28,17 +146,17 @@ Copy this block to the top of the Log section and fill in every field.
 - **Verification:** all eight still frame pairs and lower-leg joins inspected; decoded GIF pixels/delays, bounds, alpha, palette, ORA,4x and repository checks pass. Live playback unavailable, entry/settling shifts and broader artistic continuity unresolved, engine untested. Draft remains required.
 - **Rule for next time:** constrain canonical boot patches to a verified held phase and inspect the ankle join; do not flatten intended whole-body pose changes or call static evidence motion approval.
 
-### 2026-12-06 · Natsu Cura · torso registration and alpha haze
-- **Problem:** generated hands have translucent haze; inherited ground pivot would misplace torso contact.
-- **Solution:** alpha220 threshold, shared16-colour palette, full-cell registration and pivot64,64 at world104,140. Preserve PR81 actor pixels.
-- **Verification:** bounds/alpha/ORA/4x and decoder/control tests; static light/dark review only. Live review unverified.
-- **Rule:** choose the attachment anchor for the new effect, not the previous spell; do not equate decode checks with artistic approval.
-
 ### 2026-12-05 · Natsu Arise · generated haze and baseline
 - **Problem:** generated shroud/recovery art carried partial-alpha haze and inconsistent bottom placement.
 - **Solution:** alpha220 threshold, sheet-wide24/16-colour palettes, recipient baseline87/effect root106 registration. Preserve Natsu PR81 pixels unchanged.
 - **Checks:** native alpha/bounds, exact4x and ORA recomposition; still review only, no live approval.
 - **Rule:** measure attachment points and retain source evidence; decoding does not certify motion quality.
+
+### 2026-12-04 · Natsu · Regen root registration
+- **Problem/root cause:** new generated seed/lantern drawings have different heights; centre-aligned cells make growth appear to float above its root. Generated alpha haze also survives naive import.
+- **Solution:** threshold effect alpha180 and use a shared16-colour palette without dithering. Register first7 drawings by measured lower alpha bound to last occupied row105, pivot(64,106), world(104,180). Eased growth transforms use that same pivot. Keep all corrected PR81 Natsu pixels unchanged.
+- **Verification:** actual exported bounds, binary alpha, source equality, fixed boots, layered ORA reconstruction, exact4x,4600ms decoding and control logic pass. Light/dark stills inspected; live playback and engine testing unverified. This is pre-playback cleanup, not an artistic pass.
+- **Rule:** measure the growing form's attachment point and transform around it; do not inherit a midair effect pivot for grounded growth.
 
 ### 2026-12-04 · Natsu · Cure planted boot pixels
 - **Reported problem:** boot soles and highlight clusters vary during a planted cast; v03 already flags boot-volume drift. All eight keys and enlarged boot crops were inspected.
@@ -47,12 +165,6 @@ Copy this block to the top of the Log section and fill in every field.
 - **Solution implemented:** copy idle half-open boxes(34,83,47,87) and(54,83,66,87) into frames1-6. 304 pixels changed, no other pixels or timing altered. See assets/player-sheets/natsu-cure-v04/build.py and README.md.
 - **Verification:** final native sheet reopened; all eight static poses and patch boundaries inspected; exact palette/alpha/bounds/unchanged-region/GIF pixels and delays pass. tools/check.sh passes. Live playback, full artistic cleanup and engine compatibility incomplete; draft required.
 - **Rule for next time:** for a genuinely planted cast, inspect sole width and highlight stability as well as baseline. Keep upper-leg weight shifts and intended particles outside the repair. Decoding a GIF is not live playback verification.
-
-### 2026-12-04 · Natsu · Regen root registration
-- **Problem/root cause:** new generated seed/lantern drawings have different heights; centre-aligned cells make growth appear to float above its root. Generated alpha haze also survives naive import.
-- **Solution:** threshold effect alpha180 and use a shared16-colour palette without dithering. Register first7 drawings by measured lower alpha bound to last occupied row105, pivot(64,106), world(104,180). Eased growth transforms use that same pivot. Keep all corrected PR81 Natsu pixels unchanged.
-- **Verification:** actual exported bounds, binary alpha, source equality, fixed boots, layered ORA reconstruction, exact4x,4600ms decoding and control logic pass. Light/dark stills inspected; live playback and engine testing unverified. This is pre-playback cleanup, not an artistic pass.
-- **Rule:** measure the growing form's attachment point and transform around it; do not inherit a midair effect pivot for grounded growth.
 
 ### 2026-12-03 · Kuro Darkga · contact after downward reveal
 - Problem: contact/recoil was2400ms, while the150ms pillar reveal starting2400 reached the ground2550.
@@ -102,13 +214,6 @@ Copy this block to the top of the Log section and fill in every field.
 - **Verification:** twelve poses visually inspected; no actor component smaller than5pixels. Actual binary alpha, boot equality, bounds, ORA,4x,4600ms and276render-slot checks pass. Playback sampled in GIMP at1x/0.5x; continuous artistic approval and engine tests remain incomplete. PR66's separate Shell contour repairs are preserved.
 - **Rule:** measure generated canvas dimensions before slicing; preserve legitimate floating choir faces; keep smooth echoes on their own layer. A frame-count or component check is not motion approval.
 
-### 2026-11-28 · Shio · Shell facing and registration
-- **Reported problem:** generated actor faced right despite the left-facing prompt and source alpha included low-opacity haze. Whole-width foot-strip reuse can propagate cloth artifacts, as the inspected Protect PR60 records.
-- **Root cause:** generated direction/alpha variation and overly broad registration masks, not intended actor travel.
-- **Solution:** `assets/party-fx/shio-shell-v01/build.py` flips every actor source horizontally, removes alpha below200, applies one sheet scale and24/16-colour palettes, aligns measured boots, and propagates only local x30..65/y80..85. Effects remain separate and fixed at224,132. Recovery uses SS04/03/02 before SS08 to avoid one immediate arms-open-to-down jump.
-- **Verification:** native bounds/alpha/palette/registration, exact4x, ORA recomposition, runtime cues and decoded outputs checked. GIMP1x/0.5x playback sampled; no full continuous or artistic/engine approval. Small skin/palm eyes and contour transitions remain review risks.
-- **Rule:** check actual facing and alpha before slicing; isolate boots from trailing cloth; preserve new source files and record observed rather than assumed playback quality.
-
 ### 2026-11-28 · Shio · Shell hair strand continuity
 - **Reported problem:** SS02/03/04/06 trailing hair tips detach from their strand. See shio-shellcast-v02/hair-breaks.before-after.png.
 - **Original generation:** PR64, commit11ffd750e67021a75507326cd2fcb597d1855253, eight96px cells. Alpha gaps interrupt the existing contour; not an authored particle effect.
@@ -116,6 +221,13 @@ Copy this block to the top of the Log section and fill in every field.
 - **Solution implemented:** add one opaque outline pixel per gap: SS02(64,42), SS03(65,42), SS04(66,42), SS06(69,40), sampling each adjacent tip colour. Four pixels total, other pixels/timing unchanged. Patch original ORA ink layer too.
 - **Verification:** all8static keys inspected; original/final playback sampled at1x/0.5x. Pixel/alpha/palette/bounds/ORA/4x/decoded-GIF checks pass. Artistic and engine review incomplete; draft, not a pass.
 - **Rule for next time:** trace detached dark fragments through neighboring poses before deletion. When they are existing hair tips, reconnect the contour rather than removing intentional secondary motion. See assets/player-sheets/shio-shellcast-v02/build.py for exact edits.
+
+### 2026-11-28 · Shio · Shell facing and registration
+- **Reported problem:** generated actor faced right despite the left-facing prompt and source alpha included low-opacity haze. Whole-width foot-strip reuse can propagate cloth artifacts, as the inspected Protect PR60 records.
+- **Root cause:** generated direction/alpha variation and overly broad registration masks, not intended actor travel.
+- **Solution:** `assets/party-fx/shio-shell-v01/build.py` flips every actor source horizontally, removes alpha below200, applies one sheet scale and24/16-colour palettes, aligns measured boots, and propagates only local x30..65/y80..85. Effects remain separate and fixed at224,132. Recovery uses SS04/03/02 before SS08 to avoid one immediate arms-open-to-down jump.
+- **Verification:** native bounds/alpha/palette/registration, exact4x, ORA recomposition, runtime cues and decoded outputs checked. GIMP1x/0.5x playback sampled; no full continuous or artistic/engine approval. Small skin/palm eyes and contour transitions remain review risks.
+- **Rule:** check actual facing and alpha before slicing; isolate boots from trailing cloth; preserve new source files and record observed rather than assumed playback quality.
 
 ### 2026-11-27 · Kugai · Protect KP06 cape fringe
 - **Reported problem:** four opaque pixels detached below the lifted cape in KP06. See `assets/player-sheets/kugai-protect-v02/frames.before-after.2x.png`.
@@ -190,6 +302,10 @@ Copy this block to the top of the Log section and fill in every field.
 - **Verification:** all eight frame pairs viewed and before/after1x/0.5x live playback sampled. Pixel, bounds, alpha, palette, ORA, GIF and4x checks pass. Repository checks exit0. Continuous motion review, broader contour cleanup and engine integration remain incomplete; draft required.
 - **Rule for next time:** compare isolated pixels to adjacent poses and particle intent before removing them. Do not equate a successful local cleanup with complete animation approval.
 
+## 2026-11-21: Shio Blink build registration
+
+New generated actor and ward sources retain their originals in `assets/party-fx/shio-blink-v01/source/`. The build removes alpha haze at threshold 200, registers each actor bottom to row 85 and aligns the right boot edge to the first pose. Do not independently center pose bounding boxes, which moves planted feet as sleeves extend. This is build cleanup, not an artistic approval or a correction to another task. GIMP playback was sampled at 1x and 0.5x, but complete continuous motion review and engine testing remain unverified.
+
 ### 2026-11-21 · Shio · Blink planted boot soles
 - **Reported problem:** boot-contact contours and highlights change across stationary casting keys, making planted feet crawl.
 - **Original generation:** PR43 source shio-casting.v01.png at b0fffb3e56143d9cf337c652790280662cc57af5. Registration aligns only the right boot edge and lowest row; it does not preserve both soles.
@@ -198,19 +314,19 @@ Copy this block to the top of the Log section and fill in every field.
 - **Verification:** all source/final keys and boot crops viewed;normal/half-speed playback sampled before/after. Exact delta,unchanged-region,palette,alpha,bounds,ORA,nearest4x and decoded GIF timing/pixels pass. Full continuous review,palm-eye/hood/robe cleanup and engine checks remain incomplete;draft required.
 - **Rule for next time:** when feet are authored as planted,measure both contact shapes,not only the farthest edge or baseline. Keep cloth and upper ankle motion outside a narrowly bounded sole repair. Never propagate foot patches into a stepping action.
 
-### 2026-11-20 · Fuyori Acid · projectile registration and export ordering
-- **Problem:** initial flying vial was too large and launched above the hand; generated boot edges shifted. The first encoding overlapped unfinished frame export and failed decoded APNG equality.
-- **Cause:** applying the impact-cell scale to the small projectile, inherited launch height, generated registration variance and asynchronous export/encoding sequencing.
-- **Correction:** projectile source resize84x112 to34x45 before centering actual bounds; launch(250,112) to(250,143), parabolic arc height40. Align each actor right boot edge to FA01 after row85 registration. Alpha threshold200 removes haze. Re-encode all formats only after export finishes; decoded outputs now match final rendered frames.
-- **Verification:** native review and light/dark stills, preliminary GIMP playback samples at1x/0.5x, actual frame/palette/alpha/4x/ORA/timing/cue tests. Final re-encoded outputs not replayed live; continuous visual quality and engine approval remain incomplete. No other actor changed.
-- **Rule:** compare projectile dimensions and launch anchor to the visible hand; await dependent exports before encoding. Decoder equality is a necessary check, not a motion-quality pass.
-
 ### 2026-11-20 · Fuyori · Acid follow-through ground fragments
 - **Reported problem:** disconnected horizontal ground marks appear in FA05-FA07 despite the actor-only no-shadow specification.
 - **Root cause:** unsuitable generated sheet art retained in the lowest registration row; exact generation cause is unknown.
 - **Solution implemented:** remove 19 pixels: FA05 x41..54, FA06 x43..45, FA07 x52..53, all local y85. Clear matching ORA layer pixels. Other pixels, boots, cell layout and timing unchanged. See assets/player-sheets/fuyori-acid-v02/.
 - **Verification:** exact 19-pixel delta, unchanged bounds, ORA recomposition and decoded before/after GIF pixels/timing passed. All eight before/after poses inspected; corrected playback sampled at 1x/0.5x. Full perceptual review and engine integration incomplete.
 - **Rule for next time:** inspect detached ground components against the no-shadow drawing contract and neighboring frames; never erase attached boot edges or authored particles indiscriminately.
+
+### 2026-11-20 · Fuyori Acid · projectile registration and export ordering
+- **Problem:** initial flying vial was too large and launched above the hand; generated boot edges shifted. The first encoding overlapped unfinished frame export and failed decoded APNG equality.
+- **Cause:** applying the impact-cell scale to the small projectile, inherited launch height, generated registration variance and asynchronous export/encoding sequencing.
+- **Correction:** projectile source resize84x112 to34x45 before centering actual bounds; launch(250,112) to(250,143), parabolic arc height40. Align each actor right boot edge to FA01 after row85 registration. Alpha threshold200 removes haze. Re-encode all formats only after export finishes; decoded outputs now match final rendered frames.
+- **Verification:** native review and light/dark stills, preliminary GIMP playback samples at1x/0.5x, actual frame/palette/alpha/4x/ORA/timing/cue tests. Final re-encoded outputs not replayed live; continuous visual quality and engine approval remain incomplete. No other actor changed.
+- **Rule:** compare projectile dimensions and launch anchor to the visible hand; await dependent exports before encoding. Decoder equality is a necessary check, not a motion-quality pass.
 
 ### 2026-11-19 · Ren Fire · facing and timing
 - **Problem:** generated captain faced right despite left-facing prompt; effect timing assertion found a100ms mismatch.
@@ -232,9 +348,6 @@ Copy this block to the top of the Log section and fill in every field.
 - **Correction:** explicitly removed near-neutral bright background pixels and thresholded alpha, then registered full source cells and reduced the actor/effect palettes to 24/16 colours. Kept each pose's own feet instead of copying a boot strip across changing stances. Added target-following effect registration during recoil.
 - **Evidence:** eight actor and eight effect keys exported; binary alpha, local eight-pixel safety, exact 4x replication and layered ORA recomposition pass. Light/dark contact stills inspected. GIMP normal/half-speed playback sampled, but full continuous assessment remains unverified. No artistic or engine approval.
 - **Scope:** new standalone Blood Strike package only; no edits to the separate Kugai review correction.
-## 2026-11-21: Shio Blink build registration
-
-New generated actor and ward sources retain their originals in `assets/party-fx/shio-blink-v01/source/`. The build removes alpha haze at threshold 200, registers each actor bottom to row 85 and aligns the right boot edge to the first pose. Do not independently center pose bounding boxes, which moves planted feet as sleeves extend. This is build cleanup, not an artistic approval or a correction to another task. GIMP playback was sampled at 1x and 0.5x, but complete continuous motion review and engine testing remain unverified.
 
 ### 2026-11-17 · Kugai · Provoke registration and attention marker
 - **Reported problem:** copying a full-width boot strip carried a sword-tip fragment into other poses; rendered attention marker failed binary-alpha validation.
@@ -299,6 +412,14 @@ New generated actor and ward sources retain their originals in `assets/party-fx/
 - **Verification:** all 54 poses inspected as stills; unchanged-cell, palette, alpha, padding, PNG/WebP parity and decoded APNG checks pass. Live playback blocked by browser launch/socket and local-URL policies. Not production-approved; draft PR required. Full source reconciliation and limitations are in `assets/player-sheets/kiri-idle-v02/README.md`.
 - **Rule for next time:** compare weapon continuity and planted-foot registration through every idle slot; distinguish the imported atlas from an already repaired raw source. Do not infer visible damage from RGB in fully transparent pixels or claim frame pacing from stills.
 
+### 2026-10-25 · Shared playback and creature fitting
+- **Reported problem:** improve animation quality and reliable fluid playback across the viewer and battle.
+- **Original generation:** actions and idle both restarted at zero; clip time discarded visible frame time above 50 ms while hit reactions used wall time. Ghosts wrapped backwards into a future action frame. Framing sampled idle only. Battle smoothing switched at `k * dpr = 1.5` and the viewer defaulted to Crisp.
+- **Root cause:** clip transitions, loop seams, inconsistent clocks, idle-only framing and expensive per-strip drawing. Ostrel smoke used a modulo sawtooth and jumped every two seconds. Puppeteers bodyB had pivot `[90,150]` outside its 192×146 sprite. The Whisperer's independently fitted sleeves left the elbow visibly disconnected.
+- **Solution implemented:** shared continuous-idle/action sampling, 160 ms interruption blend, 120/220 ms action edge envelopes, cached position/velocity seam correction and whole-cycle warps. Visible frames up to 250 ms retain elapsed time; suspension pauses visual clocks. Ghost history is clamped to the action's past. Bounds sample all body clips. Smoothing is consistent and isolated part canvases have two-pixel padding. Sheets are decoded and parts prewarmed before battle; low detail reduces decorative cost without changing bone poses or duration. bodyB now uses pivot `[90,140]` and attachment `[140,269]`, preserving its rest placement. Whisperer upper-arm fit changed from `[212,212,32,0.66,false]` to `[224,199,16,0.86,false]`; forearm fit from `[286,190,-55,0.62,false]` to `[282,205,0,0.86,false]`, with elbow pivot `[36,108]` replacing `[90,120]`. Ostrel smoke uses a two-second sine drift. Undertow overshoots to 1.12 with a 90 ms tail/fin lag; hair and ancestors settle after impact; Offbeat retains a brief 60 ms snap.
+- **Verification:** Node checks sample all 22 rigs / 88 clips, including six shared battle rigs, loop derivatives, action boundaries and interrupted transitions. Chromium checks render all clips and exercise controls, missing-sheet fallback, reduced motion, suspension and a six-rig CPU-throttled profile. `snap.js` supports seam, extrema and continuous-idle sequence captures. Attachment-box warnings remain visual review prompts; they do not establish a missing painted joint. Performance results are machine-specific.
+- **Rule for next time:** keep preview and battle sampling in parity, compare seam velocity as well as pose, and test transitions at a nonzero idle phase. Do not use still samples as proof of frame pacing. Preserve intentional discontinuities inside horror clips; correct accidental wrap and transition discontinuities.
+
 ### 2026-10-25 · Platform routing and Kiri source sheet
 - **Reported problem:** ChatGPT sessions were producing image handoff prompts instead of rendering player-character sheets.
 - **Original generation:** the skill said "Sprite sheet art is generated in ChatGPT, not here" and always asked the user to copy a prompt elsewhere.
@@ -307,11 +428,3 @@ New generated actor and ward sources retain their originals in `assets/party-fx/
 - **ChatGPT revision:** generated Kiri from the embedded portrait/sprite, then removed fused torso sleeves and corrected the arm and leg segmentation. A broad arm correction inadvertently produced complete legs and a stray hand in the leg row; a second prompt named that exact row and required two thighs plus two lower legs. Full prompts and review are in [the generation record](../../../../docs/sprite-requests/kiri-2026-10-25.md).
 - **Verification:** inspected the rendered sheet and measured 1536 × 1024 RGBA with 943,598 fully transparent pixels. Maximum alpha is 254; source art still needs edge, scale and joint-fit checks when integrated. No atlas, animation or runtime claim.
 - **Rule for next time:** determine platform from session identity/tools; render on ChatGPT. Name each limb segment by its two joints and inspect all parts after a correction, because edits can change unrelated anatomy.
-
-### 2026-10-25 · Shared playback and creature fitting
-- **Reported problem:** improve animation quality and reliable fluid playback across the viewer and battle.
-- **Original generation:** actions and idle both restarted at zero; clip time discarded visible frame time above 50 ms while hit reactions used wall time. Ghosts wrapped backwards into a future action frame. Framing sampled idle only. Battle smoothing switched at `k * dpr = 1.5` and the viewer defaulted to Crisp.
-- **Root cause:** clip transitions, loop seams, inconsistent clocks, idle-only framing and expensive per-strip drawing. Ostrel smoke used a modulo sawtooth and jumped every two seconds. Puppeteers bodyB had pivot `[90,150]` outside its 192×146 sprite. The Whisperer's independently fitted sleeves left the elbow visibly disconnected.
-- **Solution implemented:** shared continuous-idle/action sampling, 160 ms interruption blend, 120/220 ms action edge envelopes, cached position/velocity seam correction and whole-cycle warps. Visible frames up to 250 ms retain elapsed time; suspension pauses visual clocks. Ghost history is clamped to the action's past. Bounds sample all body clips. Smoothing is consistent and isolated part canvases have two-pixel padding. Sheets are decoded and parts prewarmed before battle; low detail reduces decorative cost without changing bone poses or duration. bodyB now uses pivot `[90,140]` and attachment `[140,269]`, preserving its rest placement. Whisperer upper-arm fit changed from `[212,212,32,0.66,false]` to `[224,199,16,0.86,false]`; forearm fit from `[286,190,-55,0.62,false]` to `[282,205,0,0.86,false]`, with elbow pivot `[36,108]` replacing `[90,120]`. Ostrel smoke uses a two-second sine drift. Undertow overshoots to 1.12 with a 90 ms tail/fin lag; hair and ancestors settle after impact; Offbeat retains a brief 60 ms snap.
-- **Verification:** Node checks sample all 22 rigs / 88 clips, including six shared battle rigs, loop derivatives, action boundaries and interrupted transitions. Chromium checks render all clips and exercise controls, missing-sheet fallback, reduced motion, suspension and a six-rig CPU-throttled profile. `snap.js` supports seam, extrema and continuous-idle sequence captures. Attachment-box warnings remain visual review prompts; they do not establish a missing painted joint. Performance results are machine-specific.
-- **Rule for next time:** keep preview and battle sampling in parity, compare seam velocity as well as pose, and test transitions at a nonzero idle phase. Do not use still samples as proof of frame pacing. Preserve intentional discontinuities inside horror clips; correct accidental wrap and transition discontinuities.

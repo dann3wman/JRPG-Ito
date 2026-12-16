@@ -1,0 +1,115 @@
+{
+  "sayo-quick-song": {
+    "dimensions": [
+      384,
+      288
+    ],
+    "frames": 12,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "quick-song-cadence": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 132,
+    "expanded_render_slots": 252,
+    "duration_ms": 4199.999999999996,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 132,
+    "duration_ms": 4200,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 252,
+    "fps": 60,
+    "duration_ms": 4200
+  },
+  "terminal_hold": "cadence and light hidden; Sayo ready; ally advanced token remains three slots earlier until replay",
+  "replay_resets_terminal_hold": true,
+  "runtime": {
+    "duration_ms": 4200,
+    "integer_states": 4201,
+    "event_count": 4,
+    "activation_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "three_slot_token_pull": true,
+    "live_browser_controls": true,
+    "browser_evidence": "Remote player at commit 40b1632: normal/dark and half/light continuous playback; pause stable at 592ms; seek to2500ms kept cue history empty; Replay returned0ms with empty history."
+  },
+  "visual_review": {
+    "complete_continuous_review": true,
+    "live_playback": "Remote HTML player reviewed continuously at normal speed on dark and half speed on light. Preparation, vocal apex, three-hook activation, ally response, residue and recovery read coherently without visible foot jitter or pose popping. Pause stable at592ms; clean seek to2500ms showed no cues; Replay restored0ms and empty cue history. No post-playback art correction required.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built, exported, technically checked and browser-played; review draft, not artistic approval or engine integration",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 421,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "bb0d942191ae177d129332e0e26948fcc582999e50118060ff7ab0c26465b00b",
+    "ally-context.png": "1448bc3d8e79048356fe4939d440171c849866663669fece24baa81f9121f116",
+    "build.py": "f4f578743553b06aceab1a149f1f4c8db3cbff0949994ceecb8ecddd92fe814b",
+    "check-render.cjs": "6b092d78a3488472e370f2739db6caf3fb1d791a9495815c967c8fa9ee986e29",
+    "encode.py": "e1231d14d11cc8fda0e8ff88571b2da64dd7376d679011b6643f56921a3973fb",
+    "export.cjs": "fc03f94c78210926a881fda2dcf686fe8e948d402548316b033733c0a5772e4c",
+    "player.template.html": "ff5a48f0bfdfabc45cd687413346f2d98e76e1605342d13289b883b1c7016b2f",
+    "quick-song-cadence.v01.4x.png": "8a417bf81bdd5ac376810516d61f98d2ac1a1af8b9be76a9ee74eecd4aae26a0",
+    "quick-song-cadence.v01.ora": "45025488c5a8aa8c520af587f42b507cb403e07de5c9749f9cb197c75ed31995",
+    "quick-song-cadence.v01.png": "b985e0f50454d1a0ff9d507d292ccf62a8523f825aeca79ed8f35ce085e1094e",
+    "render-validation.json": "83ba3e0723ba5f462bf77895f88023aab17871cf281d9bd9aec942792398e1d4",
+    "render.js": "98db55a74e318b1f79676f00ece420c9886b92d5c1f2ec8202975014184560ef",
+    "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
+    "review.v01.4x.png": "54b18bc6a6f798315b2380a516237c9f5abc4fd5412a6368ca70f035187bad1a",
+    "review.v01.png": "7d7defb6dda9b741862ce4625279c47b9cfbaa9ec5a59492e09dff3e141cb399",
+    "runtime-validation.json": "3a16778ffd4d75a21c098dd9e98d84c349a9955513d6499de8b7c02320ae9ef6",
+    "sayo-quick-song.v01.4x.png": "3b709abab242cbff8957f736286fd082d2eadcd2cd7ceb735f32d839a0c789cb",
+    "sayo-quick-song.v01.apng": "00abdec2ef0223308575665df0d0ce0622fa83fa7e21204bcb680b5975fcdc67",
+    "sayo-quick-song.v01.gif": "db6b8a4fe8ddea0cec162598c5db0d616eef6553bc69d82da32166a32da8c200",
+    "sayo-quick-song.v01.html": "d25243790fb52bd9b83311b4e2fc78584e6ae87006c005940240a90af20e50c6",
+    "sayo-quick-song.v01.mp4": "31df34c55896e417a10c6be47ef7be6ebc687e0dcadecd4bef6c762ccbee064b",
+    "sayo-quick-song.v01.ora": "289eb026cb185f542e6d77d5e089184773a908099bab773092dd17fbc084f0e6",
+    "sayo-quick-song.v01.png": "ca5c2e96474021a41921470b40c469cdadb475da8a8f4a58e7f5f5843f9f4360",
+    "scene.dark.v01.png": "8747f971d28ed1740adcbe8494e0687d8fe2e3746c1fbb6c706a90c3b56e3737",
+    "scene.light.v01.png": "5737818a2782ec28d8b36eef4f7ac20f497d8166897680124e6c3a86ad9d926b",
+    "scene.pixel-4x.v01.png": "93cb920c5460184aefc921c3781b9e9e028850a93d441f2cd0e3b5540c78c193",
+    "scene.pixel-native.v01.png": "7662c6052315c808a935482ba0fc42add196a7f775c2198dc670b9e68d561f21",
+    "source/ally-context.reused.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "source/quick-song-cadence.generated.png": "17bdae2d651dcd871e114ef13b962704d530a67f15b4ef5d76c9d914cb616305",
+    "source/sayo-quick-song.generated.png": "25ec85a18fa00409812882c9ee66f81f76c00de13fc7aa661e51fa59ad621650",
+    "test.cjs": "1a94f99188def1e4b0539cf51276383e4c6b25743449a8157a76d0c8023088ab",
+    "timeline.v01.json": "ef22159949c1b9c375b7e1e56b025a7ac4520bae20fb67e17747c1b2646cfe79",
+    "validate.py": "1dab9d7865dc9790a626949c860c8f40e7150d2c79fdfa4e0c1a175fbb35ca3e"
+  }
+}

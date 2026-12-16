@@ -1,0 +1,24 @@
+KUGAI COVER V01
+Actual image-generation prompts used on 2026-12-13 America/New_York
+
+ACTOR SOURCE PROMPT
+
+Create one transparent 1536x1024 raster source sheet for FINAL FANTASY: THE HUMMING CRYSTAL, exactly eight full-body battle sprite key poses of Kugai performing the single defensive action Cover, arranged as a strict 4 columns by 2 rows grid with generous empty spacing and no cell borders, labels, shadows, ground, UI, effects, or extra figures. Use the attached current Kugai battle sprite as the exact identity, scale, costume, palette, and left-facing reference, and the portrait only for his faceless black-void helmet identity.
+
+Style: crisp hand-placed 16-bit JRPG pixel art, FFRK/late-SNES scale, deliberate 1-native-pixel dark outlines, compact clusters, controlled muted charcoal/bone/blood-red palette, no painterly rendering, no blur, no antialiasing. Each figure should reduce cleanly to a 96x96 native cell. Keep the same body volume, helmet, tower shield on left arm, broad sword in right hand, blood-red trim, and smooth pure-black featureless face void in every pose. Face screen-left throughout. Feet remain readable and roughly on the same baseline. No halo, no separate weapon, no face features.
+
+The eight unique drawings, left to right then top to bottom: KC01 guard-ready, shield low, sword back. KC02 notice, head and shoulders turn toward a threatened ally screen-right, knees compress. KC03 pivot, shield begins sweeping behind him, cape and red cloth lag one beat. KC04 cross-step, body lunges right while still facing left, shield broadside, sword held close. KC05 full interception, wide planted brace, tower shield fully raised between incoming attack at screen-left and ally behind him at screen-right. KC06 impact compression, shield and shoulders absorb one hard blow, knees bend, cape and sword follow through, silhouette still clear. KC07 rebound, shield overshoots slightly, torso rises, cloth trails. KC08 recovery, controlled return toward guard-ready, not identical to KC01.
+
+Every pose must be complete and consistent, not a cutout sliding rigidly. Preserve shield size and helmet silhouette across cells. No arbitrary particles or flashes. True transparent background with no checkerboard or matte.
+
+WARD SOURCE PROMPT
+
+Create one transparent 1536x1024 source sheet containing exactly eight action-specific effect drawings for the single defensive battle ability Kugai Cover from FINAL FANTASY: THE HUMMING CRYSTAL. Arrange as strict 4 columns by 2 rows with generous empty spacing, no actors, no UI, no cell borders, no text, no ground, no checkerboard, and no matte.
+
+The attached 8-pose Kugai sheet is visual context only. Do not redraw him. Design one coherent ward-and-impact sequence that fits his tower shield and dark gothic horror tone. Each effect drawing should reduce cleanly to a 128x112 native pixel cell.
+
+Visual language: a hollow arched ward shaped like an empty faceless helmet seen in profile, made of bone-ivory cracks, black interior void, and restrained blood-red eye-shaped rivets. Crisp 16-bit pixel edges and 1-native-pixel contours for the ward core. You may add modest translucent oxblood and violet glow around it, but the effect must remain readable without blur and must not cover the shield or protected ally completely. No gold, no holy crosses, no bright rainbow, no generic bubble shield.
+
+Eight unique drawings, left to right then top to bottom: KE01 two small ivory points wake near shield edge. KE02 points connect into a thin incomplete arch. KE03 arch expands toward the ally behind Kugai. KE04 helmet-shaped ward closes, with a narrow pure-black hollow opening. KE05 contact frame: a sharp ivory fracture and compressed red crescent strike from screen-left. KE06 held impact: fracture forks around the hollow, inner void stays black. KE07 residue: red crescent has passed, ivory cracks loosen into short drifting fragments. KE08 cleanup: only three small falling ivory fragments and a faint hollow outline remain.
+
+Keep every frame distinct, with deliberate progression in size, brightness, rhythm, and residue. Use deterministic shapes, not random particle noise. The ward is the authored art and the main event. True transparent background.

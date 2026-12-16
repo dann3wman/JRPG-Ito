@@ -1,0 +1,62 @@
+{
+  "native_sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+  "native_unchanged": true,
+  "sheet": [
+    192,
+    128
+  ],
+  "cell": [
+    64,
+    64
+  ],
+  "count": 6,
+  "opaque_colours": 21,
+  "binary_alpha": true,
+  "safe_padding_8px": true,
+  "bounds": [
+    [
+      20,
+      18,
+      45,
+      51
+    ],
+    [
+      14,
+      21,
+      48,
+      48
+    ],
+    [
+      16,
+      11,
+      44,
+      51
+    ],
+    [
+      24,
+      16,
+      45,
+      51
+    ],
+    [
+      14,
+      17,
+      47,
+      52
+    ],
+    [
+      19,
+      16,
+      45,
+      48
+    ]
+  ],
+  "nearest4x": true,
+  "normal_ms": 4400,
+  "slow_ms": 8800,
+  "preview_frames": 132,
+  "preview_fps": 30,
+  "gif_timing": "30/30/40ms cadence approximates30fps; slow doubles every exposure",
+  "artistic_approval": false,
+  "engine_tested": false
+}

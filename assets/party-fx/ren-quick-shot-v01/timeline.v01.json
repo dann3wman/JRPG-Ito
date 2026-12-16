@@ -1,0 +1,743 @@
+{
+  "action": "Ren: Quick Shot",
+  "version": 1,
+  "duration_ms": 2800,
+  "fps": 60,
+  "loop": false,
+  "terminal": "all effects hidden; Ren ready; target recovered; cue history complete",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      280,
+      180
+    ],
+    "target_feet": [
+      104,
+      180
+    ],
+    "muzzle": [
+      250,
+      138
+    ],
+    "contact": [
+      104,
+      150
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "ren-quick-shot-actor": {
+      "file": "ren-quick-shot-actor.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#C4A68F",
+        "#8E7A6D",
+        "#766359",
+        "#63534B",
+        "#5D4A43",
+        "#504745",
+        "#4E3F3A",
+        "#433D3D",
+        "#423533",
+        "#383132",
+        "#322B2B",
+        "#2E2727",
+        "#2B2222",
+        "#262122",
+        "#231E1E",
+        "#211A1B",
+        "#1D1818",
+        "#191515",
+        "#161112",
+        "#140F10",
+        "#110D0E",
+        "#0F0A0B",
+        "#0C090A",
+        "#080506"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "RQ01",
+          "state": "ready",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ02",
+          "state": "draw",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            29,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ03",
+          "state": "compressed aim",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            20,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ04",
+          "state": "snap-fire",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            13,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ05",
+          "state": "recoil",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            22,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ06",
+          "state": "follow-through",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            15,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ07",
+          "state": "lower",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            23,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "RQ08",
+          "state": "settle",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            12,
+            76,
+            86
+          ],
+          "unique_drawing": true
+        }
+      ]
+    },
+    "ren-quick-shot-fx": {
+      "file": "ren-quick-shot-fx.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#FAF5E3",
+        "#D1BEB0",
+        "#91787C",
+        "#6A5A65",
+        "#6C4D55",
+        "#5E4E5E",
+        "#584C5F",
+        "#53495C",
+        "#4D4053",
+        "#4F3748",
+        "#542637",
+        "#3F3144",
+        "#3A243C",
+        "#4C1D2D",
+        "#421A2E",
+        "#371935",
+        "#2F1835",
+        "#2C1331"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "QF01",
+          "state": "chamber glint",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            20,
+            19,
+            108,
+            109
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF02",
+          "state": "muzzle hook",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            33,
+            109,
+            94
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF03",
+          "state": "needle projectile",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            20,
+            56,
+            109,
+            72
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF04",
+          "state": "contact spark",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            24,
+            109,
+            103
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF05",
+          "state": "contact fracture",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            24,
+            109,
+            103
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF06",
+          "state": "broken tempo ring",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            24,
+            19,
+            103,
+            109
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF07",
+          "state": "ring collapse",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            23,
+            109,
+            104
+          ],
+          "unique_drawing": true
+        },
+        {
+          "id": "QF08",
+          "state": "last smoke hook",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            19,
+            27,
+            109,
+            101
+          ],
+          "unique_drawing": true
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 180
+    },
+    {
+      "frame": 2,
+      "ms": 140
+    },
+    {
+      "frame": 3,
+      "ms": 120
+    },
+    {
+      "frame": 4,
+      "ms": 120
+    },
+    {
+      "frame": 5,
+      "ms": 220
+    },
+    {
+      "frame": 6,
+      "ms": 260
+    },
+    {
+      "frame": 7,
+      "ms": 260
+    },
+    {
+      "frame": 0,
+      "ms": 1200
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 60
+    },
+    {
+      "frame": 1,
+      "ms": 70
+    },
+    {
+      "frame": 2,
+      "ms": 100
+    },
+    {
+      "frame": 3,
+      "ms": 100
+    },
+    {
+      "frame": 4,
+      "ms": 120
+    },
+    {
+      "frame": 5,
+      "ms": 220
+    },
+    {
+      "frame": 6,
+      "ms": 260
+    },
+    {
+      "frame": 7,
+      "ms": 250
+    }
+  ],
+  "effect_start_ms": 620,
+  "effect_hide_ms": 1800,
+  "cues": [
+    {
+      "name": "prepare",
+      "ms": 300,
+      "gameplay": false
+    },
+    {
+      "name": "muzzle",
+      "ms": 680,
+      "gameplay": false
+    },
+    {
+      "name": "damage",
+      "ms": 850,
+      "gameplay": true
+    },
+    {
+      "name": "effect_clear",
+      "ms": 1800,
+      "gameplay": false
+    },
+    {
+      "name": "action_complete",
+      "ms": 2800,
+      "gameplay": false
+    }
+  ],
+  "gameplay_events": "Preview emits one damage cue. It does not mutate HP, CTB, status, combat balance, or engine state.",
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        280
+      ],
+      [
+        2800,
+        280
+      ]
+    ],
+    "target_x_keys": [
+      [
+        0,
+        104
+      ],
+      [
+        850,
+        104
+      ],
+      [
+        930,
+        96
+      ],
+      [
+        1120,
+        96
+      ],
+      [
+        1480,
+        104
+      ],
+      [
+        2800,
+        104
+      ]
+    ],
+    "target_y_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        850,
+        0
+      ],
+      [
+        930,
+        -2
+      ],
+      [
+        1120,
+        -2
+      ],
+      [
+        1480,
+        0
+      ],
+      [
+        2800,
+        0
+      ]
+    ],
+    "projectile": "muzzle (250,138) to contact (104,150) during 750..850 ms; target-centered effects follow target afterward",
+    "interpolation": "smoothstep, rounded to integer native pixels"
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4,
+      "order": 0
+    },
+    {
+      "name": "rear light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2,
+      "order": 1
+    },
+    {
+      "name": "target, actor, shot pixels",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4,
+      "order": 2
+    },
+    {
+      "name": "foreground activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2,
+      "order": 3
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

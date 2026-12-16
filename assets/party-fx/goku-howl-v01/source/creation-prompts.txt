@@ -1,0 +1,47 @@
+GOKU HOWL V01: COMPLETE COPY-READY CREATION PROMPT
+
+Create exactly one new playable battle action for FINAL FANTASY: THE HUMMING CRYSTAL: Goku's HOWL. Preserve the game's restrained gothic-horror identity and Goku's established character design. Produce two transparent source sheets, then clean, register, assemble and animate them according to the package timeline. Do not add another action, gameplay balance changes, scenery, portraits or a full character set.
+
+SHEET A: GOKU ACTION KEYS
+
+Create a transparent PNG sprite study for exactly one battle action: Goku's HOWL for FINAL FANTASY: THE HUMMING CRYSTAL. Use crisp hand-placed 16-bit JRPG pixel art, controlled moss-brown/charcoal/old-ivory palette, deliberate stepped clusters and one-native-pixel-looking dark outlines. Preserve Goku's established identity: calm young woman, dark windswept hair, earth-toned hooded cloak with uneven layered hems, leather wraps, small bones on cords, whistle at belt, and one oversized furred claw. Face LEFT. Dark gothic horror, restrained and original, no Dragon Ball imagery.
+
+Transparent 1536x1024 canvas, exactly four columns by two rows, eight equal 384x512 cells, no gutters, no margins, no labels, borders, scenery, effects or extra figures. Put the same character scale in every cell, soles at local y450 and body about 360 pixels tall. Keep the head, torso volume and planted feet registered across the set. The claw and cloak may follow the gesture, but do not randomly redraw the silhouette.
+
+Eight consecutive unique drawings:
+1. Ready, shoulders low, claw relaxed at the side.
+2. Draw breath, knees soften, torso compresses, claw gathers inward.
+3. Chest opens, head lifts slightly, free hand and claw spread.
+4. Release, torso leans toward the targets, mouth open, both arms drive outward.
+5. Howl apex, widest controlled silhouette, hair and cloak pushed back by the exhale.
+6. Sustain, arms held with a smaller secondary cloth wave.
+7. Exhale recoil, shoulders fall and arms begin to withdraw.
+8. Settle, weight returns to the exact ready footprint.
+
+Make the preparation, release, sustain and recovery clearly different. Keep the face readable at game scale and the motion coherent. No smooth blur, antialiasing, text, floor shadow, glow, effect art or camera frame.
+
+SHEET B: SPECTRAL HOWL APPARITION KEYS
+
+Create a transparent PNG effect sheet for exactly one battle action: Goku's HOWL for FINAL FANTASY: THE HUMMING CRYSTAL. Crisp 16-bit pixel clusters with dark plum-grey contours, bruised mauve interiors and sharp old-ivory highlights. The effect is an unsettling breath apparition, not a normal wind projectile: it grows from a compact throat-knot into the suggestion of a huge translucent beast jaw, crosses the enemy group as layered pressure bands, closes into a weakening collar, cracks and leaves a few dying motes. Gothic horror, controlled and elegant, no gore, text, actors, scenery or Dragon Ball imagery.
+
+Transparent 1536x1024 canvas, exactly four columns by two rows, eight equal 384x512 cells, no gutters, margins, labels or borders. Use one consistent source scale and attachment origin at local x192,y256 for every cell. Keep all artwork within x32..352,y56..456. Preserve the actual size progression instead of independently enlarging small early and late phases.
+
+Eight consecutive unique drawings:
+1. Small breath knot with two hooked pressure marks.
+2. Small opening jaw silhouette.
+3. Growing jaw with an ivory inner incision and trailing ribbons.
+4. Full apparition apex, broad open maw and layered curling mane.
+5. Crossing pressure bands, dense directional overlap but a readable center.
+6. Weakening collar closes around an implied target group.
+7. Broken collar with three downward status chevrons and fractured ribbons.
+8. Sparse residue, a few shrinking plum and ivory motes.
+
+Use authored pixel shapes for the principal form. Smooth glow may be added later as a separate runtime layer, so do not bake a soft halo into this sheet. No blur, floor plane, full background, random particle cloud or repeated identical drawing.
+
+ASSEMBLY CONTRACT
+
+Clean both sheets to binary alpha and controlled sheet-wide palettes without smoothing. Author the actor at 96x96 cells in a 384x192 atlas with pivot (48,86), and the apparition at 128x128 cells in a 512x256 atlas with pivot (64,64). Preserve the apparition source sheet's common scale so the breath knot grows into the apex and contracts into residue. Build a 384x216 top-left-origin scene, baseline y180, actor feet (280,180), left-facing, with three visibly labelled secondary target placeholders at consistent native scale. Render pixel layers at exact 4x nearest-neighbor and keep optional 768x432 continuous-alpha light on a separate linear-filtered screen-blend layer.
+
+Use eight unique actor drawings and eight unique effect drawings. Runtime may translate the apparition from Goku toward the target group, ease a deterministic group response and fade only the smooth light. It must not crossfade or rescale unrelated pixel drawings, add random shake or alter combat values. Total one-shot duration 4200ms. Dispatch the canonical all-enemy attack-down cue exactly once at 1900ms, described as attack -20% for three target turns, then clear all temporary visuals by 4200ms. The standalone preview may report this cue but must not implement gameplay balance.
+
+Export original generated sources, editable OpenRaster files, clean native atlases, exact 4x previews, labelled review sheet, JSON timeline, renderer source, self-contained HTML player, APNG, GIF and MP4. The player needs replay, pause, normal and half speed, light and dark backgrounds and a seek control that never dispatches gameplay events. Replay must reset actor, effect, target response and cue history. Mark target figures as placeholders outside usable art. Validate actual dimensions, frames, anchors, safe bounds, palettes, alpha, timing, cue count, terminal cleanup, exact 4x replication, decoded animation and browser controls. Keep artistic approval and engine testing separate from technical completion.

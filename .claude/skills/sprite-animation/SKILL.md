@@ -93,8 +93,10 @@ After **every** correction to a generated sprite animation or sheet, whether the
 
 ## Standing rules
 
+- Derive 4x2 generated-sheet boundaries from the measured image dimensions; do not require exact divisibility. Register planted actors using a narrow measured foot feature without copying another action's boot pixels (Shio Foresee, 2026-12-15 corrections log).
 - Inspect the pixels just outside registration-patch boundaries for detached remnants; preserve deliberate particles (Kugai Provoke, 2026-11-18 corrections log).
 - Inspect isolated pixels against adjacent poses and authored effects before deleting them; preserve intentional particles. See Kuro KD03, 2026-11-16, in the corrections log.
+- Validate alpha on supporting context art as well as import atlases, and test the documented terminal hold or cleanup rather than assuming every action returns to opening pixels (Sayo Quick Song, 2026-12-15 corrections log).
 - Preserve intentional internal face/feature turns when stabilizing rigid equipment rims; protect those pixels and replay a freshly imported final export (Natsu Cure, 2026-11-14 corrections log).
 
 Distilled from the corrections log. Check every new generation against these.
@@ -107,3 +109,5 @@ Distilled from the corrections log. Check every new generation against these.
 - Keep the viewer and embedded battle sampling block identical; the animation checker enforces code and sampled pose/FX parity. Preserve the single-file battle prototype (2026-10-25 correction).
 - Inspect off-parent attachment warnings against the assembled reference and extreme poses. A bounding-box warning is not proof of a visible joint gap; never move fitted parts solely to silence it (2026-10-25 correction).
 - During held weapon contact, sample both the weapon tip and wound against target recoil; preserve the release position when detaching (2026-11-12 Miren contact correction).
+- Keep fractional-opacity afterimages on an explicitly smooth/light layer; validate the composited native pixel layer remains binary before encoding (2026-12-14 Hisui Double Cut correction).
+- Review the interval after return motion ends; keep a short cleanup hold but do not pad a finished action with a long static terminal pose (2026-12-14 Hisui Double Cut correction).

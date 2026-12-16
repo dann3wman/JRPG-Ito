@@ -1,0 +1,9 @@
+{
+  "frames": 228,
+  "fps": 60,
+  "duration_ms": 3800,
+  "dark_and_light_stills": true,
+  "pixel_scene_exact_4x": true,
+  "smooth_layer": "separate glow, bilinear, screen blend",
+  "output_directory": "/tmp/kugai-cover-v01-frames"
+}

@@ -1,0 +1,132 @@
+{
+  "sayo-counter-cast": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "planted_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "counter-seal": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "planted_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "separate_layers": {
+    "pixel": [
+      384,
+      216
+    ],
+    "smooth_light": [
+      768,
+      432
+    ]
+  },
+  "apng": {
+    "decoded_frames": 145,
+    "expanded_render_slots": 276,
+    "duration_ms": 4599.999999999995,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 145,
+    "duration_ms": 4600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 276,
+    "fps": 60,
+    "duration_ms": 4600
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 4600,
+    "integer_states": 4601,
+    "event_count": 4,
+    "gameplay_event_count": 1,
+    "counter_armed_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": false
+  },
+  "visual_review": {
+    "complete_continuous_review": false,
+    "playback_evidence": "MP4 decoded and eight temporal samples inspected at normal timeline spacing. Native live player and continuous 1x/0.5x playback were unavailable.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "reference_inspection": "Five supplied clips were sampled at four points inside their stated action windows. This is sampled-frame inspection, not continuous playback or measured timing.",
+  "status": "built and technically checked; incomplete continuous visual review; draft",
+  "missing_formats": [],
+  "rendered_layers": {
+    "frames": 276,
+    "fps": 60,
+    "duration_ms": 4600,
+    "light_dark_stills": true,
+    "pixel_native_and_4x": true,
+    "separate_pixel_layer": [
+      384,
+      216
+    ],
+    "separate_light_layer": [
+      768,
+      432
+    ]
+  },
+  "sha256": {
+    "README.md": "4638dfd8adda6e48aa083a302a4497ceca5c594a300ef477a346d2665e115fd3",
+    "build.py": "aef9e2981274a0cbf12265fb4b64a270ec653ae5204d824dc4d973b35a180a32",
+    "check-render.cjs": "504cb85495c92762fb60110a4a6edbbdf47a3367af99dcd2ae953afadb91209e",
+    "counter-seal.v01.4x.png": "071bb164215771fff2a9ed49692a17d1dd214fb2428c340c68d9047c1cc20421",
+    "counter-seal.v01.ora": "c974df672f9f701b2971f67a77fb4fda4728f415e788848d2383a133fa928895",
+    "counter-seal.v01.png": "d5fd1d4fb74c980044d8708f0b0beac51d53bc81f17bbc1f29dc33d29462ff1f",
+    "encode.py": "13ac74aca2283f28fdd5b0338bfef1aa2654859ddb87747a11024508c6743300",
+    "export.cjs": "fe79249ceb18463c15e7e6622633670bc76ec34fb3bf586386f119ad029d69a4",
+    "layer.light.activation.v01.png": "0d114998199589e2d2746b432c8104cc5f882e90a96537537b9fe06736081e59",
+    "layer.pixel.activation.v01.png": "812bdb712fe28656a2849e7ea5c6e15706db4ebece687ce4c447e3a2d1f2adde",
+    "player.template.html": "edbd2f052e94416bc5e4678e0277e65ada076d6ac533eec5bf99f5858a903e98",
+    "render-validation.json": "521e7ed865a57cabf97857ad9a070e1c99188121a09fcd3e540fa8e17c60cc9c",
+    "render.js": "df5daa8bc3a288447342bcab84e141188f0b570a56dba38c9a8d83dde7be288a",
+    "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
+    "review.v01.4x.png": "3e50be81fe42d680f8422ec2db5191b73635fef91a829339e492d29008d367ba",
+    "review.v01.png": "0a37f88525e74997ff2a9e92c5a614122b68016addbb385b005f7b98098c5973",
+    "runtime-validation.json": "45d4ebe08e68808a5e36f34038e8dec35f327825e6d6fd606bb43221804987d9",
+    "sayo-counter-cast.v01.4x.png": "9fe2cce89297fa008b87e268346712376de2517e6e28996b73c07a59263c3783",
+    "sayo-counter-cast.v01.ora": "cf28c8de6c7676dd7ddbb6601b2e5a5a6978026745dce01b45e96b8c3ec9d498",
+    "sayo-counter-cast.v01.png": "337d9fcc06f2a618841e75966248049da85e42d4496c4ae23697d766f10f9905",
+    "sayo-counter-melody.v01.apng": "dc174de4c246f0569e4a4d881637be3986cee9e9e248365b10014ad0ba0a6e12",
+    "sayo-counter-melody.v01.gif": "7cfb215fe9d1be8985e02686e3a0bf9aabbb33ef3e69646b130ad0fcb2faa232",
+    "sayo-counter-melody.v01.html": "bb69d090f8543f4ba87d4cd0481b69e45d696b9574a1343ebe5ec2f4f511d73a",
+    "sayo-counter-melody.v01.mp4": "15c1ff3fd2272c7e9dbc032d9ec9f426c7e4d5cb84e07e0527e14e318a6575db",
+    "scene.dark.v01.png": "932f9001e0d0bbda3242d07ac1215ae3526d41cd3ab32d6c8a281dc341b3f92a",
+    "scene.light.v01.png": "9bee7391586c2d841788f1da95fb7b974312bbd647e3da94c443cb78eb5ad4bb",
+    "scene.pixel-4x.v01.png": "c105a6b4b273294614fba0149ee66b17334911c8d8bc5e79afedd3ee773925a5",
+    "scene.pixel-native.v01.png": "07efe193eda8bdfdb5ade38b5fbed368d1d4cde65d0c29ad9f2ca71baefed41b",
+    "source/counter-seal.generated.png": "788c7eb951573219316925758206576b4812195c38553d649c9ea944a6ba0a69",
+    "source/creation-prompt.txt": "7c03121e415478007061d0f080043a09fc99b0919baa4167a736513113a0c6d3",
+    "source/sayo-counter-cast.generated.png": "fd8f60e55e4adb9c4c527acb0624afa617b95c9120acfeec02b5dcebf7c38e79",
+    "test.cjs": "0f16f2a9c82dde0ab84aa1a691d208297e27ad5d636d41b76c149943724d9534",
+    "timeline.v01.json": "f3d4c5c5bd4c7a47d4928fed3e65c2e1f2e0e0435d49ffb1b6524499fff2dcce",
+    "validate.py": "f9e86f70f947aa86f8a9d4f454524663384b3c8b7b270c88c1ce85f3daf3734c"
+  }
+}

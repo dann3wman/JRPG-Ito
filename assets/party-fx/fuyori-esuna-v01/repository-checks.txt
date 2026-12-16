@@ -1,0 +1,37 @@
+== data check
+
+design doc
+  ! Sayo: Quick Song (slots sooner): design doc says 2, code uses 3
+  ! Delay: "most skills" are 4 in the doc, but 11 of 18 differ (Spiral Cut 3, Soothe 3, Counter 2, Chakra 3, Quick Song 3, Provoke 3, Cover 3, Mix 3, Acid 3, Foresee 3, Blink 3)
+
+0 error(s), 2 warning(s).
+== bestiary behaviour
+Tongue rescue telegraph: 4 phase/action cases passed; distinct tastes, release timing, no reroll and execution checked.
+Tongue Grab count: 7 targeting cases passed, plus other plans and unchanged late-target fallback.
+Tide-Widow: phase Stress, sound immunity/cancellation, late Undertow/Blink, half-HP Release and three-turn Sailor respawn passed.
+Tongue swallow preview: 10 action/phase/deadline cases plus rescue, sleep and empty plan passed.
+Boundary preview: Next: Phase change → action will be chosen when it acts
+Orlen phase warning: 14 boundary, counterplay and fallback cases passed.
+Truce preview: Next: Charm or Slap → chosen when she acts
+Ruri: 12 threshold/selection cases plus Spite, solo, sleep and empty-plan checks passed.
+Boundary preview: Next: Phase change → action will be chosen when it acts
+Engine warning: 9 boundary, cadence and Delay/Break cases plus sleep and fallback checks passed.
+Boundary preview: Next: Phase change → action will be chosen when it acts
+Congregation warning: 6 boundary/split cases plus spawned Faces, stare, sleep and fallback passed.
+Engine cadence: 39 phase/odds/boundary cases plus sleep, Delay/Break, Sound counterplay, purity and unrelated planning passed.
+Whisperer cadence: 27 transition/boundary cases; preview purity, sleep, Sound counterplay, exposure and unrelated planning passed.
+Taste warning: 36 healing/phase boundaries plus real replacement, Counter-Melody, permanent wake, sleep, empty-plan and purity checks passed.
+Whisperer hiding: 12 HP/availability cases plus real transition, Swap exposure, sleep, whisper odds and preview purity passed.
+Face Thief: 30 boundary/availability previews, transition execution, healing, sleep, empty plan and Chakra recovery passed.
+Mirens: 40 copy/phase/leap/air cases, live execution, copy loss, landing precedence, rotation, sleep and Miren response passed.
+Abbot: 18 boundary/coffin cases, execution, reopening, healing, sleep, empty plan, preview purity and Counter-Melody passed.
+Abbot reopening: 18 boundary/coffin cases, crossing, sleep, healing, Counter-Melody and preview purity passed.
+Pelt release: 54 count/hold/availability cases passed; pure previews, sleep, revival, Provoke, Blink and normal hold checked.
+== game data reference
+docs/reference/game-data.md is up to date.
+== animation continuity and viewer/battle parity
+22 rigs, 88 clips, 5368 sampled poses; 6 battle rigs compared.
+Animation seams, boundaries, pivots, timing and viewer/battle parity passed.
+Authoring checks passed in viewer and battle: malformed rigs, IK, pivot preservation, held tracks, swaps and interrupted FX.
+== battle simulator smoke run (every encounter, 5 battles each)
+every encounter ran to a result

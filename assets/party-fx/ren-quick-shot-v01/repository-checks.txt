@@ -1,0 +1,15 @@
+Repository check run: 2026-12-11 America/New_York
+Command: ./tools/check.sh
+
+Result: passed with repository warnings and art-review advisories.
+
+Data check: 0 errors, 2 existing warnings.
+- Sayo Quick Song design document says 2 slots sooner; code uses 3.
+- The design document says most skill Delay values are 4; 11 of 18 current skills differ.
+
+Bestiary behavior: all listed encounter-specific behavior checks passed.
+Game data reference: docs/reference/game-data.md is up to date.
+Animation continuity and viewer/battle parity: 22 rigs, 88 clips, and 5368 sampled poses passed structural and parity checks. Existing attachment-overlap art-review advisories were reported for several enemies and bosses.
+Battle simulator smoke run: every encounter ran to a result, five battles per encounter.
+
+No repository check failure was caused or suppressed by Ren Quick Shot v01.
