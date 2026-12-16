@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "fixture_id": "village-well-parity-draft-v1",
+  "status": "draft_for_rpg_systems_review",
+  "entry": "Village Well",
+  "created_at": "2026-12-16",
+  "scope": "Standalone expected-outcome data. Not wired to the browser engine or Godot; field names are provisional until the data contract is approved.",
+  "sources": {
+    "repository": "dann3wman/JRPG-Ito",
+    "default_branch": "ccr-d8829a5a-ays4x1",
+    "commit": "ec360c107efc0d4297f36be133c93f391a7f2d6d",
+    "spec_url": "https://github.com/dann3wman/JRPG-Ito/blob/ec360c107efc0d4297f36be133c93f391a7f2d6d/docs/bosses/well.md#L30-L52",
+    "verified_audit": {
+      "page_url": "https://chatgpt.com/space/page_bcf80047d9548191a28c510901a35d9c",
+      "packet_label": "Task context \u00b7 Village Well fixture \u00b7 v3.",
+      "block_id": "710c22f1-04cf-40f3-8758-ba3218f0665d",
+      "block_hash": "fc4ece9b8ea767ac17026e892f04d88344c37f60f6a7825d980b3834753f8381",
+      "note": "Expected outcomes transcribed from the verified audit embedded in the assigned packet, not freshly measured engine results."
+    }
+  },
+  "initial_state": {
+    "encounter_level": 2,
+    "danger": 10,
+    "well": {
+      "hp": 1100,
+      "max_hp": 1100
+    },
+    "party": [
+      {
+        "id": "kiri",
+        "stress": 0
+      },
+      {
+        "id": "natsu",
+        "stress": 0
+      },
+      {
+        "id": "tetsugi",
+        "stress": 0
+      }
+    ]
+  },
+  "case_conventions": {
+    "reset_between_cases": true,
+    "turn_number": "One-based count of the Well's acting turn; not the global CTB turn.",
+    "eligible_ally": "Active, alive, present and able to receive the stated effect; no immunity, cancellation or intervening state change in these nominal cases.",
+    "stress": "No mitigation or Stress Check threshold crossing in these cases.",
+    "ctb": "Fixed ticks, not a promise of an exact number of visible actors overtaken.",
+    "randomness": "Cases prescribe a selected action and stored target, or exercise the deterministic cadence override. No engine RNG seed or draw-order contract is invented.",
+    "damage": "Damage totals, critical rolls and HP loss are deliberately unspecified. Spiral Draw cases require the selected target to survive damage.",
+    "preview": "Semantic expected action and target, not an asserted literal UI string."
+  },
+  "design_wording": {
+    "spiral_draw_push": "pushed back 2 slots",
+    "prototype_audit_interpretation": {
+      "fixed_ctb_ticks": 24
+    },
+    "decision": "Retain the design wording separately from fixed-tick expectations. No design decision is changed by this draft."
+  },
+  "cases": [
+    {
+      "id": "spiral_draw_kiri",
+      "given": {
+        "well_acting_turn": 1,
+        "selected_action": "Spiral Draw",
+        "stored_target": "kiri",
+        "target_next_action_tick": 100,
+        "target_survives_damage": true
+      },
+      "expect": {
+        "preview": {
+          "action": "Spiral Draw",
+          "target": "kiri"
+        },
+        "execution_target": "kiri",
+        "target_next_action_tick": 124,
+        "target_tick_delta": 24,
+        "stress_after": {
+          "kiri": 8,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      }
+    },
+    {
+      "id": "spiral_draw_natsu",
+      "given": {
+        "well_acting_turn": 1,
+        "selected_action": "Spiral Draw",
+        "stored_target": "natsu",
+        "target_next_action_tick": 100,
+        "target_survives_damage": true
+      },
+      "expect": {
+        "preview": {
+          "action": "Spiral Draw",
+          "target": "natsu"
+        },
+        "execution_target": "natsu",
+        "target_next_action_tick": 124,
+        "target_tick_delta": 24,
+        "stress_after": {
+          "kiri": 0,
+          "natsu": 8,
+          "tetsugi": 0
+        }
+      }
+    },
+    {
+      "id": "spiral_draw_tetsugi",
+      "given": {
+        "well_acting_turn": 1,
+        "selected_action": "Spiral Draw",
+        "stored_target": "tetsugi",
+        "target_next_action_tick": 100,
+        "target_survives_damage": true
+      },
+      "expect": {
+        "preview": {
+          "action": "Spiral Draw",
+          "target": "tetsugi"
+        },
+        "execution_target": "tetsugi",
+        "target_next_action_tick": 124,
+        "target_tick_delta": 24,
+        "stress_after": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 8
+        }
+      }
+    },
+    {
+      "id": "note_turn_3_overrides_spiral_draw",
+      "given": {
+        "well_acting_turn": 3,
+        "otherwise_action": "Spiral Draw",
+        "eligible_allies": [
+          "kiri",
+          "natsu",
+          "tetsugi"
+        ],
+        "danger": 10,
+        "party_stress": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      },
+      "expect": {
+        "selected_action": "The Note",
+        "preview": {
+          "action": "The Note",
+          "target": "all eligible allies"
+        },
+        "sound": true,
+        "rank": 4,
+        "party_stress": {
+          "kiri": 10,
+          "natsu": 10,
+          "tetsugi": 10
+        },
+        "danger_components": {
+          "the_note": 4,
+          "ordinary_enemy_turn": 1
+        },
+        "danger_after": 15
+      }
+    },
+    {
+      "id": "note_turn_3_overrides_bucket",
+      "given": {
+        "well_acting_turn": 3,
+        "otherwise_action": "Bucket",
+        "eligible_allies": [
+          "kiri",
+          "natsu",
+          "tetsugi"
+        ],
+        "danger": 10,
+        "party_stress": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      },
+      "expect": {
+        "selected_action": "The Note",
+        "preview": {
+          "action": "The Note",
+          "target": "all eligible allies"
+        },
+        "sound": true,
+        "rank": 4,
+        "party_stress": {
+          "kiri": 10,
+          "natsu": 10,
+          "tetsugi": 10
+        },
+        "danger_components": {
+          "the_note": 4,
+          "ordinary_enemy_turn": 1
+        },
+        "danger_after": 15
+      }
+    },
+    {
+      "id": "note_turn_6_overrides_spiral_draw",
+      "given": {
+        "well_acting_turn": 6,
+        "otherwise_action": "Spiral Draw",
+        "eligible_allies": [
+          "kiri",
+          "natsu",
+          "tetsugi"
+        ],
+        "danger": 10,
+        "party_stress": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      },
+      "expect": {
+        "selected_action": "The Note",
+        "preview": {
+          "action": "The Note",
+          "target": "all eligible allies"
+        },
+        "sound": true,
+        "rank": 4,
+        "party_stress": {
+          "kiri": 10,
+          "natsu": 10,
+          "tetsugi": 10
+        },
+        "danger_components": {
+          "the_note": 4,
+          "ordinary_enemy_turn": 1
+        },
+        "danger_after": 15
+      }
+    },
+    {
+      "id": "note_turn_6_overrides_bucket",
+      "given": {
+        "well_acting_turn": 6,
+        "otherwise_action": "Bucket",
+        "eligible_allies": [
+          "kiri",
+          "natsu",
+          "tetsugi"
+        ],
+        "danger": 10,
+        "party_stress": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      },
+      "expect": {
+        "selected_action": "The Note",
+        "preview": {
+          "action": "The Note",
+          "target": "all eligible allies"
+        },
+        "sound": true,
+        "rank": 4,
+        "party_stress": {
+          "kiri": 10,
+          "natsu": 10,
+          "tetsugi": 10
+        },
+        "danger_components": {
+          "the_note": 4,
+          "ordinary_enemy_turn": 1
+        },
+        "danger_after": 15
+      }
+    },
+    {
+      "id": "note_turn_9_overrides_spiral_draw",
+      "given": {
+        "well_acting_turn": 9,
+        "otherwise_action": "Spiral Draw",
+        "eligible_allies": [
+          "kiri",
+          "natsu",
+          "tetsugi"
+        ],
+        "danger": 10,
+        "party_stress": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      },
+      "expect": {
+        "selected_action": "The Note",
+        "preview": {
+          "action": "The Note",
+          "target": "all eligible allies"
+        },
+        "sound": true,
+        "rank": 4,
+        "party_stress": {
+          "kiri": 10,
+          "natsu": 10,
+          "tetsugi": 10
+        },
+        "danger_components": {
+          "the_note": 4,
+          "ordinary_enemy_turn": 1
+        },
+        "danger_after": 15
+      }
+    },
+    {
+      "id": "note_turn_9_overrides_bucket",
+      "given": {
+        "well_acting_turn": 9,
+        "otherwise_action": "Bucket",
+        "eligible_allies": [
+          "kiri",
+          "natsu",
+          "tetsugi"
+        ],
+        "danger": 10,
+        "party_stress": {
+          "kiri": 0,
+          "natsu": 0,
+          "tetsugi": 0
+        }
+      },
+      "expect": {
+        "selected_action": "The Note",
+        "preview": {
+          "action": "The Note",
+          "target": "all eligible allies"
+        },
+        "sound": true,
+        "rank": 4,
+        "party_stress": {
+          "kiri": 10,
+          "natsu": 10,
+          "tetsugi": 10
+        },
+        "danger_components": {
+          "the_note": 4,
+          "ordinary_enemy_turn": 1
+        },
+        "danger_after": 15
+      }
+    }
+  ],
+  "acceptance": {
+    "json_parses": true,
+    "includes_initial_state": true,
+    "includes_expected_outcomes": true,
+    "cites_assigned_audit": true,
+    "single_file_path": "docs/bestiary/reviews/2026-12-16-village-well-parity-fixture.json"
+  },
+  "validation_state": {
+    "implemented": "fixture draft",
+    "technical": "JSON parsed; nine isolated cases checked for initial state, target coverage, cadence, fixed-tick and Danger arithmetic. These are fixture-consistency checks, not engine parity tests.",
+    "engine_tested": false,
+    "godot_tested": false,
+    "visually_verified": false,
+    "human_accepted": false,
+    "remaining": [
+      "RPG Systems review of fixture and provisional fields",
+      "Approved Godot/web data contract",
+      "Later ticket to wire cases into both engines and assert parity"
+    ]
+  }
+}
