@@ -1,0 +1,2860 @@
+{
+  "counts": {
+    "enemies": 45,
+    "encounters": 37,
+    "rigs": 22,
+    "clips": 88,
+    "battle_rigs": 6
+  },
+  "viewer": {
+    "ainsel": {
+      "lore": "A flayed figure held together by spiralling bandage-ribbons and red tendrils. Its torso is the root; the ribbons chain downward like vertebrae.",
+      "bones": 17,
+      "clips": [
+        "idle",
+        "offbeat",
+        "unwind"
+      ]
+    },
+    "amigara": {
+      "lore": "A rock face pierced by five body-shaped holes. The holes are separate silhouettes behind the rock, so they can stretch, lean and swallow.",
+      "bones": 12,
+      "clips": [
+        "idle",
+        "calling",
+        "footprints",
+        "scree",
+        "pull"
+      ]
+    },
+    "organ": {
+      "lore": "A cathedral organ played by pale hands from inside its own case. One eye watches from beneath the keys.",
+      "bones": 12,
+      "clips": [
+        "idle",
+        "drone",
+        "chord"
+      ]
+    },
+    "orlen": {
+      "lore": "An archbishop trailed by the heads of the five who held the crozier before him. The ancestors chain from his back like a spine.",
+      "bones": 17,
+      "clips": [
+        "idle",
+        "sermon",
+        "benediction",
+        "crozier"
+      ]
+    },
+    "widow": {
+      "lore": "A drowned bride grown into a swollen fin-bodied thing. Her body is a tank in three layers: a dark back wall, six drowned figures clipped to her silhouette, and a translucent skin of veins over them.",
+      "bones": 19,
+      "clips": [
+        "idle",
+        "lullaby",
+        "undertow",
+        "release"
+      ]
+    },
+    "tongue": {
+      "lore": "A bone-white lip that never closes and a tongue covered in mouths of its own. The tongue is a three-bone chain, so it bends as a wave from root to tip; the mouths open in turn.",
+      "bones": 13,
+      "clips": [
+        "idle",
+        "grab",
+        "lick",
+        "release"
+      ]
+    },
+    "neighbour": {
+      "lore": "Something wearing the house next door. It leans out of the window on a long neck, its jaw on a hinge of its own, and beckons you over.",
+      "bones": 12,
+      "clips": [
+        "idle",
+        "call",
+        "pull",
+        "shutter"
+      ]
+    },
+    "congregation": {
+      "lore": "A crowd that moves as one body under a banner of the girl they are waiting for. Every head is its own bone, so they bob and turn out of step.",
+      "bones": 13,
+      "clips": [
+        "idle",
+        "stare",
+        "murmur",
+        "confuse"
+      ]
+    },
+    "facethief": {
+      "lore": "A stitched girl with a blank head. Her eyes, nose and mouth are borrowed, and each is its own bone so she can take them off.",
+      "bones": 16,
+      "clips": [
+        "idle",
+        "stare",
+        "steal",
+        "return"
+      ]
+    },
+    "ostrel": {
+      "lore": "A village grown on a tongue. The tongue ripples under the houses, the chimneys breathe a slow spiral, and someone in every house is asleep.",
+      "bones": 10,
+      "clips": [
+        "idle",
+        "hum",
+        "lullaby",
+        "wake"
+      ]
+    },
+    "pipes": {
+      "lore": "A sewer wall with four drains. One of them has a face behind the grate and a clawed hand that reaches out across the floor.",
+      "bones": 17,
+      "clips": [
+        "idle",
+        "groan",
+        "grab",
+        "plug",
+        "burst"
+      ]
+    },
+    "puppeteers": {
+      "lore": "Two hooded figures working one marionette from two control bars. Each is a small rig of body, hood, arm and bar.",
+      "bones": 10,
+      "clips": [
+        "idle",
+        "string",
+        "jerk",
+        "cut"
+      ]
+    },
+    "fourheard": {
+      "lore": "Four heroes cast in bronze: wind, water, fire and earth. Each statue is a full rig on its own plinth, and each one wakes in turn.",
+      "bones": 47,
+      "clips": [
+        "idle",
+        "recall",
+        "understood"
+      ]
+    },
+    "lastnote": {
+      "lore": "A spiked shell with one note still living in it. The note is a soft chain: a curl in the mouth of the shell, then the singing head.",
+      "bones": 5,
+      "clips": [
+        "idle",
+        "split",
+        "strike",
+        "escape",
+        "silence"
+      ]
+    },
+    "pelt": {
+      "lore": "An empty wolf-skin hanging from two hooks. The arms, lower hide and tail swing as pendulums, each a beat behind the one above.",
+      "bones": 9,
+      "clips": [
+        "idle",
+        "lash",
+        "heldOpen",
+        "hollow"
+      ]
+    },
+    "wellrested": {
+      "lore": "For years, a traveller rested at the same glowing circle in the flooded ruins. Now a crowd of him rests there. When Kiri sings her Lullaby, the copies close their eyes. One does not.",
+      "bones": 31,
+      "clips": [
+        "idle",
+        "yawn",
+        "asleep"
+      ]
+    },
+    "lamp": {
+      "lore": "A street lamp with a sleeping face in the glass. The post is a two-bone chain and the housing swings from its hook like a pendulum.",
+      "bones": 8,
+      "clips": [
+        "idle",
+        "glare",
+        "dark",
+        "relight"
+      ]
+    },
+    "lakehen": {
+      "lore": "A soaked white hen brooding four chicks on black water. Her neck is a three-bone chain, and her head moves like a bird's: it holds still, then snaps to a new angle.",
+      "bones": 21,
+      "clips": [
+        "idle",
+        "peck",
+        "dive",
+        "surface"
+      ]
+    },
+    "fortyyears": {
+      "lore": "A wreck still under sail, steered by a helmsman who never let go. The drowned crew push their heads and arms out through the holes in the hull.",
+      "bones": 15,
+      "clips": [
+        "idle",
+        "ram",
+        "course",
+        "offCourse"
+      ]
+    },
+    "listeners": {
+      "lore": "A mummified monk seated on a sealed coffin, one hand cupped to his ear, the other ringing a bell to see who answers. His jaw is hinged, so he can chant.",
+      "bones": 9,
+      "clips": [
+        "idle",
+        "chant",
+        "touch",
+        "seal"
+      ]
+    },
+    "greyhound": {
+      "lore": "A starved grey dog with a woman's face and a rosary for a collar. Each leg is two bones, the ears flick, and the jaw hangs on its own hinge.",
+      "bones": 17,
+      "clips": [
+        "idle",
+        "prowl",
+        "maul",
+        "callback",
+        "enrage"
+      ]
+    },
+    "whisperer": {
+      "lore": "A woman leaning in to tell you something, her hand cupped to her mouth. She is drawn in grey, and her whisper is the only bright thing about her.",
+      "bones": 9,
+      "clips": [
+        "idle",
+        "whisper",
+        "silence",
+        "exposed"
+      ]
+    }
+  },
+  "scripts": {
+    "widow": {
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: Lullaby +28 Stress",
+          "enter": "release"
+        }
+      ],
+      "parts": [
+        {
+          "key": "sailor",
+          "respawn": 3,
+          "label": "Drowned Sailor \u00d72 (from Release)"
+        }
+      ],
+      "rules": [
+        {
+          "phase": "p1",
+          "label": "Phase 1",
+          "roll": [
+            [
+              25,
+              "lullaby"
+            ],
+            [
+              25,
+              "undertow"
+            ],
+            [
+              50,
+              "attack"
+            ]
+          ]
+        },
+        {
+          "phase": "p2",
+          "label": "Phase 2",
+          "roll": [
+            [
+              20,
+              "lullaby"
+            ],
+            [
+              45,
+              "undertow"
+            ],
+            [
+              35,
+              "attack"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "attack": {
+          "name": "Attack",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.4\u00d7 ATK",
+          "desc": "15% crit chance."
+        },
+        "undertow": {
+          "name": "Undertow",
+          "rank": 4,
+          "tags": [
+            "Physical",
+            "Delay"
+          ],
+          "target": "next",
+          "late": true,
+          "power": "0.6\u00d7 ATK",
+          "desc": "Pushes the ally about to act back 3 slots (+12 Stress)."
+        },
+        "lullaby": {
+          "name": "Lullaby",
+          "rank": 5,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+14 Stress to each ally (28 in phase 2). +6 Danger."
+        },
+        "release": {
+          "name": "Release",
+          "rank": 4,
+          "tags": [
+            "Summon",
+            "Phase"
+          ],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "Phase 2 entry. 2 Drowned Sailors crawl out of her body. Each re-forms 3 of her turns after it is defeated."
+        }
+      }
+    },
+    "sailor": {
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              50,
+              "attack"
+            ],
+            [
+              null,
+              "stench"
+            ]
+          ],
+          "rollText": {
+            "attack": "50% (25% if an ally is within 25 Stress of a Stress Check or fleeing)",
+            "stench": "50% (75% then)"
+          }
+        }
+      ],
+      "skills": {
+        "attack": {
+          "name": "Attack",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.2\u00d7 ATK",
+          "desc": "8% crit chance."
+        },
+        "stench": {
+          "name": "Stench",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "brink",
+          "power": "0.4\u00d7 ATK",
+          "desc": "+8 Stress to the ally closest to a Stress Check or fleeing."
+        }
+      }
+    },
+    "orlen": {
+      "overdrive": true,
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: the ancestors wake (Sermon +30 Stress)",
+          "free": true
+        }
+      ],
+      "parts": [
+        {
+          "key": "organ",
+          "respawn": 4,
+          "hpPct": 0.5,
+          "label": "Great Organ (rebuilt at 50% HP)"
+        }
+      ],
+      "rules": [
+        {
+          "label": "Counter-Melody is up (he holds his voice)",
+          "react": true,
+          "skill": "crozier"
+        },
+        {
+          "label": "Overdrive is full and the Great Organ is standing",
+          "skill": "requiem"
+        },
+        {
+          "label": "Overdrive is full but the Great Organ is destroyed",
+          "skill": "lament"
+        },
+        {
+          "label": "The Great Organ is below 50% HP",
+          "chance": 40,
+          "skill": "benediction"
+        },
+        {
+          "label": "At least one ally can hear sound attacks",
+          "chanceText": "45% (75% if a listener is within 25 Stress of a Stress Check or fleeing)",
+          "skill": "sermon"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "crozier"
+        }
+      ],
+      "skills": {
+        "requiem": {
+          "name": "Requiem",
+          "rank": 6,
+          "tags": [
+            "Combined",
+            "Sound",
+            "Stress",
+            "Delay"
+          ],
+          "sound": true,
+          "odReset": true,
+          "target": "all",
+          "power": "1.0\u00d7 ATK",
+          "desc": "Orlen and the Great Organ attack together: damage, +20 Stress and pushed back 2 for each ally. The Organ's next turn is synced to Orlen's."
+        },
+        "lament": {
+          "name": "Lament",
+          "rank": 4,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "odReset": true,
+          "target": "stress",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "With no Organ to play, Orlen spends his Overdrive alone: +35 Stress to the ally closest to a Stress Check or fleeing who can hear it."
+        },
+        "benediction": {
+          "name": "Benediction",
+          "rank": 4,
+          "tags": [
+            "Heal"
+          ],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "Restores up to 300 HP to the Great Organ."
+        },
+        "sermon": {
+          "name": "Sermon",
+          "rank": 4,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "stress",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "+20 Stress (+30 in phase 2). +4 Danger."
+        },
+        "crozier": {
+          "name": "Crozier",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.5\u00d7 ATK",
+          "desc": "10% crit chance."
+        }
+      }
+    },
+    "organ": {
+      "rules": [
+        {
+          "label": "Counter-Melody is up (it draws the song out for Orlen)",
+          "react": true,
+          "skill": "chord"
+        },
+        {
+          "label": "This is its 5th, 10th, 15th\u2026 turn",
+          "skill": "chord"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "drone"
+        }
+      ],
+      "skills": {
+        "chord": {
+          "name": "Chord",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress",
+            "Delay"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+15 Stress and pushed back 2 for each ally. +5 Danger."
+        },
+        "drone": {
+          "name": "Drone",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "all",
+          "power": "0.8\u00d7 ATK",
+          "desc": "Hits the whole party."
+        }
+      }
+    },
+    "ruri": {
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Another Ruri is alive (or she came alone)"
+        },
+        {
+          "id": "p2",
+          "label": "Last Ruri standing: Spite, ATK +30%",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "label": "Another Ruri is alive, and fewer than half of a crowd of 5 or more are down",
+          "chanceText": "15%, rising to 75% as the weakest copy loses HP",
+          "skill": "jealousy"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              null,
+              "charm"
+            ],
+            [
+              55,
+              "slap"
+            ]
+          ],
+          "rollText": {
+            "charm": "45% (54% if an ally is within 20 Stress of a Stress Check or fleeing)",
+            "slap": "55% (46% then)"
+          }
+        }
+      ],
+      "skills": {
+        "jealousy": {
+          "name": "Jealousy",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "foe",
+          "power": "1.4\u00d7 ATK",
+          "desc": "Attacks the most wounded copy of herself."
+        },
+        "charm": {
+          "name": "Charm",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "brink",
+          "power": "\u2014",
+          "desc": "+12 Stress to the ally closest to a Stress Check or fleeing."
+        },
+        "slap": {
+          "name": "Slap",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.3\u00d7 ATK",
+          "desc": "15% crit chance."
+        }
+      }
+    },
+    "unwound": {
+      "phases": [
+        {
+          "id": "p1",
+          "label": "The Hellstar is above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "The Hellstar is at 50% HP or below: Offbeat +20 Stress",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "unwind"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "offbeat"
+        }
+      ],
+      "skills": {
+        "unwind": {
+          "name": "Unwind",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "all",
+          "power": "1.0\u00d7 ATK",
+          "desc": "Hits the whole party."
+        },
+        "offbeat": {
+          "name": "Offbeat",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress",
+            "Physical"
+          ],
+          "sound": true,
+          "target": "last",
+          "late": true,
+          "power": "0.8\u00d7 ATK",
+          "desc": "Hits whoever acted last (decided when it acts): damage, +12 Stress (+20 in phase 2)."
+        }
+      }
+    },
+    "hellstar": {
+      "overdrive": true,
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: it opens wider (Danger 100, Devour 3.2\u00d7, Tongue regrows in 2)",
+          "free": true
+        }
+      ],
+      "parts": [
+        {
+          "key": "tongue",
+          "respawn": 3,
+          "respawnP2": 2,
+          "label": "Hellstar Tongue"
+        }
+      ],
+      "rules": [
+        {
+          "label": "Overdrive is full and the Tongue is attached",
+          "skill": "swallow"
+        },
+        {
+          "label": "Overdrive is full but the Tongue is severed",
+          "skill": "hunger"
+        },
+        {
+          "label": "The marked ally has Blink and someone else does not (it looks away)",
+          "react": true,
+          "skill": "gaze"
+        },
+        {
+          "label": "An ally is marked and the Tongue is attached",
+          "skill": "devour"
+        },
+        {
+          "label": "An ally is marked but the Tongue is severed",
+          "skill": "stare"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "gaze"
+        }
+      ],
+      "skills": {
+        "gaze": {
+          "name": "Gaze",
+          "rank": 3,
+          "tags": [
+            "Mark"
+          ],
+          "target": "unblinked",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "Marks a target. Next turn it Devours them (if the Tongue is attached) or Stares."
+        },
+        "devour": {
+          "name": "Devour",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "mark",
+          "power": "2.8\u00d7 ATK (3.2\u00d7 in phase 2)",
+          "desc": "Massive damage to the marked ally. Misses if they are airborne; Blink dodges it."
+        },
+        "stare": {
+          "name": "Stare",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "mark",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "With no Tongue, it can only stare: +15 Stress to the marked ally. The mark clears."
+        },
+        "swallow": {
+          "name": "Swallow",
+          "rank": 6,
+          "tags": [
+            "Combined",
+            "Physical",
+            "Stress"
+          ],
+          "odReset": true,
+          "target": "all",
+          "power": "1.6\u00d7 ATK",
+          "desc": "The star and its Tongue together: heavy damage and +20 Stress to each ally. The Tongue's next turn is synced to the star's."
+        },
+        "hunger": {
+          "name": "Hunger",
+          "rank": 4,
+          "tags": [
+            "Physical"
+          ],
+          "odReset": true,
+          "target": "lowest",
+          "power": "2.0\u00d7 ATK",
+          "desc": "With no Tongue, it vents its Overdrive into the weakest ally."
+        }
+      }
+    },
+    "tongue": {
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "lick"
+        }
+      ],
+      "skills": {
+        "lick": {
+          "name": "Lick",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Delay"
+          ],
+          "target": "random",
+          "power": "1.0\u00d7 ATK",
+          "desc": "Damage and pushes the target back 1 slot."
+        }
+      }
+    },
+    "bell": {
+      "notes": [
+        "Every turn, before it acts: +6 Danger. Spiral Cut gets stronger as Danger rises."
+      ],
+      "rules": [
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "peal"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "toll"
+        }
+      ],
+      "skills": {
+        "peal": {
+          "name": "Peal",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.9\u00d7 ATK",
+          "desc": "One heavy hit."
+        },
+        "toll": {
+          "name": "Toll",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress",
+            "Physical"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "0.6\u00d7 ATK",
+          "desc": "Light damage and +14 Stress to each ally."
+        }
+      }
+    },
+    "leech": {
+      "rules": [
+        {
+          "label": "It is below 75% HP and did not Drain last turn",
+          "skill": "drain"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "bite"
+        }
+      ],
+      "skills": {
+        "drain": {
+          "name": "Drain",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Heal"
+          ],
+          "target": "lowest",
+          "power": "1.1\u00d7 ATK",
+          "desc": "Hits the ally with the lowest HP% and heals itself by the damage dealt."
+        },
+        "bite": {
+          "name": "Bite",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "random",
+          "power": "1.5\u00d7 ATK",
+          "desc": "+10 Stress to the target."
+        }
+      }
+    },
+    "hand": {
+      "notes": [
+        "Comes in groups of 4. Each one acts often (Rank 2).",
+        "The first doll to be countered remembers it: while an ally has Counter ready, that one doll goes for someone else. If it falls, the next countered doll learns."
+      ],
+      "rules": [
+        {
+          "label": "It is the first standing doll to have been countered, and an ally has Counter ready",
+          "react": true,
+          "skill": "clutch",
+          "target": "uncountered"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "clutch"
+        }
+      ],
+      "skills": {
+        "clutch": {
+          "name": "Clutch",
+          "rank": 2,
+          "tags": [
+            "Physical"
+          ],
+          "target": "biggest",
+          "power": "1.1\u00d7 ATK",
+          "desc": "Fast and light."
+        }
+      }
+    },
+    "maw": {
+      "rules": [
+        {
+          "label": "This is its 4th, 8th, 12th\u2026 turn",
+          "skill": "drop"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "noose"
+        }
+      ],
+      "skills": {
+        "drop": {
+          "name": "Noose Drop",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "all",
+          "power": "3.8\u00d7 ATK",
+          "desc": "Heavy damage and +10 Stress to each ally on the ground. Airborne allies are not hit."
+        },
+        "noose": {
+          "name": "Noose",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "0.9\u00d7 ATK",
+          "desc": "A single swing."
+        }
+      }
+    },
+    "shell": {
+      "notes": [
+        "Very high DEF and Magic DEF: light hits barely hurt her.",
+        "Howl lowers her damage by 20%.",
+        "Every turn she sinks the ground further: +10% damage per turn taken, so long fights get dangerous."
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "topple"
+        }
+      ],
+      "skills": {
+        "topple": {
+          "name": "Topple",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.5\u00d7 ATK",
+          "desc": "A slow, heavy hit."
+        }
+      }
+    },
+    "fencer": {
+      "notes": [
+        "Targets the ally with the highest Speed, until crits have given Hisui +30% damage; then it leaves her alone."
+      ],
+      "rules": [
+        {
+          "label": "An ally has +30% damage or more from crits (Hisui)",
+          "skill": "lunge",
+          "target": "fastestCold"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "lunge"
+        }
+      ],
+      "skills": {
+        "lunge": {
+          "name": "Lunge",
+          "rank": 2,
+          "tags": [
+            "Physical"
+          ],
+          "target": "fastest",
+          "power": "1.0\u00d7 ATK",
+          "desc": "45% crit chance."
+        }
+      }
+    },
+    "singer": {
+      "notes": [
+        "Comes in groups of 5.",
+        "Counter-Melody cancels the whole Last Song, hit included."
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "song"
+        }
+      ],
+      "skills": {
+        "song": {
+          "name": "Last Song",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress",
+            "Physical"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "0.7\u00d7 ATK",
+          "desc": "+4 Stress to each ally, then a light hit on one random ally."
+        }
+      }
+    },
+    "glass": {
+      "notes": [
+        "Its damage only grows on turns it takes, so pushing it back keeps it weak.",
+        "Breaking it wakes it angry: its next turn is Rude Awakening, so Break it only when you can use the opening."
+      ],
+      "rules": [
+        {
+          "label": "It was Broken since its last turn",
+          "react": true,
+          "skill": "wake"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "lash"
+        }
+      ],
+      "skills": {
+        "wake": {
+          "name": "Rude Awakening",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "all",
+          "power": "1.0\u00d7 ATK",
+          "desc": "Woken by Break: damage and +10 Stress to each ally, and its damage rises another +25%."
+        },
+        "lash": {
+          "name": "Dream Lash",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.3\u00d7 ATK, +25% per turn taken",
+          "desc": "Its passive adds +25% damage at the start of each of its turns, with no limit."
+        }
+      }
+    },
+    "tide": {
+      "notes": [
+        "Nothing stops the countdown.",
+        "If Counter-Melody is up when it acts, it Beckons instead of Calling, and the song fades unused."
+      ],
+      "rules": [
+        {
+          "label": "This is its 9th turn",
+          "skill": "pull"
+        },
+        {
+          "label": "Counter-Melody is up",
+          "react": true,
+          "skill": "beckon"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "calling"
+        }
+      ],
+      "skills": {
+        "pull": {
+          "name": "The Pull",
+          "rank": 3,
+          "tags": [
+            "Defeat"
+          ],
+          "target": "all",
+          "power": "\u2014",
+          "desc": "The party walks into the holes made for them. You lose."
+        },
+        "beckon": {
+          "name": "Beckon",
+          "rank": 4,
+          "tags": [
+            "Delay"
+          ],
+          "target": "next",
+          "late": true,
+          "power": "\u2014",
+          "desc": "It waits out the song while a silent hole fits the ally about to act: pushed back 1 slot. Slow (Delay 4). The Counter-Melody fades unused."
+        },
+        "calling": {
+          "name": "Calling",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress",
+            "Delay",
+            "Physical"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "0.6\u00d7 ATK",
+          "desc": "Each ally who hears it steps toward the holes: +6 Stress and pushed back 2 slots. Then light damage to all."
+        }
+      }
+    },
+    "exec": {
+      "notes": [
+        "Behead comes after two Chisels. If Provoke is up then, it Chisels Kugai instead and holds Behead for one turn; a held Behead ignores Provoke, so cover the weakest."
+      ],
+      "rules": [
+        {
+          "label": "Behead was held last turn",
+          "skill": "execute"
+        },
+        {
+          "label": "Provoke is up (Behead waits a turn)",
+          "react": true,
+          "skill": "chisel"
+        },
+        {
+          "label": "It has Chiseled twice since its last Behead",
+          "skill": "behead"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "chisel"
+        }
+      ],
+      "skills": {
+        "behead": {
+          "name": "Behead",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "lowest",
+          "power": "4.6\u00d7 ATK",
+          "desc": "Massive damage to the ally with the lowest HP%."
+        },
+        "execute": {
+          "name": "Held Behead",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "lowest",
+          "noProvoke": true,
+          "power": "4.6\u00d7 ATK",
+          "desc": "A Behead it waited a turn for. Provoke cannot pull it away; Cover and Blink still work."
+        },
+        "chisel": {
+          "name": "Chisel",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "lowest",
+          "power": "1.4\u00d7 ATK",
+          "desc": "Always finds the ally with the lowest HP%."
+        }
+      }
+    },
+    "pilgrim": {
+      "notes": [
+        "Your bag starts empty in this fight.",
+        "80 DEF; Acid lowers it to 56.",
+        "Grease Rain only falls on allies without Earplugs, and it holds the rain while fewer than 2 of them are exposed."
+      ],
+      "rules": [
+        {
+          "label": "At least 2 allies have no Earplugs and it did not rain last turn",
+          "skill": "rain"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "fist"
+        }
+      ],
+      "skills": {
+        "rain": {
+          "name": "Grease Rain",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+16 Stress to each ally without Earplugs. +4 Danger. Not a sound attack."
+        },
+        "fist": {
+          "name": "Slick Fist",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.4\u00d7 ATK",
+          "desc": "A greasy punch."
+        }
+      }
+    },
+    "hour": {
+      "notes": [
+        "Provoke redirects Devour to Kugai.",
+        "Blink on the marked ally makes it look away and Gaze at someone without Blink. Once everyone has Blink it Devours anyway."
+      ],
+      "rules": [
+        {
+          "label": "The marked ally has Blink and someone else does not (it looks away)",
+          "react": true,
+          "skill": "gaze"
+        },
+        {
+          "label": "An ally is marked",
+          "skill": "devour"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "gaze"
+        }
+      ],
+      "skills": {
+        "gaze": {
+          "name": "Gaze",
+          "rank": 3,
+          "tags": [
+            "Mark"
+          ],
+          "target": "unblinked",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "Marks a target. Next turn it Devours them."
+        },
+        "devour": {
+          "name": "Devour",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "mark",
+          "power": "6.0\u00d7 ATK",
+          "desc": "Massive damage to the marked ally. Misses if they are airborne; Blink dodges it."
+        }
+      }
+    },
+    "well": {
+      "notes": [
+        "The tutorial fight. No tricks beyond the turn order and Stress."
+      ],
+      "rules": [
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "note"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              40,
+              "draw"
+            ],
+            [
+              60,
+              "bucket"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "draw": {
+          "name": "Spiral Draw",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Delay"
+          ],
+          "target": "random",
+          "power": "0.6\u00d7 ATK",
+          "desc": "The water turns: damage, and the target is pulled back 2 slots (+8 Stress)."
+        },
+        "bucket": {
+          "name": "Bucket",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.4\u00d7 ATK",
+          "desc": "10% crit chance."
+        },
+        "note": {
+          "name": "The Note",
+          "rank": 4,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+10 Stress to each ally. +4 Danger."
+        }
+      }
+    },
+    "wolf": {
+      "notes": [
+        "It shares the fight with The Dead Wolf, its second slot in the turn order.",
+        "When it falls, The Dead Wolf's turn comes forward to within 1 slot.",
+        "Each time it gets up again, its ATK rises 20%."
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              65,
+              "bite"
+            ],
+            [
+              35,
+              "hamstring"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "bite": {
+          "name": "Bite",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.5\u00d7 ATK",
+          "desc": "12% crit chance."
+        },
+        "hamstring": {
+          "name": "Hamstring",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Delay"
+          ],
+          "target": "lowest",
+          "power": "0.9\u00d7 ATK",
+          "desc": "Pushes the ally with the lowest HP% back 1 slot (+4 Stress)."
+        }
+      }
+    },
+    "wolfdead": {
+      "notes": [
+        "It takes no damage. Any hit pins it until its next turn.",
+        "On its turn: with the wolf down and the slot pinned, the wolf stays dead and the fight ends. With the wolf down and no pin, the wolf gets up. With the wolf up, it counts back and the pin wears off."
+      ],
+      "rules": [
+        {
+          "label": "The wolf is down and this slot is pinned",
+          "react": true,
+          "skill": "still"
+        },
+        {
+          "label": "The wolf is down",
+          "react": true,
+          "skill": "rewind"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "count"
+        }
+      ],
+      "skills": {
+        "still": {
+          "name": "Stays Dead",
+          "rank": 3,
+          "tags": [
+            "Defeat"
+          ],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "Pinned while the wolf is down: the wolf stays dead, and its second slot closes. You win."
+        },
+        "rewind": {
+          "name": "Rewind",
+          "rank": 3,
+          "tags": [
+            "Heal",
+            "Stress"
+          ],
+          "target": "all",
+          "power": "\u2014",
+          "desc": "The wolf gets up at 75% HP with ATK +20% for each time it has. +8 Stress to each ally."
+        },
+        "count": {
+          "name": "Count Back",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+6 Stress to each ally. A pin wears off."
+        }
+      }
+    },
+    "hen": {
+      "notes": [
+        "Underwater she can't be targeted. Miren landing from Jump splashes her up until her next turn; his landing hit never reaches her.",
+        "Each time she surfaces, everyone who sees her gains 10 Stress.",
+        "Every 4th turn she comes up for air on her own.",
+        "At the start of each of her turns she calls a Wet Chick, up to 3."
+      ],
+      "parts": [
+        {
+          "key": "chick",
+          "respawn": 0,
+          "label": "Wet Chick (one called each of her turns, up to 3)"
+        }
+      ],
+      "landProof": true,
+      "rules": [
+        {
+          "label": "This is its 4th, 8th, 12th\u2026 turn",
+          "skill": "air"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "peck"
+        }
+      ],
+      "skills": {
+        "peck": {
+          "name": "Peck",
+          "rank": 4,
+          "tags": [
+            "Physical"
+          ],
+          "target": "lowest",
+          "power": "1.5\u00d7 ATK",
+          "desc": "From under the water, at the ally with the lowest HP%."
+        },
+        "air": {
+          "name": "Come Up for Air",
+          "rank": 4,
+          "tags": [
+            "Heal"
+          ],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "She surfaces until her next turn and can be hit: +10 Stress to each ally. Each Wet Chick alive heals her 10% HP."
+        }
+      }
+    },
+    "chick": {
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              60,
+              "peep"
+            ],
+            [
+              40,
+              "hum"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "peep": {
+          "name": "Peep",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.0\u00d7 ATK",
+          "desc": "A light, wet peck."
+        },
+        "hum": {
+          "name": "Hum",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "stress",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "+8 Stress to the ally closest to a Stress Check who can hear it."
+        }
+      }
+    },
+    "pelt": {
+      "notes": [
+        "Empty, it takes no damage.",
+        "Summon Hound bites in and holds it open for 2 of its turns: every hit lands, Goku can't act, and it thrashes at her. The hold ends early if Goku falls.",
+        "On its 4th, 8th\u2026 turn it puts on the ally with the lowest HP%, and can be hurt until its next turn."
+      ],
+      "rules": [
+        {
+          "label": "The hound holds it open (it thrashes at Goku)",
+          "react": true,
+          "skill": "thrash"
+        },
+        {
+          "label": "This is its 4th, 8th, 12th\u2026 turn",
+          "skill": "wear"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "sleeve"
+        }
+      ],
+      "skills": {
+        "sleeve": {
+          "name": "Empty Sleeve",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "random",
+          "power": "1.3\u00d7 ATK",
+          "desc": "The arm is a person's: damage and +8 Stress. 10% crit chance."
+        },
+        "thrash": {
+          "name": "Thrash",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "summoner",
+          "noProvoke": true,
+          "power": "1.3\u00d7 ATK",
+          "desc": "Held open, it fights the hound through Goku."
+        },
+        "wear": {
+          "name": "Put On",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "lowest",
+          "power": "0.8\u00d7 ATK",
+          "desc": "Damage and +15 Stress to the ally with the lowest HP%. Full, it takes damage until its next turn."
+        }
+      }
+    },
+    "lamp": {
+      "notes": [
+        "It takes no damage while any Wick is lit.",
+        "When the last Wick goes out it is dark for 2 of its turns and takes damage; after the second, it relights every Wick."
+      ],
+      "parts": [
+        {
+          "key": "wick",
+          "respawn": 0,
+          "label": "Wick \u00d73 (relit by the other Wicks, or by the Hollow when the dark ends)"
+        }
+      ],
+      "rules": [
+        {
+          "label": "It is dark",
+          "react": true,
+          "skill": "grope"
+        },
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "smoke"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "flare"
+        }
+      ],
+      "skills": {
+        "flare": {
+          "name": "Flare",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.5\u00d7 ATK",
+          "desc": "10% crit chance."
+        },
+        "smoke": {
+          "name": "Lamp Smoke",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "all",
+          "power": "\u2014",
+          "desc": "Smoke from something that isn't oil: +14 Stress to each ally. +4 Danger."
+        },
+        "grope": {
+          "name": "Grope",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.0\u00d7 ATK",
+          "desc": "In the dark, it feels for someone."
+        }
+      }
+    },
+    "wick": {
+      "notes": [
+        "An all-enemy attack (Darkga, an all-enemy Limit Break) can't put out a Wick at full HP: it stays lit at 1 HP.",
+        "While another Wick is out, its turn relights one at full HP and halves its own HP."
+      ],
+      "rules": [
+        {
+          "label": "Another Wick is out",
+          "react": true,
+          "skill": "relight"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              55,
+              "gutter"
+            ],
+            [
+              45,
+              "spit"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "relight": {
+          "name": "Relight",
+          "rank": 3,
+          "tags": [
+            "Heal"
+          ],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "Relights one Wick that is out, at full HP, from its own flame: this Wick drops to half its HP."
+        },
+        "gutter": {
+          "name": "Gutter",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "random",
+          "power": "0.7\u00d7 ATK",
+          "desc": "Damage and +6 Stress."
+        },
+        "spit": {
+          "name": "Spit Oil",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.2\u00d7 ATK",
+          "desc": "It isn't oil."
+        }
+      }
+    },
+    "rested": {
+      "notes": [
+        "Four identical sleepers. One is the original, and only it takes damage. They all show its HP.",
+        "A hit on a copy wakes it and shows it is a copy, but splits off a new sleeper (up to 6 bodies).",
+        "At the start of each sleeper's turn, the original rests: +1.5% HP. Sleeping copies take no turns, so they don't rest it.",
+        "Kiri's Lullaby puts every copy to sleep for 2 of its turns. The original never sleeps.",
+        "When the original falls, the copies go with it."
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              65,
+              "yawn"
+            ],
+            [
+              35,
+              "snore"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "yawn": {
+          "name": "Yawn",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "0.9\u00d7 ATK",
+          "desc": "Damage, and a 10% chance of Sleep: the target loses their next turn unless a hit wakes them first."
+        },
+        "snore": {
+          "name": "Snore",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+10 Stress to each ally who can hear it."
+        }
+      }
+    },
+    "tracks": {
+      "notes": [
+        "A copy of each of the three you brought, with their stats and 130% of their HP.",
+        "Each attack it copies also adds 10 Stress to whoever it hits.",
+        "On its turn a copy does what its original did on their last turn. If you attacked Natsu's copy, your copy attacks Natsu. A heal on an ally heals that ally's copy. Defend makes it brace.",
+        "Commands with nothing to copy (Soothe, Howl, Counter-Melody, Provoke, Mix, Foresee, Earplugs) do nothing when it repeats them."
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "follow"
+        }
+      ],
+      "skills": {
+        "follow": {
+          "name": "Follow",
+          "rank": 3,
+          "tags": [
+            "Mirror"
+          ],
+          "target": "mirror",
+          "power": "As its original's command",
+          "desc": "Repeats its original's last command at the same power, turned back on the party. Its Delay is that command's Delay."
+        }
+      }
+    },
+    "helmsman": {
+      "notes": [
+        "While the ship is on course he can't be targeted.",
+        "Any push on the Hull throws the ship off course until his next turn. If the Hull is destroyed, the ship stays off course."
+      ],
+      "parts": [
+        {
+          "key": "hull",
+          "respawn": 0,
+          "label": "The Hull"
+        }
+      ],
+      "rules": [
+        {
+          "label": "This is its 4th, 8th, 12th\u2026 turn",
+          "skill": "correct"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              60,
+              "pin"
+            ],
+            [
+              40,
+              "route"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "correct": {
+          "name": "Course Correction",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "all",
+          "power": "1.1\u00d7 ATK",
+          "desc": "The ship heels over: damage to each ally."
+        },
+        "pin": {
+          "name": "Belaying Pin",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.3\u00d7 ATK",
+          "desc": "10% crit chance."
+        },
+        "route": {
+          "name": "Same Route",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "brink",
+          "power": "\u2014",
+          "desc": "+12 Stress to the ally closest to a Stress Check. It has always been this route."
+        }
+      }
+    },
+    "hull": {
+      "notes": [
+        "A push on it (Delay Shot, a Limit Break push, Disrupt) throws the ship off course: everyone not Defending is pushed back 2 slots, and the Helmsman can be hit until his next turn."
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              60,
+              "creak"
+            ],
+            [
+              40,
+              "crew"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "creak": {
+          "name": "Creak",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.2\u00d7 ATK",
+          "desc": "A beam swings loose."
+        },
+        "crew": {
+          "name": "The Old Crew",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "brink",
+          "power": "\u2014",
+          "desc": "+10 Stress to the ally closest to a Stress Check: the crew who flew the route before climb out of the planks."
+        }
+      }
+    },
+    "chorister": {
+      "notes": [
+        "Comes in fours. Each Hymn adds 2 more Stress for every other Chorister still singing."
+      ],
+      "rules": [
+        {
+          "label": "This is its 4th, 8th, 12th\u2026 turn",
+          "skill": "amen"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              60,
+              "hymn"
+            ],
+            [
+              40,
+              "plate"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "hymn": {
+          "name": "Hymn",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+4 Stress to each ally who can hear it, +2 more for each other Chorister still singing (up to +10)."
+        },
+        "amen": {
+          "name": "Amen",
+          "rank": 4,
+          "tags": [
+            "Sound",
+            "Stress",
+            "Delay"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+6 Stress and pushed back 1 slot (+4 Stress) for each ally who can hear it."
+        },
+        "plate": {
+          "name": "Collection",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.6\u00d7 ATK",
+          "desc": "The collection plate, edge first."
+        }
+      }
+    },
+    "greyhound": {
+      "notes": [
+        "It can't be KO'd. Every hit raises its ATK 10% instead.",
+        "Goku acts on her own. On her turn, if her Stress is under 50, she calls the hound back one step. Three steps end the fight.",
+        "Each of its attacks adds 20 Stress to Goku as well, or 10 if its target is Defending and holds it back."
+      ],
+      "rules": [
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "pounce"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "bite"
+        }
+      ],
+      "skills": {
+        "bite": {
+          "name": "Bite",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "random",
+          "power": "1.4\u00d7 ATK",
+          "desc": "Damage, and +20 Stress to Goku (+10 if the target is Defending: they hold it back)."
+        },
+        "pounce": {
+          "name": "Pounce",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "lowest",
+          "power": "2.0\u00d7 ATK",
+          "desc": "Damage to the ally with the lowest HP%, and +20 Stress to Goku (+10 if the target is Defending)."
+        }
+      }
+    },
+    "whisperer": {
+      "hint": "Give her no one to stand behind.",
+      "notes": [
+        "She can't be targeted while anyone she stands behind is still fighting.",
+        "A whispered ally can only carry out the whisper or Swap out. Swapping them out leaves her exposed until her next turn, when she moves behind someone else.",
+        "Half of her whispers are to attack an ally (1.6\u00d7 the ally's ATK); the rest are to stand still."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP: she stands behind one ally"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: she stands behind two, and is exposed only when both are gone",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "aloud"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "whisper"
+        }
+      ],
+      "skills": {
+        "aloud": {
+          "name": "Read Aloud",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "She reads out what each of you is about to do: +10 Stress to each ally who can hear it. She whispers to no one this turn."
+        },
+        "whisper": {
+          "name": "Whisper",
+          "rank": 3,
+          "tags": [
+            "Stress",
+            "Silence"
+          ],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "Whispers the next command of each ally she stands behind: +12 Stress, a 20% chance of Silence for 2 turns, and a 50% chance the command is to attack an ally."
+        }
+      }
+    },
+    "engine": {
+      "hint": "It runs faster when it is hurt.",
+      "notes": [
+        "Below 50% HP each of its turns comes 2 slots sooner. Delay attacks and Break still work."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP: slow"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: overclocked, its turns come 2 slots sooner",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "label": "This is its 3rd, 6th, 9th\u2026 turn",
+          "skill": "resonate"
+        },
+        {
+          "phase": "p1",
+          "label": "Phase 1",
+          "skill": "stomp"
+        },
+        {
+          "phase": "p2",
+          "label": "Phase 2",
+          "roll": [
+            [
+              55,
+              "stomp"
+            ],
+            [
+              45,
+              "trample"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "stomp": {
+          "name": "Stomp",
+          "rank": 4,
+          "tags": [
+            "Physical",
+            "Paralyze"
+          ],
+          "target": "random",
+          "power": "1.7\u00d7 ATK",
+          "desc": "A 20% chance of Paralyze for 2 turns."
+        },
+        "resonate": {
+          "name": "Resonance",
+          "rank": 4,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "The people inside it hum: +16 Stress to each ally. +5 Danger."
+        },
+        "trample": {
+          "name": "Trample",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "all",
+          "power": "1.0\u00d7 ATK",
+          "desc": "Walks over everyone."
+        }
+      }
+    },
+    "abbot": {
+      "hint": "Put them back to rest.",
+      "notes": [
+        "He can't be targeted while any of his Lead Listeners is standing (not in its coffin).",
+        "At the start of each of his turns, every coffin that wasn't sealed opens and its Listener climbs out at full HP.",
+        "In phase 2, every 2nd turn he reopens a sealed coffin."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: every 2nd turn he reopens a sealed coffin",
+          "free": true
+        }
+      ],
+      "parts": [
+        {
+          "key": "listener",
+          "respawn": 0,
+          "label": "Lead Listener \u00d73 (knocked into its coffin at 0 HP; sealed with an item)"
+        }
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              50,
+              "chant"
+            ],
+            [
+              50,
+              "staff"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "chant": {
+          "name": "Chant",
+          "rank": 4,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+12 Stress to each ally who can hear it."
+        },
+        "staff": {
+          "name": "Prayer Staff",
+          "rank": 4,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.5\u00d7 ATK",
+          "desc": "10% crit chance."
+        }
+      }
+    },
+    "listener": {
+      "notes": [
+        "Already dead: at 0 HP it is only knocked into its coffin.",
+        "Before the Abbot's next turn, an ally who didn't knock it in must seal the coffin with any item (use the item on it). Otherwise it climbs out at full HP."
+      ],
+      "rules": [
+        {
+          "label": "It is in its coffin",
+          "react": true,
+          "skill": "lie"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              70,
+              "touch"
+            ],
+            [
+              30,
+              "listen"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "lie": {
+          "name": "Lie Still",
+          "rank": 3,
+          "tags": [],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "In its coffin, it does nothing."
+        },
+        "touch": {
+          "name": "Dry Touch",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Paralyze"
+          ],
+          "target": "random",
+          "power": "1.2\u00d7 ATK",
+          "desc": "A 20% chance of Paralyze for 2 turns."
+        },
+        "listen": {
+          "name": "Listen",
+          "rank": 3,
+          "tags": [
+            "Stress"
+          ],
+          "target": "brink",
+          "power": "\u2014",
+          "desc": "It listens to your heart: +10 Stress to the ally closest to a Stress Check."
+        }
+      }
+    },
+    "mirenslot": {
+      "hint": "Every time he moves, they move.",
+      "notes": [
+        "One turn shared by every copy: each turn, the next copy in line acts. Every time the real Miren acts, the copies take a turn right after him.",
+        "A copy in the air can't be targeted; it lands on its next action.",
+        "Each copy defeated pushes the real Miren back 2 slots."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "More than 2 copies left"
+        },
+        {
+          "id": "p2",
+          "label": "2 copies or fewer: they Jump every turn",
+          "free": true
+        }
+      ],
+      "parts": [
+        {
+          "key": "mirencopy",
+          "respawn": 0,
+          "label": "Miren \u00d74 (copies from the save points)"
+        }
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "turn"
+        }
+      ],
+      "skills": {
+        "turn": {
+          "name": "The Next Miren",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "none",
+          "power": "1.4\u00d7 ATK (Spear), 3.2\u00d7 ATK (Land)",
+          "desc": "The next copy in line: lands if it is in the air, Jumps (40%, always in phase 2), or thrusts with its Spear (+10 Stress)."
+        }
+      }
+    },
+    "mirencopy": {
+      "noTurn": true,
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "wait"
+        }
+      ],
+      "skills": {
+        "wait": {
+          "name": "Argue",
+          "rank": 3,
+          "tags": [],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "It acts only through The Mirens' Turn."
+        }
+      }
+    },
+    "facethief": {
+      "hint": "Give them back their faces.",
+      "notes": [
+        "Each missing feature: \u221220% ATK, DEF and MAG. Missing all three: KO'd (the face comes back with them), and she heals 25%.",
+        "A round is the time between two of her turns. A feature comes back when, in the same round, an ally heals its owner and anyone hits her.",
+        "In this fight Tetsugi's Chakra can be aimed at an ally."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: she takes only Kiri's face, and only Tetsugi's Chakra gives it back",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "phase": "p2",
+          "label": "Phase 2: Kiri is here",
+          "skill": "stare",
+          "target": "kiri"
+        },
+        {
+          "label": "Otherwise",
+          "skill": "stare"
+        }
+      ],
+      "skills": {
+        "stare": {
+          "name": "Stare",
+          "rank": 3,
+          "tags": [
+            "Stress",
+            "Confuse"
+          ],
+          "target": "random",
+          "noProvoke": true,
+          "power": "\u2014",
+          "desc": "Steals a feature (eyes, nose, then mouth): \u221220% stats, +10 Stress, a 30% chance of Confuse for 2 turns. The third one KOs and heals her 25%."
+        }
+      }
+    },
+    "licker": {
+      "hint": "It wants new tastes.",
+      "notes": [
+        "A grabbed ally leaves the turn order and can't be targeted: +5 Stress on each of its turns, KO'd after 3.",
+        "It lets go when 3 different characters have hit it since the grab. Swap someone in for the third taste.",
+        "Cover and Provoke don't affect Grab."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP: it grabs one"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: it grabs two at once",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "label": "It is holding someone",
+          "roll": [
+            [
+              60,
+              "lick"
+            ],
+            [
+              40,
+              "savour"
+            ]
+          ]
+        },
+        {
+          "label": "Otherwise",
+          "skill": "grab"
+        }
+      ],
+      "skills": {
+        "grab": {
+          "name": "Grab",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Stress"
+          ],
+          "target": "hungry",
+          "late": true,
+          "noProvoke": true,
+          "power": "0.6\u00d7 ATK",
+          "desc": "Takes the ally with the most Stress (in phase 2, the two with the most) out of the turn order. They are KO'd after 3 of its turns unless 3 different characters hit it."
+        },
+        "lick": {
+          "name": "Lick",
+          "rank": 4,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.3\u00d7 ATK",
+          "desc": "10% crit chance."
+        },
+        "savour": {
+          "name": "Savour",
+          "rank": 4,
+          "tags": [
+            "Stress"
+          ],
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+8 Stress to each ally it isn't holding."
+        }
+      }
+    },
+    "congregation": {
+      "hint": "Look where it isn't looking.",
+      "notes": [
+        "It takes no damage from the ally it is staring at, and the stare adds 10 Stress to them at the start of each of its turns.",
+        "Above 50% HP, a critical hit or a Limit Break pulls the stare onto whoever landed it.",
+        "At 50% HP it splits into 3 Faces, each staring at a different active ally. Each Face can be hurt only by the other two."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: it splits into 3 Faces",
+          "free": true
+        }
+      ],
+      "rules": [
+        {
+          "label": "Every turn",
+          "roll": [
+            [
+              60,
+              "verdict"
+            ],
+            [
+              40,
+              "murmur"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "verdict": {
+          "name": "Verdict",
+          "rank": 3,
+          "tags": [
+            "Physical",
+            "Confuse"
+          ],
+          "target": "random",
+          "power": "1.4\u00d7 ATK",
+          "desc": "A 30% chance of Confuse for 2 turns."
+        },
+        "murmur": {
+          "name": "Murmur",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+8 Stress to each ally who can hear it."
+        }
+      }
+    },
+    "taste": {
+      "hint": "Wake them all at once.",
+      "notes": [
+        "At the start of each of its turns it heals 5% for each Sleeper still humming. A Sleeper woken four times stays awake for good.",
+        "In phase 2, every other turn Kiri's sleeping body hums a Lullaby that puts every Sleeper back to sleep. It is a sound attack: Counter-Melody cancels it."
+      ],
+      "phases": [
+        {
+          "id": "p1",
+          "label": "Above 50% HP"
+        },
+        {
+          "id": "p2",
+          "label": "50% HP or below: Kiri's sleeping body rises with the village",
+          "free": true
+        }
+      ],
+      "parts": [
+        {
+          "key": "sleeper",
+          "respawn": 0,
+          "label": "Sleeper \u00d74 (villagers: they can't be KO'd)"
+        }
+      ],
+      "rules": [
+        {
+          "phase": "p2",
+          "label": "Phase 2: every other turn, Kiri's body hums",
+          "skill": "kirisong"
+        },
+        {
+          "label": "Otherwise",
+          "roll": [
+            [
+              60,
+              "lap"
+            ],
+            [
+              40,
+              "note"
+            ]
+          ]
+        }
+      ],
+      "skills": {
+        "lap": {
+          "name": "Lap",
+          "rank": 3,
+          "tags": [
+            "Physical"
+          ],
+          "target": "random",
+          "power": "1.4\u00d7 ATK",
+          "desc": "10% crit chance."
+        },
+        "note": {
+          "name": "Village Note",
+          "rank": 3,
+          "tags": [
+            "Sound",
+            "Stress"
+          ],
+          "sound": true,
+          "target": "all",
+          "power": "\u2014",
+          "desc": "+10 Stress to each ally who can hear it."
+        },
+        "kirisong": {
+          "name": "Kiri's Lullaby",
+          "rank": 3,
+          "tags": [
+            "Sound"
+          ],
+          "sound": true,
+          "target": "none",
+          "power": "\u2014",
+          "desc": "Kiri's sleeping body hums: every Sleeper falls back asleep."
+        }
+      }
+    },
+    "sleeper": {
+      "noTurn": true,
+      "rules": [
+        {
+          "label": "Every turn",
+          "skill": "hum"
+        }
+      ],
+      "skills": {
+        "hum": {
+          "name": "Hum",
+          "rank": 3,
+          "tags": [],
+          "target": "none",
+          "power": "\u2014",
+          "desc": "It never acts. While it hums, Taste of Ostrel heals 5% a turn. A hit wakes it for 2 of the boss's turns: no damage, and +10 Stress to the ally who woke it (once per action, however many wake). Woken a fourth time, it stays awake for good."
+        }
+      }
+    }
+  },
+  "sheets": {
+    "ainsel": {
+      "size": [
+        1024,
+        908
+      ],
+      "mode": "RGBA",
+      "sha256": "087f7b1721ab3d2476882e63eedb6cc367935800bd608b56a9fa827f0b132d13"
+    },
+    "amigara": {
+      "size": [
+        1024,
+        1221
+      ],
+      "mode": "RGBA",
+      "sha256": "a7a9e01064eda4206c772cb671aa4b318cf32a8ffd18d99e24831cd5b499a564"
+    },
+    "organ": {
+      "size": [
+        1024,
+        731
+      ],
+      "mode": "RGBA",
+      "sha256": "6fa33aea88d63ae4480a456606774d584217dc28f9cf69852abcbf8245cbac7c"
+    },
+    "orlen": {
+      "size": [
+        1024,
+        727
+      ],
+      "mode": "RGBA",
+      "sha256": "ebec12ad05c419676e7b32cc8700cdce1efa6383831abdfe88c528d490acb196"
+    },
+    "widow": {
+      "size": [
+        1024,
+        898
+      ],
+      "mode": "RGBA",
+      "sha256": "fbc8ae90c245b317f1df95f1dd0776706f09ffc38525e8bdcb689b23ff06280e"
+    },
+    "tongue": {
+      "size": [
+        1024,
+        1291
+      ],
+      "mode": "RGBA",
+      "sha256": "140d10c9d8a36731edb062a93d2d5ced2b0bf0c7f289601fe9540dd49c924e46"
+    },
+    "neighbour": {
+      "size": [
+        1024,
+        1476
+      ],
+      "mode": "RGBA",
+      "sha256": "036c4fb53118eb33e26b56ce0a06e5ee964a78de91d00f004905ce9d4c6dabb9"
+    },
+    "congregation": {
+      "size": [
+        1024,
+        1357
+      ],
+      "mode": "RGBA",
+      "sha256": "cf5993a80d7c88ebba92d383479eba839b5c218dcbb5647a7dbac6d04663b19f"
+    },
+    "facethief": {
+      "size": [
+        1024,
+        803
+      ],
+      "mode": "RGBA",
+      "sha256": "6aa9976470e54c4e31c7ca9528fe1ed885f0155b8fc0a8d5d3cd84ca26c36e56"
+    },
+    "ostrel": {
+      "size": [
+        1024,
+        1073
+      ],
+      "mode": "RGBA",
+      "sha256": "5374680cb029625c141d9cf7603d0ad64b182da610cd3c2505ac69fe19b8c1df"
+    },
+    "pipes": {
+      "size": [
+        1024,
+        1950
+      ],
+      "mode": "RGBA",
+      "sha256": "28a7b777f8324ebdae753942933ec06f5a82b210fdcdde16130809941e43e887"
+    },
+    "puppeteers": {
+      "size": [
+        1024,
+        667
+      ],
+      "mode": "RGBA",
+      "sha256": "cb16ca4565d6fb9cd90895e51257d3d5b58e9ab745a934a984cad446c45fa786"
+    },
+    "fourheard": {
+      "size": [
+        1024,
+        3342
+      ],
+      "mode": "RGBA",
+      "sha256": "60a8d8b908ccd58d7aca4f50f2d690696a87b5f59853db36edeca54a64e1c8ed"
+    },
+    "lastnote": {
+      "size": [
+        1024,
+        416
+      ],
+      "mode": "RGBA",
+      "sha256": "1633991c3b7e266ba1a6c3649bd5c7e2392eaeed85e136b72a1f9a6b5ecf9192"
+    },
+    "pelt": {
+      "size": [
+        1024,
+        363
+      ],
+      "mode": "RGBA",
+      "sha256": "1a1a4bdd786d187e7332719e6a5e77761e010226a4ec3bfcb949e5c7156559d5"
+    },
+    "wellrested": {
+      "size": [
+        1024,
+        864
+      ],
+      "mode": "RGBA",
+      "sha256": "5476ab86ad85a833e1d17faca6f075a8d6a78e6760e487e15c86e2872263fc10"
+    },
+    "lamp": {
+      "size": [
+        1024,
+        926
+      ],
+      "mode": "RGBA",
+      "sha256": "5616d8b4275fef65923253fe9df2d42ed296593890d0c4cccbebb624c1c2fe47"
+    },
+    "lakehen": {
+      "size": [
+        1024,
+        1381
+      ],
+      "mode": "RGBA",
+      "sha256": "1fc8b7e348c87056e24b6454bf7c9ad4ef66644491e4c2b094cb7c077873af12"
+    },
+    "fortyyears": {
+      "size": [
+        1024,
+        1128
+      ],
+      "mode": "RGBA",
+      "sha256": "5aa65fe5789516cb657817ec0b350274a15d8f449f11c31799b19df2b8103de1"
+    },
+    "listeners": {
+      "size": [
+        1024,
+        1198
+      ],
+      "mode": "RGBA",
+      "sha256": "ec31f5ec60ac385bad6e3ef8ed6428398674178b69bc50110d64c046d4b32c21"
+    },
+    "greyhound": {
+      "size": [
+        1024,
+        1146
+      ],
+      "mode": "RGBA",
+      "sha256": "1fede5571a561b601c0210d7f34feefab5f3eaac3514710000c9033a002c6cf9"
+    },
+    "whisperer": {
+      "size": [
+        1024,
+        1525
+      ],
+      "mode": "RGBA",
+      "sha256": "aa44629c827bc946606f1adba141e6eaaf3452f60bb61f1b5a1d645242c2d376"
+    }
+  },
+  "date": "2026-12-08",
+  "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+  "queue_source": {
+    "tracker_source_pr": 91,
+    "tracker_source_commit": "f7fd8ddd5146169a91d89711452e7ec27dac023d",
+    "tracker_generation": 23,
+    "tracker_revision": 49,
+    "resolution": "PR91 has newest queue; default remains22/47 at98dd195. All25 task records match. Import queue metadata only. PR89/90/92/93 concern party animation; no bestiary overlap. Preserve historical delivery and outstanding acceptance states."
+  },
+  "open_pr_files": {
+    "89": [
+      "docs/animation-reviews/2026-12-06-goku-quake/README.md",
+      "docs/animation-reviews/2026-12-06-goku-quake/build-inspector.py",
+      "docs/animation-reviews/2026-12-06-goku-quake/goku-frame-review.html",
+      "docs/animation-reviews/2026-12-06-goku-quake/goku-head-continuity.6x.png",
+      "docs/animation-reviews/2026-12-06-goku-quake/repository-checks.txt",
+      "docs/animation-reviews/2026-12-06-goku-quake/review.json",
+      "docs/animation-reviews/2026-12-06-goku-quake/test-player.cjs",
+      "docs/animation-reviews/2026-12-06-goku-quake/validation.json",
+      "docs/animation-reviews/rotation.json"
+    ],
+    "90": [
+      "assets/party-fx/fuyori-esuna-v01/README.md",
+      "assets/party-fx/fuyori-esuna-v01/build.py",
+      "assets/party-fx/fuyori-esuna-v01/check-render.cjs",
+      "assets/party-fx/fuyori-esuna-v01/encode.py",
+      "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.4x.png",
+      "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.ora",
+      "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/export.cjs",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.4x.png",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.ora",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.apng",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.gif",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.html",
+      "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.mp4",
+      "assets/party-fx/fuyori-esuna-v01/kuro-ally.reused.png",
+      "assets/party-fx/fuyori-esuna-v01/layer.light.activation.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/layer.pixel.activation.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/player.template.html",
+      "assets/party-fx/fuyori-esuna-v01/render-validation.json",
+      "assets/party-fx/fuyori-esuna-v01/render.js",
+      "assets/party-fx/fuyori-esuna-v01/repository-checks.txt",
+      "assets/party-fx/fuyori-esuna-v01/review.v01.4x.png",
+      "assets/party-fx/fuyori-esuna-v01/review.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/runtime-validation.json",
+      "assets/party-fx/fuyori-esuna-v01/scene.dark.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/scene.light.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/scene.pixel-4x.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/scene.pixel-native.v01.png",
+      "assets/party-fx/fuyori-esuna-v01/source/creation-prompt.txt",
+      "assets/party-fx/fuyori-esuna-v01/source/esuna-unbinding.generated.png",
+      "assets/party-fx/fuyori-esuna-v01/source/fuyori-esuna-cast.generated.png",
+      "assets/party-fx/fuyori-esuna-v01/test.cjs",
+      "assets/party-fx/fuyori-esuna-v01/timeline.v01.json",
+      "assets/party-fx/fuyori-esuna-v01/validate.py",
+      "assets/party-fx/fuyori-esuna-v01/validation.v01.json",
+      "docs/sprite-requests/README.md",
+      "docs/sprite-requests/fuyori-esuna-action-2026-12-07.md"
+    ],
+    "91": [
+      "docs/bestiary/README.md",
+      "docs/bestiary/refinement-queue.json",
+      "docs/bestiary/reviews/2026-12-07-audit.json",
+      "docs/bestiary/reviews/2026-12-07-audit.md",
+      "docs/bestiary/reviews/2026-12-07-checks.txt"
+    ],
+    "92": [
+      ".claude/skills/sprite-animation/references/corrections-log.md",
+      "assets/party-fx/ren-delay-shot-v01/build.py",
+      "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.apng",
+      "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.gif",
+      "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.html",
+      "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.mp4",
+      "assets/party-fx/ren-delay-shot-v01/render.js",
+      "assets/party-fx/ren-delay-shot-v01/test.cjs",
+      "assets/party-fx/ren-delay-shot-v01/timeline.v01.json",
+      "assets/party-fx/ren-delay-shot-v01/validation.v01.json",
+      "docs/animation-reviews/2026-12-08-ren-delay-shot/README.md",
+      "docs/animation-reviews/2026-12-08-ren-delay-shot/canonical-discharge.4x.png",
+      "docs/animation-reviews/2026-12-08-ren-delay-shot/make-contact.py",
+      "docs/animation-reviews/2026-12-08-ren-delay-shot/review.json",
+      "docs/animation-reviews/rotation.json"
+    ],
+    "93": [
+      ".claude/skills/sprite-animation/references/corrections-log.md",
+      "assets/party-fx/sayo-counter-melody-v01/README.md",
+      "assets/party-fx/sayo-counter-melody-v01/build.py",
+      "assets/party-fx/sayo-counter-melody-v01/check-render.cjs",
+      "assets/party-fx/sayo-counter-melody-v01/counter-seal.v01.4x.png",
+      "assets/party-fx/sayo-counter-melody-v01/counter-seal.v01.ora",
+      "assets/party-fx/sayo-counter-melody-v01/counter-seal.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/encode.py",
+      "assets/party-fx/sayo-counter-melody-v01/export.cjs",
+      "assets/party-fx/sayo-counter-melody-v01/layer.light.activation.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/layer.pixel.activation.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/player.template.html",
+      "assets/party-fx/sayo-counter-melody-v01/render-validation.json",
+      "assets/party-fx/sayo-counter-melody-v01/render.js",
+      "assets/party-fx/sayo-counter-melody-v01/repository-checks.txt",
+      "assets/party-fx/sayo-counter-melody-v01/review.v01.4x.png",
+      "assets/party-fx/sayo-counter-melody-v01/review.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/runtime-validation.json",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-cast.v01.4x.png",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-cast.v01.ora",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-cast.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.apng",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.gif",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.html",
+      "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.mp4",
+      "assets/party-fx/sayo-counter-melody-v01/scene.dark.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/scene.light.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/scene.pixel-4x.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/scene.pixel-native.v01.png",
+      "assets/party-fx/sayo-counter-melody-v01/source/counter-seal.generated.png",
+      "assets/party-fx/sayo-counter-melody-v01/source/creation-prompt.txt",
+      "assets/party-fx/sayo-counter-melody-v01/source/sayo-counter-cast.generated.png",
+      "assets/party-fx/sayo-counter-melody-v01/test.cjs",
+      "assets/party-fx/sayo-counter-melody-v01/timeline.v01.json",
+      "assets/party-fx/sayo-counter-melody-v01/validate.py",
+      "assets/party-fx/sayo-counter-melody-v01/validation.v01.json",
+      "docs/sprite-requests/README.md",
+      "docs/sprite-requests/sayo-counter-melody-action-2026-12-08.md"
+    ]
+  },
+  "new_tasks": [],
+  "assessment": {
+    "images": "All22 sheets decode and match December7 dimensions/modes/SHA256. No new confirmed raster defect.",
+    "animation": "88 clips,5368 poses pass continuity/authoring checks; live playback unavailable.",
+    "rigging": "Six battle rigs pass numerical parity. Attachment notices require visual inspection, not automatic corrections.",
+    "enemy_ai": "All17 regressions and185 encounter smoke runs pass. Revisited Hen/chick, Pelt, Lamp/Wick and Well-Rested code. No new confirmed independent defect.",
+    "lore": "Viewer inventory reviewed against canon and prior delivered work; unchanged source, no new contradiction established."
+  },
+  "limits": [
+    "Browser launch failed: /usr/lib/chromium/chromium missing. No normal/slow playback or visual approval.",
+    "Bounded audit, not proof that every entry is defect-free.",
+    "No new implementation or balance change."
+  ]
+}

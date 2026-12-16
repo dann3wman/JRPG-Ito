@@ -1,0 +1,14 @@
+{
+  "duration_ms": 4200,
+  "integer_states": 4201,
+  "event_count": 4,
+  "activation_count": 1,
+  "replay_reset": true,
+  "seek_no_events": true,
+  "pause": true,
+  "half_speed_logic": true,
+  "terminal_cleanup": true,
+  "three_slot_token_pull": true,
+  "live_browser_controls": true,
+  "browser_evidence": "Remote player at commit 40b1632: normal/dark and half/light continuous playback; pause stable at 592ms; seek to2500ms kept cue history empty; Replay returned0ms with empty history."
+}

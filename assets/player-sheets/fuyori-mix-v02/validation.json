@@ -1,0 +1,31 @@
+{
+  "source_sha256": "a3ba223d913362a3766d6c1f03bb41bb27ae08813d91b6bc86a4dbc9450daee5",
+  "output_sha256": "f79527fdf460ab6d2bf91f5a09fb3ca23160d9f33a1ccdf78da8beaeb926d379",
+  "changed_pixels": 1423,
+  "changed_cells": [
+    "FM08"
+  ],
+  "other_seven_cells_exact": true,
+  "boots_exact": true,
+  "visible_rgba_pixel_multiset_preserved": true,
+  "palette_colors": 24,
+  "binary_alpha": true,
+  "geometry": [
+    384,
+    192
+  ],
+  "cells": [
+    96,
+    96
+  ],
+  "padding_at_least_8": true,
+  "ora_layers_and_merged_match": true,
+  "nearest_4x_exact": true,
+  "decoded_previews_exact": true,
+  "preview_exposures": 9,
+  "normal_ms": 3600,
+  "slow_ms": 7200,
+  "live_playback_inspected": false,
+  "artistically_approved": false,
+  "engine_tested": false
+}

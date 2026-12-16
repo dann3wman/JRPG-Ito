@@ -1,0 +1,139 @@
+{
+  "review_id": "2026-12-12-sayo-haste",
+  "character": "Sayo",
+  "action": "Haste",
+  "status": "partial_correction_not_artistically_approved",
+  "source": {
+    "repository": "dann3wman/JRPG-Ito",
+    "commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+    "path": "assets/party-fx/sayo-haste-v01/sayo-hastecast.v01.png",
+    "sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+    "prior_review_pr": 69
+  },
+  "selection": "Sayo last reviewed 2026-11-29, least recently reviewed named character after Shio was reviewed December10. Prior Haste review69 merged with defects unresolved; this is a new repair pass from current default head, not a duplicate retry. Open Counter-Melody93 is a different action and is preserved.",
+  "reconciliation": "Default PNG SHA256 matches source hash recorded in Library rotation39 and merged review69. No matching native Haste PNG resolved in fresh exact-name Library search; Sayo singing v02 belongs to Silence. Native Library byte parity remains unknown. Repository34-entry and Library39-entry histories preserved independently. Open reviews89/92/95/98/101 and new action93 were inspected; no open Haste correction found.",
+  "geometry": {
+    "sheet": [
+      384,
+      288
+    ],
+    "cell": [
+      96,
+      96
+    ],
+    "columns": 4,
+    "rows": 3,
+    "order": "row-major SH01..SH12",
+    "pivot": [
+      48,
+      86
+    ],
+    "safe_inset": 8
+  },
+  "sequences": [
+    "Haste: ready, inhale, hand to chest, sing, extend elbow, extend fork, raise wrist, resonant apex, soften song, return fork, lower hand, settle, ready"
+  ],
+  "timing": {
+    "exposures": [
+      300,
+      200,
+      200,
+      250,
+      150,
+      200,
+      200,
+      800,
+      300,
+      250,
+      250,
+      300,
+      1200
+    ],
+    "duration_ms": 4600,
+    "loop": false,
+    "assumptions": "None; source timing retained. Review GIF repeats only for inspection. Slow GIF doubles all holds."
+  },
+  "defects": [
+    "SH07 prong caps joined and left prong darkened; SH09 missing left tip/highlight; SH10 closed-ring cap. Equipment topology flickers through raised/recovery poses.",
+    "Head, choir-face and hand contour variation between independently generated keys remains an artistic continuity concern."
+  ],
+  "changes": [
+    "16 exact pixel edits across SH07, SH09 and SH10 in versioned PNG and original ORA value layers. Sampled cap/highlight colours from intact SH04. All remaining pixels, all nine other poses, frame bounds, boots, wrist/hand anchors, palette and timing preserved."
+  ],
+  "inspection": {
+    "static": "All12 source and revised poses plus enlarged fork/hand crops visually inspected. Ready/inhale/chest anticipation reads; extension/raise/apex path preserved; no translation, crop clipping or foot sliding introduced. SH08 800ms apex and final SH01 1200ms are deliberate holds. Hair and following faces trail the action, but their volume variation needs further artistic judgment. No enemy contact or impact is specified for this self-buff. Terminal ready equals initial ready.",
+    "source_playback": "GitHub original normal/slow animated GIFs visibly sampled in browser; snapshots showed successive poses. This is sampled playback, not a continuous professional motion pass.",
+    "corrected_playback": "Published side-by-side GIFs rebuilt from reopened final PNG inspected in live browser at1x and0.5x. Visible samples included SH08/09 at1x and SH03/07/11/01 at0.5x. Revised fork clarity is visible in SH07/09; SH10 repair inspected in static enlarged crop. These are actual animated-playback samples, not a complete continuous motion-quality pass.",
+    "reference": "Existing contact-sheet samples of 20150123_0qY82e8qugk.mp4 inspected for stationary support-action anticipation and recipient clarity. No timing copied and no fresh continuous reference playback."
+  },
+  "validation": {
+    "source_sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+    "output_sha256": "653c9f8eed726d295f609463176ac9e4e4241d730a166bd3c0f057f05052c2c3",
+    "changed_pixels": 16,
+    "changed_frames": [
+      "SH07",
+      "SH09",
+      "SH10"
+    ],
+    "unchanged_frames": 9,
+    "cell": [
+      96,
+      96
+    ],
+    "sheet": [
+      384,
+      288
+    ],
+    "colours": 24,
+    "binary_alpha": true,
+    "padding_8px": true,
+    "bounds_unchanged": true,
+    "feet_unchanged": true,
+    "ora_recomposition_exact": true,
+    "scale_4x_nearest": true,
+    "gif_exposures_exact": 13,
+    "gif_pixels_exact": true,
+    "normal_ms": 4600,
+    "slow_ms": 9200,
+    "timing_changed": false,
+    "engine_tested": false,
+    "artistically_approved": false,
+    "reopened_ora_and_4x_checked": true
+  },
+  "repository_checks": "tools/check.sh passed on full current-base worktree. Existing Quick Song/Delay drift warnings and unrelated creature attachment advisories retained.",
+  "remaining_issues": [
+    "Full continuous artistic playback approval incomplete; broader head/hand/choir-face volume and silhouette transitions remain unresolved.",
+    "Full actor/effect composition and battle engine import not tested. Versioned actor correction does not replace v01 embedded HTML/movie assets or the standard54-frame party importer.",
+    "Native Library/source parity unknown because matching Haste PNG was not found."
+  ],
+  "github": {
+    "branch": "animation-review/2026-12-12-sayo-haste",
+    "base_branch": "ccr-d8829a5a-ays4x1",
+    "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+    "draft": true,
+    "commit_sha": "bea07155b13b387b7b3c48f64fb79ef19ca2b939",
+    "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/104",
+    "published_tree_sha": "8620ed712d3bf7fa024f2ba33b9cb3a65a389588",
+    "local_inspected_tree_matches_published": true,
+    "checks": {
+      "run_url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48936489061",
+      "conclusion": "success"
+    },
+    "retry_policy": "Reuse branch animation-review/2026-12-12-sayo-haste and PR104 for this review. Artifact commit identifies corrected pixels; later documentation commits may follow."
+  },
+  "output_links": {
+    "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-7ac3d2debd108191b83896b49f278dd4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "sayo-hastecast.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-4785d40e0f8881918b98b432f3c59bfa_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "sayo-hastecast.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-6552f03163d0819192adf48b1058424a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "sayo-hastecast.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-7dabafecaa7c8191a5823d4d1f83fa35_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "sayo-haste.review-4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-da687055aacc8191a2bc3bbf90894544_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "haste.before-after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-a71b714a17a48191a20757a4d3c45ca0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "haste.before-after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-378e756c008c8191918d6ee4a242d20a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "timeline.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-402d381cae3881919ecb2be7f5c40bdd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-fb4642332300819188409d29ecc30e3e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "repository-checks.txt": "https://chatgpt.com/library?file_id=libfile_fde3_f-65df567d0f1c8191a504488b5485dff5_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "sayo-haste-review-2026-12-12.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-7d917bf31af881918fb0af671eb6589b_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+    "sayo-haste-review-2026-12-12.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-198daf978bb88191b74fa83dea048306_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+  },
+  "reference_sha256": "83f5e68a046d518d6df08ddc64789476bb3840e3319aea3b192e68a9460defc0"
+}

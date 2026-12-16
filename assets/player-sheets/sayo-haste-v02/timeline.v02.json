@@ -1,0 +1,1195 @@
+{
+  "action": "Sayo: Haste",
+  "version": 2,
+  "duration_ms": 4600,
+  "fps": 60,
+  "loop": false,
+  "terminal": "effects hidden; Sayo ready; pendulums hidden; status duration belongs to game",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "actor_feet": [
+      224,
+      180
+    ],
+    "effect_pivot": [
+      224,
+      132
+    ],
+    "target_feet": [
+      224,
+      180
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "sayo-hastecast": {
+      "file": "sayo-hastecast.v02.png",
+      "size": [
+        384,
+        288
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 3,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#ECE3E0",
+        "#E6DAD5",
+        "#E0D2CD",
+        "#D7CBC7",
+        "#D2C2BF",
+        "#C2B9BC",
+        "#B7ABAE",
+        "#B1A0A0",
+        "#A09CA4",
+        "#95929A",
+        "#8F8285",
+        "#767884",
+        "#72676B",
+        "#61636E",
+        "#655454",
+        "#57535A",
+        "#4E4F59",
+        "#48464C",
+        "#423E43",
+        "#3A3337",
+        "#2D2A2E",
+        "#232126",
+        "#1D1B1F",
+        "#141215"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "SH01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            26,
+            70,
+            86
+          ],
+          "state": "ready"
+        },
+        {
+          "id": "SH02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            26,
+            70,
+            86
+          ],
+          "state": "inhale"
+        },
+        {
+          "id": "SH03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            26,
+            70,
+            86
+          ],
+          "state": "hand to chest"
+        },
+        {
+          "id": "SH04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            26,
+            70,
+            86
+          ],
+          "state": "sing"
+        },
+        {
+          "id": "SH05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            26,
+            70,
+            86
+          ],
+          "state": "extend elbow"
+        },
+        {
+          "id": "SH06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            26,
+            26,
+            70,
+            86
+          ],
+          "state": "extend fork"
+        },
+        {
+          "id": "SH07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            27,
+            25,
+            70,
+            86
+          ],
+          "state": "raise wrist"
+        },
+        {
+          "id": "SH08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            26,
+            25,
+            72,
+            86
+          ],
+          "state": "resonant apex"
+        },
+        {
+          "id": "SH09",
+          "row": 3,
+          "column": 1,
+          "rect": [
+            0,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            27,
+            26,
+            70,
+            86
+          ],
+          "state": "soften song"
+        },
+        {
+          "id": "SH10",
+          "row": 3,
+          "column": 2,
+          "rect": [
+            96,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            26,
+            70,
+            86
+          ],
+          "state": "return fork"
+        },
+        {
+          "id": "SH11",
+          "row": 3,
+          "column": 3,
+          "rect": [
+            192,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            31,
+            27,
+            70,
+            86
+          ],
+          "state": "lower hand"
+        },
+        {
+          "id": "SH12",
+          "row": 3,
+          "column": 4,
+          "rect": [
+            288,
+            192,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            32,
+            27,
+            70,
+            86
+          ],
+          "state": "settle"
+        }
+      ]
+    },
+    "haste-pendulum": {
+      "file": "../../party-fx/sayo-haste-v01/haste-pendulum.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#F3F0E7",
+        "#E6E1D7",
+        "#DAD3CA",
+        "#CAC8C3",
+        "#C3B9B4",
+        "#AEB0B4",
+        "#AB9EA2",
+        "#9698A6",
+        "#958793",
+        "#828195",
+        "#807286",
+        "#706C83",
+        "#665C74",
+        "#544F64",
+        "#413B50",
+        "#292338"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "SM01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            54,
+            52,
+            75,
+            80
+          ],
+          "state": "seed"
+        },
+        {
+          "id": "SM02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            47,
+            41,
+            80,
+            87
+          ],
+          "state": "awakening"
+        },
+        {
+          "id": "SM03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            47,
+            14,
+            82,
+            114
+          ],
+          "state": "pendulum"
+        },
+        {
+          "id": "SM04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            44,
+            14,
+            85,
+            111
+          ],
+          "state": "pendulum tension"
+        },
+        {
+          "id": "SM05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            21,
+            23,
+            106,
+            100
+          ],
+          "state": "resonant crest"
+        },
+        {
+          "id": "SM06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            18,
+            27,
+            109,
+            98
+          ],
+          "state": "release ribbons"
+        },
+        {
+          "id": "SM07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            24,
+            27,
+            103,
+            96
+          ],
+          "state": "falling fragments"
+        },
+        {
+          "id": "SM08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            41,
+            35,
+            87,
+            86
+          ],
+          "state": "last residue"
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 200
+    },
+    {
+      "frame": 2,
+      "ms": 200
+    },
+    {
+      "frame": 3,
+      "ms": 250
+    },
+    {
+      "frame": 4,
+      "ms": 150
+    },
+    {
+      "frame": 5,
+      "ms": 200
+    },
+    {
+      "frame": 6,
+      "ms": 200
+    },
+    {
+      "frame": 7,
+      "ms": 800
+    },
+    {
+      "frame": 8,
+      "ms": 300
+    },
+    {
+      "frame": 9,
+      "ms": 250
+    },
+    {
+      "frame": 10,
+      "ms": 250
+    },
+    {
+      "frame": 11,
+      "ms": 300
+    },
+    {
+      "frame": 0,
+      "ms": 1200
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 200
+    },
+    {
+      "frame": 1,
+      "ms": 250
+    },
+    {
+      "frame": 2,
+      "ms": 350
+    },
+    {
+      "frame": 3,
+      "ms": 300
+    },
+    {
+      "frame": 4,
+      "ms": 700
+    },
+    {
+      "frame": 5,
+      "ms": 300
+    },
+    {
+      "frame": 6,
+      "ms": 250
+    },
+    {
+      "frame": 7,
+      "ms": 150
+    }
+  ],
+  "effect_start_ms": 900,
+  "effect_hide_ms": 3400,
+  "cues": [
+    {
+      "name": "cast",
+      "ms": 900
+    },
+    {
+      "name": "haste_activate",
+      "ms": 2000
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3400
+    },
+    {
+      "name": "action_complete",
+      "ms": 4600
+    }
+  ],
+  "gameplay_events": "Visual cast and Haste activation cues only; no HP, status or combat rule mutation.",
+  "motion": {
+    "actor_x_keys": [
+      [
+        0,
+        224
+      ],
+      [
+        4600,
+        224
+      ]
+    ],
+    "target_x_keys": [
+      [
+        0,
+        224
+      ],
+      [
+        4600,
+        224
+      ]
+    ],
+    "target_y_keys": [
+      [
+        0,
+        0
+      ],
+      [
+        4600,
+        0
+      ]
+    ],
+    "pendulums": "Two articulated generated parts. Roots split from224,82 to180,82 and268,82 over1350..1600ms. Increasing angular frequency, amplitude20degrees, settle then hide at2700ms; recipient is caster.",
+    "interpolation": "smoothstep integer native pixels",
+    "light_envelope_ms": [
+      1100,
+      2000,
+      2500,
+      3400
+    ],
+    "light_radius_native": 55,
+    "pendulum_pivot": [
+      64,
+      14
+    ],
+    "pendulum_active_ms": [
+      1350,
+      2700
+    ],
+    "pendulum_root_x": [
+      180,
+      268
+    ],
+    "pendulum_root_y": 82,
+    "rotation_degrees": {
+      "amplitude": 20,
+      "phase_radians": "2*pi*(0.9*u+0.85*u*u)+side*pi/2; u=clamp((t-1350)/1000,0,1.35)",
+      "spread_ms": [
+        1350,
+        1600
+      ],
+      "settle_ms": [
+        2350,
+        2700
+      ],
+      "quantization": "integer angle and position, inverse nearest sample"
+    },
+    "trail_delays_ms": [
+      45,
+      90,
+      135
+    ],
+    "runtime_transforms": "No actor translation or scale. Twelve drawn gestures. Pendulum part rotation and root translation follow analytic deterministic curves; generated crest changes drawn keys. Separate light opacity and aftertrails use continuous alpha."
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear pendulum trails and light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "rear crisp pendulums, actor, front crest",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "revision": {
+    "source_sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+    "changes": [
+      {
+        "frame": "SH07",
+        "local": [
+          28,
+          40
+        ],
+        "atlas": [
+          220,
+          136
+        ],
+        "before": [
+          72,
+          70,
+          76,
+          255
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": "SH07",
+        "local": [
+          27,
+          40
+        ],
+        "atlas": [
+          219,
+          136
+        ],
+        "before": [
+          72,
+          70,
+          76,
+          255
+        ],
+        "after": [
+          29,
+          27,
+          31,
+          255
+        ]
+      },
+      {
+        "frame": "SH07",
+        "local": [
+          29,
+          40
+        ],
+        "atlas": [
+          221,
+          136
+        ],
+        "before": [
+          149,
+          146,
+          154,
+          255
+        ],
+        "after": [
+          29,
+          27,
+          31,
+          255
+        ]
+      },
+      {
+        "frame": "SH07",
+        "local": [
+          27,
+          41
+        ],
+        "atlas": [
+          219,
+          137
+        ],
+        "before": [
+          97,
+          99,
+          110,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH07",
+        "local": [
+          27,
+          42
+        ],
+        "atlas": [
+          219,
+          138
+        ],
+        "before": [
+          87,
+          83,
+          90,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH07",
+        "local": [
+          27,
+          43
+        ],
+        "atlas": [
+          219,
+          139
+        ],
+        "before": [
+          114,
+          103,
+          107,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH09",
+        "local": [
+          27,
+          40
+        ],
+        "atlas": [
+          27,
+          232
+        ],
+        "before": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "after": [
+          29,
+          27,
+          31,
+          255
+        ]
+      },
+      {
+        "frame": "SH09",
+        "local": [
+          27,
+          41
+        ],
+        "atlas": [
+          27,
+          233
+        ],
+        "before": [
+          45,
+          42,
+          46,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH09",
+        "local": [
+          27,
+          42
+        ],
+        "atlas": [
+          27,
+          234
+        ],
+        "before": [
+          35,
+          33,
+          38,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH09",
+        "local": [
+          27,
+          43
+        ],
+        "atlas": [
+          27,
+          235
+        ],
+        "before": [
+          45,
+          42,
+          46,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH09",
+        "local": [
+          27,
+          44
+        ],
+        "atlas": [
+          27,
+          236
+        ],
+        "before": [
+          66,
+          62,
+          67,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH10",
+        "local": [
+          32,
+          45
+        ],
+        "atlas": [
+          128,
+          237
+        ],
+        "before": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "after": [
+          29,
+          27,
+          31,
+          255
+        ]
+      },
+      {
+        "frame": "SH10",
+        "local": [
+          33,
+          45
+        ],
+        "atlas": [
+          129,
+          237
+        ],
+        "before": [
+          20,
+          18,
+          21,
+          255
+        ],
+        "after": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": "SH10",
+        "local": [
+          32,
+          46
+        ],
+        "atlas": [
+          128,
+          238
+        ],
+        "before": [
+          45,
+          42,
+          46,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH10",
+        "local": [
+          32,
+          47
+        ],
+        "atlas": [
+          128,
+          239
+        ],
+        "before": [
+          35,
+          33,
+          38,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      },
+      {
+        "frame": "SH10",
+        "local": [
+          32,
+          48
+        ],
+        "atlas": [
+          128,
+          240
+        ],
+        "before": [
+          35,
+          33,
+          38,
+          255
+        ],
+        "after": [
+          224,
+          210,
+          205,
+          255
+        ]
+      }
+    ],
+    "timing_changed": false,
+    "geometry_changed": false,
+    "engine_tested": false
+  }
+}

@@ -1,0 +1,12 @@
+2026-12-15 America/New_York
+Command: tools/check.sh
+Exit: 0
+
+Data check: 0 errors, 2 pre-existing design-document warnings.
+- Sayo Quick Song slots: design doc 2, code 3.
+- General Delay sentence differs from 11 of 18 documented skill delays, including established Foresee Delay 3.
+
+Bestiary behavior: all suites passed.
+Game data reference: current.
+Animation continuity and viewer/battle parity: 22 rigs, 88 clips, 5368 sampled poses, 6 battle rigs compared. Seams, boundaries, pivots, timing, parity and authoring checks passed. Existing attachment ART REVIEW prompts remain.
+Battle simulator smoke: every encounter completed five runs.

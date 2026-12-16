@@ -5076,6 +5076,947 @@
         "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/92",
         "draft": true
       }
+    },
+    {
+      "review_id": "2026-12-08-kugai-protect",
+      "date": "2026-12-08",
+      "character": "Kugai",
+      "selected_sheet_count": 1,
+      "status": "canonical_cape_repair_integrated_partial_review",
+      "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+      "source_path": "assets/party-fx/kugai-protect-v01/kugai-warding.v01.png",
+      "source_sha256": "841d3a27ad3388d58515ca137792fb48155ed2d59a6466d5ee8c0384cdb76bdf",
+      "output_sha256": "9cb360ca63afad181662df07a53bd3213c2cb63d6532cac8d3f7437564f5e7ed",
+      "selection": "Next least-recent named character after Ren; November27 prior review. Open PRs89..94 checked, no duplicate Kugai work.",
+      "reconciliation": "Fresh Library v02 matches repository v02 exactly. Canonical v01 had not incorporated merged four-pixel repair. Preserve both histories; no newer artwork overwritten.",
+      "changes": [
+        "Apply existing v02 PNG/ORA/4x to canonical package; clear KP06 local(76,80),(77,80),(76,81),(76,82) in builder after boot-strip copy.",
+        "Restrict boot invariant to x30..65; assert removed cape pixels stay transparent. Rebuild all canonical previews and review sheets."
+      ],
+      "geometry": {
+        "sheet": [
+          384,
+          192
+        ],
+        "cell": [
+          96,
+          96
+        ],
+        "grid": [
+          4,
+          2
+        ],
+        "pivot": [
+          48,
+          86
+        ],
+        "safe_padding": 8,
+        "palette": 24,
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "sequences": [
+        "Protect: ready, draw, raise, present, brace, hold/cape follow-through, lower, settle, ready"
+      ],
+      "exposures_ms": [
+        300,
+        250,
+        300,
+        350,
+        400,
+        400,
+        300,
+        300,
+        1000
+      ],
+      "duration_ms": 3600,
+      "loop": false,
+      "timing_assumptions": [],
+      "timing_changed": false,
+      "checks": [
+        "Exact four-pixel delta; other seven cells unchanged",
+        "Fresh Library/repository corrected source SHA equality",
+        "All eight before/after still poses and rebuilt ward still inspected",
+        "Runtime and361 rendered state bounds/alpha checks pass",
+        "ORA recomposition,4x,24-color palette, frame bounds and boot registration pass",
+        "216 APNG decoded render slots match; GIF3600ms, MP4216frames60fps decode pass"
+      ],
+      "repository_checks": "Not run on current default: direct Git fetch unavailable, proxy requires unavailable authentication. Files fetched with pinned connector revisions and Git blob hashes verified. Full repository check is still required.",
+      "live_playback_inspected": false,
+      "artistically_approved": false,
+      "engine_tested": false,
+      "remaining_issues": [
+        "Live normal/slow playback and reference-video rhythm inspection unavailable; no motion approval.",
+        "Shield/helmet contours and volume, cape/arm shading continuity need artistic review.",
+        "Full repository checks and engine compatibility unverified. Standalone8-pose sheet is not54-frame importer replacement."
+      ],
+      "output_links": {
+        "kugai-protect.v01.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-16100a33f8388191ae4fca688112e202_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kugai-protect.v01.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-b5c5453a10dc81918cdd81455b079a9c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kugai-protect.v01.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-15fc0c4aa87c8191848330a2c32bacff_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kugai-protect.v01.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-bbe61ffb136881918f4b32d365720673_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.v01(1).json": "https://chatgpt.com/library?file_id=libfile_fde3_f-43b96673347c8191829986e4ef24bd6f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "github": {
+        "branch": "animation-review/2026-12-08-kugai-protect",
+        "commit_sha": "56b8e611b32e5dc70e7425d1ba13a77e751937ba",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/95",
+        "draft": true
+      }
+    },
+    {
+      "review_id": "2026-12-09-fuyori-mix",
+      "date": "2026-12-09",
+      "character": "Fuyori",
+      "action": "Mix",
+      "selected_character_sheet_count": 1,
+      "status": "FM08_registration_corrected_partial_review_not_approved",
+      "selection": "Fuyori and Shio are the least-recent named characters (November28). Fuyori Mix has unresolved continuity defects. Recent Ren/Kugai/Goku review PRs and Fuyori Esuna PR90 are preserved; no open Mix correction exists.",
+      "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+      "source_path": "assets/party-fx/fuyori-mix-v01/fuyori-mixing.v01.png",
+      "source_sha256": "a3ba223d913362a3766d6c1f03bb41bb27ae08813d91b6bc86a4dbc9450daee5",
+      "output_sha256": "f79527fdf460ab6d2bf91f5a09fb3ca23160d9f33a1ccdf78da8beaeb926d379",
+      "reconciliation": {
+        "repository_source": "Pinned current default; every downloaded file verified against its Git blob SHA. Native source SHA256 matches the November28 review record.",
+        "library_rotation_version": 37,
+        "library_rotation_entries": 37,
+        "library_rotation_sha256": "809ba92f44d523ff81869453a496c36b3101c670d598c91387a4393ac3d5169f",
+        "library_source": "Native download helper failed HTTP401. Rotation text recovered via authorized read API at version37, reconstructed size234115 bytes matches metadata. No fresh Library PNG bytes compared; cross-source pixel parity remains unknown. No existing source overwritten.",
+        "open_prs_inspected": [
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97
+        ],
+        "rotation_merge": "Append independently to repository history and full current Library history. Do not replace pending PR records."
+      },
+      "geometry": {
+        "sheet": [
+          384,
+          192
+        ],
+        "cell": [
+          96,
+          96
+        ],
+        "grid": [
+          4,
+          2
+        ],
+        "order": "row-major",
+        "count": 8,
+        "pivot": [
+          48,
+          86
+        ],
+        "gutter": 0,
+        "padding": 8,
+        "palette_colors": 24,
+        "alpha": [
+          0,
+          255
+        ]
+      },
+      "sequences": [
+        "Mix: FM01 ready, FM02 raise vials, FM03 uncork, FM04 tilt, FM05 pour, FM06 inspect, FM07 hold, FM08 lower, FM01 ready"
+      ],
+      "exposures_ms": [
+        300,
+        250,
+        300,
+        350,
+        400,
+        400,
+        300,
+        300,
+        1000
+      ],
+      "duration_ms": 3600,
+      "loop": false,
+      "timing_assumptions": [],
+      "timing_changed": false,
+      "findings": [
+        "FM08 upper body is one native pixel left of the steady head/coat axis while its copied boot strip remains planted. This adds a lateral hop immediately before the ready reset.",
+        "Arms have distinct preparation, pour, inspection and recovery keys. Long holds are authored, not accidental duplicate exposures. No impact/recoil applies to this support action.",
+        "FM05-to-FM06 receiving-vial hand continuity remains ambiguous. Head/coat shading and volume fluctuate across other keys; the reduced olive/crystal colours remain weak. No speculative redraw performed."
+      ],
+      "changes": [
+        "Translate FM08 rows0..79 right by one native pixel. Keep rows80..95, the other seven cells, all colours, frame count and timing exact. 1423 pixel positions change; the complete visible RGBA pixel multiset is preserved.",
+        "Apply identical translation to original ORA tone layers and merged image. Export versioned native PNG, exact4x, matching timeline/timing, before/after normal and slow GIFs, and all-pose comparison."
+      ],
+      "validation": {
+        "source_sha256": "a3ba223d913362a3766d6c1f03bb41bb27ae08813d91b6bc86a4dbc9450daee5",
+        "output_sha256": "f79527fdf460ab6d2bf91f5a09fb3ca23160d9f33a1ccdf78da8beaeb926d379",
+        "changed_pixels": 1423,
+        "changed_cells": [
+          "FM08"
+        ],
+        "other_seven_cells_exact": true,
+        "boots_exact": true,
+        "visible_rgba_pixel_multiset_preserved": true,
+        "palette_colors": 24,
+        "binary_alpha": true,
+        "geometry": [
+          384,
+          192
+        ],
+        "cells": [
+          96,
+          96
+        ],
+        "padding_at_least_8": true,
+        "ora_layers_and_merged_match": true,
+        "nearest_4x_exact": true,
+        "decoded_previews_exact": true,
+        "preview_exposures": 9,
+        "normal_ms": 3600,
+        "slow_ms": 7200,
+        "live_playback_inspected": false,
+        "artistically_approved": false,
+        "engine_tested": false,
+        "scope": "Automated build checks; live_playback_inspected:false describes the builder, not subsequent manual browser sampling. See live_playback and inspection fields."
+      },
+      "inspection": [
+        "All eight before/after poses inspected as stills; final FM08 ankle joins inspected enlarged on a light background.",
+        "GIFs rebuilt from reopened final PNG; all nine decoded exposures and delays match exact composites. Published before/after normal and slow GIFs then sampled live in the cloud browser on GitHub. Observed changing ready/raise/uncork/inspection poses; full continuous artistic judgment remains incomplete."
+      ],
+      "repository_checks": "Source action runtime tests pass. Local tools/check.sh stopped at a missing module in the sparse pinned checkout. Subsequently GitHub Actions run48475933756 executed tools/check.sh in a complete checkout and passed for artifact commit658825057085c4174314de41f6654216743343b2.",
+      "remaining_issues": [
+        "Full continuous motion judgment and reference-video rhythm comparison incomplete despite live1x/0.5x samples.",
+        "Vial/hand transfer, other-key shading/volume, and broader artistic cleanup unresolved.",
+        "Engine compatibility unverified. Standalone8-cell revision is not a54-frame party-import replacement.",
+        "Canonical v01 full-action player remains unchanged. This versioned actor revision requires explicit integration after further review."
+      ],
+      "output_links": {
+        "fuyori-mixing.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-600c504deab8819181c1abdedc6ebe0d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "fuyori-mixing.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-d8b858688f508191adddec0abd63e23c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "fuyori-mixing.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-694a1ed83bc881918dae309d12cb4664_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "frames.before-after.2x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-9dd8207de2e481919b34ce58d5c9ba5b_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "mix.before.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-8423049cf0708191ada70b57353957cc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "mix.after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-1fc90d556a708191a3dc940d93b569ac_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "mix.before.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-d00281d86620819180e8b84836b9d26a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "mix.after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-15d6d5940bb08191b45bd28ba8b0a4d7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timeline.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-0ab438e556308191b1a4a868f637b333_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timing.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-820270dee4308191b561c55f8e9ff765_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-3107f329b038819190595ac6184181a7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "correct.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-4d01292a43788191a6fafa7129b546a2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "fuyori-mix-review-2026-12-09.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-b125b2e9c64c819182da9fc93f4d9a0c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "fuyori-mix-review-2026-12-09.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-c75af5f2753c8191a57e447d5ed76acc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "github": {
+        "branch": "animation-review/2026-12-09-fuyori-mix",
+        "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "draft": true,
+        "commit_sha": "658825057085c4174314de41f6654216743343b2",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/98"
+      },
+      "live_playback": {
+        "sampled": true,
+        "speeds": [
+          1,
+          0.5
+        ],
+        "before_and_after": true,
+        "full_continuous_review": false,
+        "surface": "Public GitHub GIF pages at artifact commit6588250",
+        "note": "This newly working public preview route is available for future reviews; no local browser restrictions were bypassed."
+      },
+      "ci": {
+        "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48475933756",
+        "job_id": 148911382252,
+        "head_sha": "658825057085c4174314de41f6654216743343b2",
+        "workflow": "checks",
+        "check_step": "Run tools/check.sh",
+        "conclusion": "success"
+      }
+    },
+    {
+      "review_id": "2026-12-10-shio-shell",
+      "date": "2026-12-10",
+      "timezone": "America/New_York",
+      "character": "Shio",
+      "action": "Shell",
+      "status": "canonical_hair_repair_integrated_partial_review_not_approved",
+      "selection_reason": "Least recently reviewed named character (2026-11-28); known canonical regression. Current Library v38 and default rotation plus all 12 open PRs inspected. No open Shio review. Do not repeat pending Ren92, Kugai95 or Fuyori98 work.",
+      "source": {
+        "repository_base": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "canonical_path": "assets/party-fx/shio-shell-v01/shio-shellcast.v01.png",
+        "before_sha256": "5e2bc514b8b5ba62d58a0f8b2cf28bd58ded306c0bd6c7548ec6ca3c4f78616a",
+        "corrected_version": "assets/player-sheets/shio-shellcast-v02/shio-shellcast.v02.png",
+        "after_sha256": "053293e43fea196684abb62df5c264fae6628c15dc299711c121a1f7f8eda20b",
+        "corrected_ora_sha256": "8102b40569155a6f38b45bdfee81bdea2bd8729872b676a47de73f3e1a78af0a"
+      },
+      "source_reconciliation": {
+        "fresh_library_png_matches_repository_v02": true,
+        "library_png_id": "libfile_fde3_f-20368ecf97288191af8e1db651972999_5857d73f1cec8191b4bdff001e4a3037",
+        "library_png_version": 0,
+        "method": "Fresh materialized bytes compared to pinned repository bytes and SHA256. Canonical v01 differs from v02 by exactly four documented contour pixels. Existing repair wins; no newer work overwritten.",
+        "library_rotation_entries_before": 38,
+        "repository_rotation_entries_before": 34,
+        "rotation_policy": "Append only this review independently to each log. Library retains unmerged review history; PR does not import unrelated pending changes.",
+        "other_library_binaries": "Existing delivery links retained from persistent log; not all materialized again."
+      },
+      "sequences": [
+        {
+          "name": "Shell self-cast",
+          "unique_frames": 8,
+          "geometry": {
+            "atlas": [
+              384,
+              192
+            ],
+            "cell": [
+              96,
+              96
+            ],
+            "grid": [
+              4,
+              2
+            ],
+            "order": "row-major",
+            "gutter": 0,
+            "pivot": [
+              48,
+              86
+            ],
+            "safe_bounds_inclusive": [
+              8,
+              8,
+              87,
+              87
+            ]
+          },
+          "actor_track": [
+            {
+              "frame": 0,
+              "ms": 350
+            },
+            {
+              "frame": 1,
+              "ms": 250
+            },
+            {
+              "frame": 2,
+              "ms": 250
+            },
+            {
+              "frame": 3,
+              "ms": 300
+            },
+            {
+              "frame": 4,
+              "ms": 350
+            },
+            {
+              "frame": 5,
+              "ms": 700
+            },
+            {
+              "frame": 6,
+              "ms": 300
+            },
+            {
+              "frame": 3,
+              "ms": 200
+            },
+            {
+              "frame": 2,
+              "ms": 200
+            },
+            {
+              "frame": 1,
+              "ms": 150
+            },
+            {
+              "frame": 7,
+              "ms": 250
+            },
+            {
+              "frame": 0,
+              "ms": 900
+            }
+          ],
+          "duration_ms": 4200,
+          "loop": false,
+          "terminal": "hold SS01",
+          "timing_assumptions": [],
+          "timing_changed": false,
+          "layout_changed": false
+        }
+      ],
+      "defects": [
+        "Canonical player and source builder still used broken hair contours although reviewed v02 fixed them."
+      ],
+      "changes": [
+        "Install byte-identical v02 PNG, ORA and exact4x in canonical v01 import paths.",
+        "Apply SS02(64,42), SS03(65,42), SS04(66,42), SS06(69,40) adjacent-strand colour copies after canonical palette mapping.",
+        "Rebuild canonical review, embedded HTML, GIF, APNG and MP4. Membrane pixels, timeline, cues and unrelated poses remain identical."
+      ],
+      "frame_review": {
+        "SS01": "Clear arms-down ready silhouette, planted feet. Exact terminal pose retained.",
+        "SS02": "Hands gather near chest, anticipation key. Hair gap reconnected; no retiming.",
+        "SS03": "Open left palm and tucked other hand read distinctly. Hair gap reconnected. Tiny palm-eye detail remains ambiguous.",
+        "SS04": "Cradling hands, wrist curl; hair gap reconnected. Reused recovery pose is authored, not an extra frame.",
+        "SS05": "Wrists unfold and sleeve mass follows. Lower hood begins its intended one-pixel movement. Unchanged.",
+        "SS06": "Wide receiving pose, raised chin/closed eyes and long700ms hold serve activation at1800ms. Hair tip reattached. Head and hand volume still need artistic judgment.",
+        "SS07": "Elbows fold while hair and sleeves trail; unchanged. Return via SS04/03/02 can feel coarse, retained pending a reliable anatomical repair.",
+        "SS08": "Arms lower, cloth settles;250ms before exact ready. One-pixel hood settling retained rather than freezing all head motion."
+      },
+      "checks": {
+        "all_eight_before_after_still_frames_inspected": true,
+        "hair_detail_inspected": true,
+        "light_dark_scene_stills_inspected": true,
+        "exact_four_pixel_delta": true,
+        "palette_alpha_bounds_pivots_unchanged": true,
+        "ora_recomposition_exact": true,
+        "nearest_4x_exact": true,
+        "actor_gifs_rebuilt_from_installed_sheet": true,
+        "actor_gifs_match_existing_review_bytes": true,
+        "actor_gif_decoded_frames": 12,
+        "normal_ms": 4200,
+        "slow_ms": 8400,
+        "full_scene_apng_matches_252_renderer_slots": true,
+        "runtime_states": 4201,
+        "rendered_bounds_samples": 421,
+        "builder_patch_matches_v02_pixels": true,
+        "full_generated_source_builder_rerun": false,
+        "repository_check": "GitHub Actions tools/check.sh passed on artifact commit8fdd70983331d11281076d26fdab298ce4c19fff.",
+        "final_diff_inspected": true
+      },
+      "live_playback": {
+        "before_and_after": true,
+        "sampled": true,
+        "speeds": [
+          1,
+          0.5
+        ],
+        "surface": "Public GitHub actor GIF pages at pinned default commit; byte-identical to fresh rebuilt GIFs",
+        "observed": "Ready, hands gathering, open wrists and receiving poses visibly advanced. Sparse screenshot sampling does not certify uninterrupted rhythm.",
+        "full_continuous_review": false,
+        "full_action_samples": "Published rebuilt full-action GIF sampled at artifact commit: peeling membrane then clear ready state. Normal speed only; not continuous approval."
+      },
+      "reference_evidence": {
+        "clip": "20150123_0qY82e8qugk.mp4",
+        "window_seconds": [
+          13,
+          15.5
+        ],
+        "inspection": "Available local supplied clip and existing sampled contact sheet. Contact sheet re-inspected; no fresh continuous reference-video playback.",
+        "application": "Preserve deliberate casting/activation holds and readable recipient silhouette; no new timing inferred from reference."
+      },
+      "remaining_issues": [
+        "Full continuous motion judgment remains incomplete.",
+        "Hand/hood volume and small skin/palm/lining-eye readability need artistic cleanup.",
+        "Reused SS04/03/02 recovery remains coarse; no indiscriminate in-betweens or timing change.",
+        "Target-engine compatibility untested; no 54-frame importer changes.",
+        "Full original-generated-source builder pipeline not rerun; exact correction block tested against pinned native source.",
+        "Full action half-speed playback and live HTML controls remain unverified."
+      ],
+      "output_links": {
+        "hair-breaks.before-after.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-0286c1ca1ba08191a6f99ff768eb938c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shell.after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-6ba307d346b48191a120230cc6ebc59d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shell.after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-4bff2c8d62f881919ef11a3f01f78740_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shell.before.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-822d5550ced48191887be35668a1a6a7_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shell.before.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-1124a03f34248191a77da77cbf309371_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shellcast.review-4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-37a2cbb3ddf48191afa4d76a1330c1cc_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shellcast.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-401d59d9290c81919cfdd98709ef21f8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shellcast.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-c0d53a52b1cc81919f4809ff712a6199_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shellcast.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-fe458bd5b2b081919e8e467434b63124_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shellcast.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-20368ecf97288191af8e1db651972999_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shell.v01.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-777e9098b99481919afbf5452fd79c65_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shell.v01.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-ea28a0f3eecc81918c747e226481ee50_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shell.v01.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-4f5fdb3a3ccc81918065ced1fb899ed2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shell.v01.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-91347b3c69388191883a71e39520745d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "review.v01.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-658c03dfb0c88191a685fc77e7b9e0b8_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timeline.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-d0604486adbc819199cec361b2c01811_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "integrate.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-4caf9f8d0f748191be3017f027947a55_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.v01.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-7fd99e8610bc81919ad5cbd8c0ffc232_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "integration-validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-1e4f7aea488c81919b87ed30bfe729c0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shell-review-2026-12-10.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-43727bdebbec8191857d4ca87f77fc0a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "shio-shell-review-2026-12-10.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-a33e56a286fc8191b56fbf811f4856b2_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "github": {
+        "branch": "animation-review/2026-12-10-shio-shell",
+        "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "draft": true,
+        "commit_sha": "8fdd70983331d11281076d26fdab298ce4c19fff",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/101"
+      },
+      "ci": {
+        "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48716737700",
+        "job_id": 149753006254,
+        "head_sha": "8fdd70983331d11281076d26fdab298ce4c19fff",
+        "workflow": "checks",
+        "check_step": "Run tools/check.sh",
+        "conclusion": "success"
+      }
+    },
+    {
+      "review_id": "2026-12-12-sayo-haste",
+      "character": "Sayo",
+      "action": "Haste",
+      "status": "partial_correction_not_artistically_approved",
+      "source": {
+        "repository": "dann3wman/JRPG-Ito",
+        "commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "path": "assets/party-fx/sayo-haste-v01/sayo-hastecast.v01.png",
+        "sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+        "prior_review_pr": 69
+      },
+      "selection": "Sayo last reviewed 2026-11-29, least recently reviewed named character after Shio was reviewed December10. Prior Haste review69 merged with defects unresolved; this is a new repair pass from current default head, not a duplicate retry. Open Counter-Melody93 is a different action and is preserved.",
+      "reconciliation": "Default PNG SHA256 matches source hash recorded in Library rotation39 and merged review69. No matching native Haste PNG resolved in fresh exact-name Library search; Sayo singing v02 belongs to Silence. Native Library byte parity remains unknown. Repository34-entry and Library39-entry histories preserved independently. Open reviews89/92/95/98/101 and new action93 were inspected; no open Haste correction found.",
+      "geometry": {
+        "sheet": [
+          384,
+          288
+        ],
+        "cell": [
+          96,
+          96
+        ],
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major SH01..SH12",
+        "pivot": [
+          48,
+          86
+        ],
+        "safe_inset": 8
+      },
+      "sequences": [
+        "Haste: ready, inhale, hand to chest, sing, extend elbow, extend fork, raise wrist, resonant apex, soften song, return fork, lower hand, settle, ready"
+      ],
+      "timing": {
+        "exposures": [
+          300,
+          200,
+          200,
+          250,
+          150,
+          200,
+          200,
+          800,
+          300,
+          250,
+          250,
+          300,
+          1200
+        ],
+        "duration_ms": 4600,
+        "loop": false,
+        "assumptions": "None; source timing retained. Review GIF repeats only for inspection. Slow GIF doubles all holds."
+      },
+      "defects": [
+        "SH07 prong caps joined and left prong darkened; SH09 missing left tip/highlight; SH10 closed-ring cap. Equipment topology flickers through raised/recovery poses.",
+        "Head, choir-face and hand contour variation between independently generated keys remains an artistic continuity concern."
+      ],
+      "changes": [
+        "16 exact pixel edits across SH07, SH09 and SH10 in versioned PNG and original ORA value layers. Sampled cap/highlight colours from intact SH04. All remaining pixels, all nine other poses, frame bounds, boots, wrist/hand anchors, palette and timing preserved."
+      ],
+      "inspection": {
+        "static": "All12 source and revised poses plus enlarged fork/hand crops visually inspected. Ready/inhale/chest anticipation reads; extension/raise/apex path preserved; no translation, crop clipping or foot sliding introduced. SH08 800ms apex and final SH01 1200ms are deliberate holds. Hair and following faces trail the action, but their volume variation needs further artistic judgment. No enemy contact or impact is specified for this self-buff. Terminal ready equals initial ready.",
+        "source_playback": "GitHub original normal/slow animated GIFs visibly sampled in browser; snapshots showed successive poses. This is sampled playback, not a continuous professional motion pass.",
+        "corrected_playback": "Published side-by-side GIFs rebuilt from reopened final PNG inspected in live browser at1x and0.5x. Visible samples included SH08/09 at1x and SH03/07/11/01 at0.5x. Revised fork clarity is visible in SH07/09; SH10 repair inspected in static enlarged crop. These are actual animated-playback samples, not a complete continuous motion-quality pass.",
+        "reference": "Existing contact-sheet samples of 20150123_0qY82e8qugk.mp4 inspected for stationary support-action anticipation and recipient clarity. No timing copied and no fresh continuous reference playback."
+      },
+      "validation": {
+        "source_sha256": "184c1fec56810ab43911fa528b93ed67d1bb060b8af707b03abc2a85be37670d",
+        "output_sha256": "653c9f8eed726d295f609463176ac9e4e4241d730a166bd3c0f057f05052c2c3",
+        "changed_pixels": 16,
+        "changed_frames": [
+          "SH07",
+          "SH09",
+          "SH10"
+        ],
+        "unchanged_frames": 9,
+        "cell": [
+          96,
+          96
+        ],
+        "sheet": [
+          384,
+          288
+        ],
+        "colours": 24,
+        "binary_alpha": true,
+        "padding_8px": true,
+        "bounds_unchanged": true,
+        "feet_unchanged": true,
+        "ora_recomposition_exact": true,
+        "scale_4x_nearest": true,
+        "gif_exposures_exact": 13,
+        "gif_pixels_exact": true,
+        "normal_ms": 4600,
+        "slow_ms": 9200,
+        "timing_changed": false,
+        "engine_tested": false,
+        "artistically_approved": false,
+        "reopened_ora_and_4x_checked": true
+      },
+      "repository_checks": "tools/check.sh passed on full current-base worktree. Existing Quick Song/Delay drift warnings and unrelated creature attachment advisories retained.",
+      "remaining_issues": [
+        "Full continuous artistic playback approval incomplete; broader head/hand/choir-face volume and silhouette transitions remain unresolved.",
+        "Full actor/effect composition and battle engine import not tested. Versioned actor correction does not replace v01 embedded HTML/movie assets or the standard54-frame party importer.",
+        "Native Library/source parity unknown because matching Haste PNG was not found."
+      ],
+      "github": {
+        "branch": "animation-review/2026-12-12-sayo-haste",
+        "base_branch": "ccr-d8829a5a-ays4x1",
+        "base_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "draft": true,
+        "commit_sha": "bea07155b13b387b7b3c48f64fb79ef19ca2b939",
+        "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/104",
+        "published_tree_sha": "8620ed712d3bf7fa024f2ba33b9cb3a65a389588",
+        "local_inspected_tree_matches_published": true,
+        "checks": {
+          "run_url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/48936489061",
+          "conclusion": "success"
+        },
+        "retry_policy": "Reuse branch animation-review/2026-12-12-sayo-haste and PR104 for this review. Artifact commit identifies corrected pixels; later documentation commits may follow."
+      },
+      "output_links": {
+        "build.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-7ac3d2debd108191b83896b49f278dd4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sayo-hastecast.v02.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-4785d40e0f8881918b98b432f3c59bfa_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sayo-hastecast.v02.ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-6552f03163d0819192adf48b1058424a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sayo-hastecast.v02.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-7dabafecaa7c8191a5823d4d1f83fa35_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sayo-haste.review-4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-da687055aacc8191a2bc3bbf90894544_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "haste.before-after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-a71b714a17a48191a20757a4d3c45ca0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "haste.before-after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-378e756c008c8191918d6ee4a242d20a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timeline.v02.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-402d381cae3881919ecb2be7f5c40bdd_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-fb4642332300819188409d29ecc30e3e_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "repository-checks.txt": "https://chatgpt.com/library?file_id=libfile_fde3_f-65df567d0f1c8191a504488b5485dff5_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sayo-haste-review-2026-12-12.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-7d917bf31af881918fb0af671eb6589b_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "sayo-haste-review-2026-12-12.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-198daf978bb88191b74fa83dea048306_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "reference_sha256": "83f5e68a046d518d6df08ddc64789476bb3840e3319aea3b192e68a9460defc0"
+    },
+    {
+      "review_id": "2026-12-13-kuro-drain",
+      "review_date_local": "2026-12-13",
+      "character": "Kuro",
+      "action": "Drain",
+      "status": "partial_correction_canonical_delivery_not_artistically_approved",
+      "source": {
+        "repository": "dann3wman/JRPG-Ito",
+        "commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "path": "assets/party-fx/kuro-drain-v01/kuro-draincast.v01.png",
+        "sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+        "prior_review_pr": 72,
+        "prior_review_merge_commit": "7b68e5e457ff3101de36cbf448a0a697ee20e89a"
+      },
+      "selection": "Kuro and Miren tied least-recently-reviewed named characters on December1. Miren Quick Hit PR99 remains open. Kuro Drain chosen for confirmed delivery defect: merged review72 corrected only the versioned actor, leaving canonical builder/player on old raster. No open Kuro review found among18 open PRs89..106; December12 Sayo Haste104 preserved. This is integration of merged work, not a duplicate cleanup.",
+      "reconciliation": {
+        "library_rotation_version": 40,
+        "library_entries_before": 40,
+        "repository_entries_before": 34,
+        "corrected_library_native_sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+        "corrected_library_native_file_id": "libfile_fde3_f-d3a4a40e0c84819186569cd03c9ea331_5857d73f1cec8191b4bdff001e4a3037",
+        "result": "Freshly materialized Library v02 PNG is byte-identical to merged repository v02 PNG and rebuilt canonical PNG. Original canonical PNG differed by one pixel. Both independent histories retained; no pending correction overwritten."
+      },
+      "geometry": {
+        "sheet": [
+          384,
+          288
+        ],
+        "cell": [
+          96,
+          96
+        ],
+        "columns": 4,
+        "rows": 3,
+        "order": "row-major KR01..KR12",
+        "gutter": 0,
+        "pivot": [
+          48,
+          86
+        ],
+        "boot_row": 85,
+        "safe_inset": 8
+      },
+      "sequences": [
+        "Drain: ready, inhale, raise elbow, open palm, extend half, extend full, draw inward, pull, receive, close palm, lower, settle, ready"
+      ],
+      "timing": {
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          0
+        ],
+        "exposures_ms": [
+          300,
+          200,
+          200,
+          250,
+          150,
+          200,
+          200,
+          800,
+          300,
+          250,
+          250,
+          300,
+          1200
+        ],
+        "duration_ms": 4600,
+        "loop": false,
+        "assumptions": [],
+        "slow_multiplier": 2,
+        "review_gif_loop_only": true
+      },
+      "defects": [
+        "KR04 detached sleeve pixel remained in canonical package after merged review72.",
+        "Head/hand contour and robe highlight variation across generated keys remains an artistic continuity concern."
+      ],
+      "changes": [
+        "Applied existing one-pixel fix at atlas(323,67), cell(35,67) in canonical builder; no new pose redraw.",
+        "Regenerated canonical PNG, layered ORA, exact4x and labeled review sheets, embedded HTML, APNG, GIF and MP4.",
+        "Preserved all11 unaffected cells, palette, pivots, timing, layout, effects and import names. Versioned v02 retained."
+      ],
+      "inspection": {
+        "static": "All12 poses and sleeve before/after crop inspected. Planted feet remain fixed; anticipation raises elbow, palm extends then pulls toward chest. Hair follows extension and remains intentional. KR08 800ms pull and terminal1200ms ready are authored holds. No physical weapon/contact is specified. Target extraction1600ms and healing2700ms remain unchanged. Full-scene12 sampled states inspected after rebuild; effect overlap near receiving hand remains a readability consideration.",
+        "playback": "Before/after actor GIFs at1x and0.5x sampled live in browser. Corrected ready/open-palm states and original ready/extended arm states observed. These are actual playback samples, not continuous observation of every transition. Existing preview pixels/exposures reconstructed exactly from reopened final canonical PNG.",
+        "reference": "Existing contact-sheet samples from20150123_0qY82e8qugk.mp4 inspected for stationary preparation, held keys and recipient clarity. No timing copied; continuous reference playback not performed.",
+        "published_scene_playback": "Regenerated full-scene GIF at artifact commit opened and sampled live: ready, palm preparation and receiving bloom observed. Continuous viewing remains incomplete."
+      },
+      "validation": {
+        "canonical_source_sha256": "37b88fd51418030b39c206e17ae83940cffec6c9e0a5de935888e03f2fad7353",
+        "canonical_corrected_sha256": "3751321928133f775b73d5aa8974dbc4710bbce0cc198355345c3c137eba17b2",
+        "merged_v02_byte_identical": true,
+        "changed_pixels": 1,
+        "changed_frame": "KR04",
+        "coordinate": [
+          323,
+          67
+        ],
+        "other_11_cells_unchanged": true,
+        "timeline_byte_equivalent_json": true,
+        "html_embedded_png_exact": true,
+        "existing_before_after_previews_reconstructed_exactly": true,
+        "normal_ms": 4600,
+        "slow_ms": 9200,
+        "artistic_approval": false,
+        "engine_tested": false
+      },
+      "repository_checks": "tools/check.sh passed,0 errors,2 pre-existing Quick Song/Delay drift warnings plus unrelated creature attachment advisories. Canonical runtime tests and461 render states passed. APNG276 expanded slots exact to renderer,4600ms; GIF4600ms; MP4 decoded276frames60fps4.6sec; ORA, palette, binary alpha, bounds and nearest4x pass.",
+      "remaining_issues": [
+        "Full continuous artistic motion review and live HTML controls remain unverified.",
+        "Head/hand/robe volume continuity and receiving-effect overlap need further artistic review; no full professional-animation approval claimed.",
+        "Standalone package not tested in battle engine; original placeholder target remains."
+      ],
+      "branch": "animation-review/2026-12-13-kuro-drain",
+      "commit_sha": "c7396fc27bba8314545dae0c6231b84b78d84271",
+      "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/107",
+      "library_outputs": {
+        "kuro-drain-reviewed-2026-12-13.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-e22569e483d08191a8862c72361d7390_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-drain-reviewed-2026-12-13.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-508178eee7dc8191879bdf7087ea4652_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-drain-reviewed-2026-12-13.mp4": "https://chatgpt.com/library?file_id=libfile_fde3_f-fa3d472dd0cc8191aaacd63f8b69c633_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "kuro-drain-reviewed-2026-12-13.apng": "https://chatgpt.com/library?file_id=libfile_fde3_f-27e636ba98f8819191f1943684fa6ef4_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "native_png": "https://chatgpt.com/library?file_id=libfile_fde3_f-d3a4a40e0c84819186569cd03c9ea331_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "native_ora": "https://chatgpt.com/library?file_id=libfile_fde3_f-56308b6a19608191b15b7702a83755aa_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "nearest_4x": "https://chatgpt.com/library?file_id=libfile_fde3_f-6657e61736208191915b6de4207e53ea_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timing": "https://chatgpt.com/library?file_id=libfile_fde3_f-abace74b5a2c8191a51864f5dffb141f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "before_normal": "https://chatgpt.com/library?file_id=libfile_fde3_f-23097d3472b881919a6030e51667146a_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "after_normal": "https://chatgpt.com/library?file_id=libfile_fde3_f-52aec73db4808191b0f3f0a741636908_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "before_slow": "https://chatgpt.com/library?file_id=libfile_fde3_f-d99b540f17088191ac5b771472638d0c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "after_slow": "https://chatgpt.com/library?file_id=libfile_fde3_f-87f7c5c2f96481919dfbb3ac71f31363_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "review_report": "https://chatgpt.com/library?file_id=libfile_fde3_f-770483e98d70819194c9fe53630cce05_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "pr_number": 107,
+      "pr_draft": true
+    },
+    {
+      "review_date_local": "2026-12-15",
+      "character": "Miren",
+      "sequences": [
+        "Jump: hover, coil, ascend, suspend, dive, contact, recoil, return, hover"
+      ],
+      "status": "recovery_choreography_corrected_partial_review_not_approved",
+      "output_version": "v04",
+      "selection": "Least-recently-reviewed named character in Library rotation v41, last reviewed December1. Known abrupt recoil-to-hover change prioritized. Open PR99 covers Quick Hit, not Jump; open PRs through111 inspected. No pending Jump correction found.",
+      "source": {
+        "repository": "dann3wman/JRPG-Ito",
+        "default_branch": "ccr-d8829a5a-ays4x1",
+        "default_head": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+        "path": "assets/player-sheets/miren-jump-v03/poses.png",
+        "library_file_id": "libfile_53187fce6504819180fbda566f8b1746",
+        "library_filename": "miren_jump_v02_poses.png",
+        "sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+        "reconciliation": "Actual Library and current repository PNG bytes match exactly. v03 renderer/rebuild/target Git object hashes also matched current default. No source conflict for selected package. Library rotation has41 prior entries; repository has34. Preserve each independently, do not overwrite either history."
+      },
+      "geometry": {
+        "sheet": [
+          192,
+          128
+        ],
+        "cell": [
+          64,
+          64
+        ],
+        "grid": [
+          3,
+          2
+        ],
+        "pivot": [
+          32,
+          56
+        ],
+        "order": [
+          "MJ01 hover",
+          "MJ02 coil",
+          "MJ03 ascend",
+          "MJ04 suspend",
+          "MJ05 dive",
+          "MJ06 recoil"
+        ],
+        "duration_ms": 4400,
+        "loop": false,
+        "preview_gif_loop_only": true
+      },
+      "defects": [
+        "MJ06 spread-leg recoil held through return until abrupt MJ01 switch at3300ms.",
+        "Six-pose study still has coarse head/weapon and costume/volume transitions; canonical identity remains provisional."
+      ],
+      "changes": [
+        "Reuse MJ04 for3000\u20133180ms and MJ01 from3180ms, giving180ms compact recovery and120ms hover settling before3300ms completion.",
+        "Preserve PNG bytes, palette, cell order/count/pivots, stage positions, target recoil, impact synchronization, cues and total4400ms.",
+        "Create v04 package, full staged before/after GIFs, editable renderer/export scripts and self-contained review HTML. v03 untouched."
+      ],
+      "inspection": {
+        "frames": "All six enlarged native poses and before/after recovery states at2967,3100,3233ms visually inspected. Coil provides anticipation, ascent/dive establish spear-first silhouette, suspension is intended held timing. Airborne character has no planted-foot phase. v03 target-following contact retained. Compact MJ04 reduces the direct spread-leg-to-hover silhouette jump. Weapon/head transitions remain coarse and are not approved.",
+        "playback": "Published normal and0.5x staged GIFs loaded and sampled live. Observed normal return2867ms/finalhover3867ms and slow recoil2633ms/coil600ms. Samples are actual playback observations but do not establish continuous inspection of every transition.",
+        "reference": "Inspected existing static contact-sheet samples from20150123_0qY82e8qugk.mp4 for preparation/hold rhythm. Continuous reference playback not completed; no timing copied."
+      },
+      "validation": {
+        "asset": {
+          "native_sha256": "9f2737479e35760455f14513c407be767e93aa5f9e95acbcc029fe78d69f168c",
+          "native_unchanged": true,
+          "sheet": [
+            192,
+            128
+          ],
+          "cell": [
+            64,
+            64
+          ],
+          "count": 6,
+          "opaque_colours": 21,
+          "binary_alpha": true,
+          "safe_padding_8px": true,
+          "bounds": [
+            [
+              20,
+              18,
+              45,
+              51
+            ],
+            [
+              14,
+              21,
+              48,
+              48
+            ],
+            [
+              16,
+              11,
+              44,
+              51
+            ],
+            [
+              24,
+              16,
+              45,
+              51
+            ],
+            [
+              14,
+              17,
+              47,
+              52
+            ],
+            [
+              19,
+              16,
+              45,
+              48
+            ]
+          ],
+          "nearest4x": true,
+          "normal_ms": 4400,
+          "slow_ms": 8800,
+          "preview_frames": 132,
+          "preview_fps": 30,
+          "gif_timing": "30/30/40ms cadence approximates30fps; slow doubles every exposure",
+          "artistic_approval": false,
+          "engine_tested": false
+        },
+        "motion": {
+          "integer_ms_states_checked": 4401,
+          "changed_pose_states": 300,
+          "changed_interval_ms": [
+            3000,
+            3300
+          ],
+          "all_coordinates_cues_and_contact_unchanged": true,
+          "all_states_outside_interval_identical": true,
+          "artistic_approval": false,
+          "engine_tested": false
+        },
+        "continuous_playback_verified": false,
+        "live_samples_inspected": true,
+        "engine_tested": false,
+        "production_pass": false
+      },
+      "repository_checks": "tools/check.sh passed on available older checkout5c6e4bfc55362271e12bc15a57238a4fc0b061b1 only. Not current-default validation. Normal Git fetch failed: SSL certificate problem: self-signed certificate in certificate chain. Connected GitHub API used for exact-head source inspection and publication; certificate validation was not bypassed.",
+      "remaining_issues": [
+        "Full continuous motion inspection, live HTML controls, artistic cleanup of head/spear/volume transitions remain incomplete.",
+        "Study silver hair/oxblood costume differs from canonical pale-gold hair/red armor; preserve source identity, not canonical-approved art.",
+        "Standalone six-pose study not installed or tested in54-frame engine contract. Five airborne turn slots remain scheduler-driven;700ms preview suspension is not engine timing."
+      ],
+      "branch": "animation-review/2026-12-15-miren-jump",
+      "commit_sha": "6a65d181d07545eac77fd60ae19e9950d8183017",
+      "commit_role": "Artifact commit; later documentation commit records this review without self-referential SHA.",
+      "pr_url": "https://github.com/dann3wman/JRPG-Ito/pull/112",
+      "pr_number": 112,
+      "pr_draft": true,
+      "library_outputs": {
+        "poses.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-99b54605e9ac81919ba6b000b0e456d0_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "poses.4x.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-f1e1103c49288191b0b5c5c5fd574f0f_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "timeline.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-8c473f99804081918a20b8b176eba3da_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "render.js": "https://chatgpt.com/library?file_id=libfile_fde3_f-4244f082c1108191a350deec81267d33_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "rebuild.cjs": "https://chatgpt.com/library?file_id=libfile_fde3_f-9f79f8f6e444819180544646806d4f40_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "export.py": "https://chatgpt.com/library?file_id=libfile_fde3_f-a973d8b61a488191ba8921fe7fca619c_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "jump.before-after.normal.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-33d3b882ce5c81918be00285d4faa2a6_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "jump.before-after.slow.gif": "https://chatgpt.com/library?file_id=libfile_fde3_f-5a1c615d38008191a92975efc267f773_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "recovery-comparison.png": "https://chatgpt.com/library?file_id=libfile_fde3_f-e897f5950e908191ba8b0063479d161d_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "review.html": "https://chatgpt.com/library?file_id=libfile_fde3_f-0d141bf6ebe081919c156ec6e208fb70_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "asset-validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-079adab4a6e08191802d65cf079ee9ab_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "motion-validation.json": "https://chatgpt.com/library?file_id=libfile_fde3_f-b19fcfc5f3608191bddb80667ec235cb_5857d73f1cec8191b4bdff001e4a3037&account_id=personal",
+        "miren-jump-review-2026-12-15.md": "https://chatgpt.com/library?file_id=libfile_fde3_f-fc7792f7ff1481918921346c41ab7a43_5857d73f1cec8191b4bdff001e4a3037&account_id=personal"
+      },
+      "next_selection": "Rotate to next least-recently-reviewed eligible character. Reuse branch/PR112 for retries of this review; do not count partial review as pass or repeat this recovery correction.",
+      "publication_commit_sha": "ec816d16b928747a654dde80fa6b5e9a77377b51",
+      "repository_ci": {
+        "tools_check": "passed",
+        "head_sha": "ec816d16b928747a654dde80fa6b5e9a77377b51",
+        "url": "https://github.com/dann3wman/JRPG-Ito/actions/runs/49471993955/job/152294371050"
+      }
     }
   ]
 }

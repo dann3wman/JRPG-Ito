@@ -1,0 +1,25 @@
+HISUI DOUBLE CUT V01
+Built with the built-in image generator on 2026-12-14.
+
+ACTOR SOURCE PROMPT
+Use case: stylized-concept
+Asset type: production source sheet for an original 16-bit JRPG battle animation
+Primary request: Create one cohesive eight-key full-body action sprite sheet for Hisui performing DOUBLE CUT.
+Input images: Image 1 is the canonical ink portrait identity reference; Image 2 is the canonical installed battle sprite scale and costume reference.
+Subject: Hisui, a young adult blade dancer with long straight black hair, cold pale face, a long crimson coat over charcoal clothing, twin curved blades with one in each hand, and one large red chrysanthemum-like shoulder flower with a single dark eye at its center.
+Style/medium: crisp hand-placed 16-bit pixel art, FFVI/FFRK-era battle-sprite language, deliberate stepped clusters, one-native-pixel dark contours, muted crimson/ivory/charcoal palette, no smoothing.
+Composition/framing: exactly 4 columns by 2 rows on a transparent canvas, equal cells, one complete left-facing three-quarter full-body character per cell, identical scale and body volume, consistent feet registration, generous transparent padding, no labels.
+Pose order row-major: 1 ready with both blades low; 2 deep anticipation with knees bent and both blades crossed behind the body; 3 first blade cutting diagonally down-left; 4 first contact fully extended with coat and hair following; 5 recoil turn that clearly winds the second blade; 6 second blade cutting diagonally up-left across the first path; 7 opposite full extension with hair and coat overshoot; 8 controlled recovery back to ready.
+Motion requirements: eight distinct articulated drawings, clear two-contact crossing choreography, coherent arm and blade lengths, coat and hair secondary motion lagging the torso, no pose duplication, no rigid sliding cutout look.
+Constraints: preserve exact character identity, costume, shoulder eye-flower, twin weapons, left-facing orientation, and stable head/body proportions. Transparent background. No scenery, target, text, UI, glow, slash effects, shadows, motion blur, gradients, extra limbs, extra weapons, detached anatomy, checkerboard, watermark.
+Avoid: painterly illustration, vector art, soft edges, generic ninja costume, right-facing poses, four-arm silhouettes, fused blades, missing shoulder flower, excessive blood.
+
+EFFECT SOURCE PROMPT
+Use case: stylized-concept
+Asset type: production source effect sheet for an original 16-bit JRPG battle animation
+Primary request: Create eight sequential isolated pixel-art effect drawings for Hisui DOUBLE CUT, a two-contact crossing blade attack.
+Style/medium: crisp hand-placed 16-bit pixel art, deliberate stepped clusters, sharp one-native-pixel ivory cutting cores, restrained dried-crimson tissue/petal rims, sparse charcoal contour, no smoothing.
+Composition/framing: exactly 4 columns by 2 rows on a genuinely transparent canvas, equal cells, each effect centered with generous transparent padding, no labels.
+Effect order row-major: 1 thin descending diagonal ivory incision from upper-right to lower-left; 2 first slash broadens with a short crimson torn edge and three tiny directional chips; 3 first-contact four-point starburst at lower-left terminus; 4 first slash fading to a narrow crimson residue; 5 thin ascending diagonal incision from lower-right to upper-left crossing the first path; 6 second slash broadens into a readable X with stronger ivory center and crimson inner edges; 7 two-contact X impact burst with four restrained petal-like fragments; 8 dim crimson crossed residue breaking into six sparse flakes.
+Visual progression: clearly two different contacts, opposite directions, increasing size and brightness at each contact, brief crossed hold, then residue and cleanup. Shape continuity between adjacent cells.
+Constraints: transparent background; effects only; no character, body part, weapon, target, text, UI, scenery, circle, spiral, healing ring, glow, gradient, blur, shadow, checkerboard, watermark. Keep every effect fully contained and isolated in its own cell. No random spray or gore.

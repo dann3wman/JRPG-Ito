@@ -29,3 +29,7 @@ python validate.py /tmp/kuro-drain-frames
 Wait for export to finish before encoding. Set NODE_PATH to your installed module directory if needed. The frame directory belongs outside the repository. build.py resets export/check statuses; validate.py promotes them only after actual checks. Run bash tools/check.sh from repository root before commit.
 
 The HTML and gameplay choreography are one-shot. APNG plays once; GIF requests one repeat for convenient review; MP4 has no embedded loop. Replay resets actors/effects/cue history. Seek changes imagery only and never dispatches game events. No current game importer or battle integration was modified.
+
+## Canonical delivery repair, 2026-12-13
+
+The merged v02 actor cleanup from PR72 is now applied by build.py and used by this package's native PNG, layered ORA, review sheets, embedded HTML and regenerated APNG/GIF/MP4. KR04 local (35,67) is transparent. All other actor pixels and authored timing remain unchanged. See [review and validation](../../../docs/animation-reviews/2026-12-13-kuro-drain/README.md). The versioned v02 actor remains the matching art source. This closes a delivery gap; it does not grant artistic or engine approval.

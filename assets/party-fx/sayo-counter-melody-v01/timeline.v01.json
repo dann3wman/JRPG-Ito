@@ -1,0 +1,687 @@
+{
+  "action": "Sayo: Counter-Melody",
+  "version": 1,
+  "duration_ms": 4600,
+  "fps": 60,
+  "loop": false,
+  "preview_loop": "none; Replay resets actor, effect, ward and cue history",
+  "gameplay_policy": "one-shot activation; persistent combat state belongs to the engine",
+  "terminal": "effect hidden; Sayo ready; preview ward cleared",
+  "scene": {
+    "native": [
+      384,
+      216
+    ],
+    "output": [
+      1536,
+      864
+    ],
+    "origin": "top-left",
+    "baseline": 180,
+    "safe_bounds_inclusive": [
+      8,
+      8,
+      375,
+      207
+    ],
+    "caster_feet": [
+      280,
+      180
+    ],
+    "effect_pivot": [
+      170,
+      126
+    ],
+    "facing": "left"
+  },
+  "atlases": {
+    "sayo-counter-cast": {
+      "file": "sayo-counter-cast.v01.png",
+      "size": [
+        384,
+        192
+      ],
+      "cell": [
+        96,
+        96
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        87,
+        87
+      ],
+      "palette": [
+        "#F2E9E6",
+        "#EEE1DD",
+        "#EFDDD5",
+        "#E5DBD9",
+        "#E4D6D3",
+        "#DFCECC",
+        "#D2C7CB",
+        "#C8B8BA",
+        "#B2AAB1",
+        "#A29397",
+        "#878896",
+        "#827477",
+        "#6F707E",
+        "#736263",
+        "#655E64",
+        "#5C5D69",
+        "#56535C",
+        "#4E4A51",
+        "#494043",
+        "#403D44",
+        "#35333A",
+        "#2B282D",
+        "#241F23",
+        "#161519"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "SC01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            10,
+            72,
+            86
+          ],
+          "state": "ready"
+        },
+        {
+          "id": "SC02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            96,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            10,
+            73,
+            86
+          ],
+          "state": "listen"
+        },
+        {
+          "id": "SC03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            192,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            11,
+            72,
+            86
+          ],
+          "state": "compressed anticipation"
+        },
+        {
+          "id": "SC04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            288,
+            0,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            11,
+            72,
+            86
+          ],
+          "state": "throat guard"
+        },
+        {
+          "id": "SC05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            18,
+            10,
+            78,
+            86
+          ],
+          "state": "fork strike"
+        },
+        {
+          "id": "SC06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            96,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            18,
+            10,
+            79,
+            86
+          ],
+          "state": "counter-note apex"
+        },
+        {
+          "id": "SC07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            192,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            20,
+            11,
+            76,
+            86
+          ],
+          "state": "sustained ward"
+        },
+        {
+          "id": "SC08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            288,
+            96,
+            96,
+            96
+          ],
+          "pivot": [
+            48,
+            86
+          ],
+          "bounds_exclusive": [
+            24,
+            10,
+            72,
+            86
+          ],
+          "state": "recovery"
+        }
+      ]
+    },
+    "counter-seal": {
+      "file": "counter-seal.v01.png",
+      "size": [
+        512,
+        256
+      ],
+      "cell": [
+        128,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "gutter": 0,
+      "outer_margin": 0,
+      "safe_bounds_inclusive": [
+        8,
+        8,
+        119,
+        119
+      ],
+      "palette": [
+        "#FBFAF3",
+        "#F1EDE0",
+        "#E0D8C9",
+        "#C9C2B6",
+        "#B2AEA8",
+        "#9F9D9F",
+        "#8E8F99",
+        "#808392",
+        "#727588",
+        "#686387",
+        "#5B547A",
+        "#4E476A",
+        "#423B59",
+        "#352F48",
+        "#2B263C",
+        "#1F1A2B"
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "frames": [
+        {
+          "id": "CM01",
+          "row": 1,
+          "column": 1,
+          "rect": [
+            0,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            16,
+            42,
+            112,
+            86
+          ],
+          "state": "incoming voice"
+        },
+        {
+          "id": "CM02",
+          "row": 1,
+          "column": 2,
+          "rect": [
+            128,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            22,
+            34,
+            107,
+            93
+          ],
+          "state": "voice folds"
+        },
+        {
+          "id": "CM03",
+          "row": 1,
+          "column": 3,
+          "rect": [
+            256,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            17,
+            23,
+            111,
+            106
+          ],
+          "state": "counter-arcs widen"
+        },
+        {
+          "id": "CM04",
+          "row": 1,
+          "column": 4,
+          "rect": [
+            384,
+            0,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            13,
+            15,
+            115,
+            113
+          ],
+          "state": "fork lattice clamps"
+        },
+        {
+          "id": "CM05",
+          "row": 2,
+          "column": 1,
+          "rect": [
+            0,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            11,
+            11,
+            117,
+            118
+          ],
+          "state": "closed-mouth activation"
+        },
+        {
+          "id": "CM06",
+          "row": 2,
+          "column": 2,
+          "rect": [
+            128,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            8,
+            16,
+            120,
+            113
+          ],
+          "state": "trapped voice fractures"
+        },
+        {
+          "id": "CM07",
+          "row": 2,
+          "column": 3,
+          "rect": [
+            256,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            13,
+            17,
+            116,
+            111
+          ],
+          "state": "hollow ward"
+        },
+        {
+          "id": "CM08",
+          "row": 2,
+          "column": 4,
+          "rect": [
+            384,
+            128,
+            128,
+            128
+          ],
+          "pivot": [
+            64,
+            64
+          ],
+          "bounds_exclusive": [
+            30,
+            33,
+            99,
+            94
+          ],
+          "state": "residue"
+        }
+      ]
+    }
+  },
+  "actor_track": [
+    {
+      "frame": 0,
+      "ms": 350
+    },
+    {
+      "frame": 1,
+      "ms": 300
+    },
+    {
+      "frame": 2,
+      "ms": 350
+    },
+    {
+      "frame": 3,
+      "ms": 450
+    },
+    {
+      "frame": 4,
+      "ms": 500
+    },
+    {
+      "frame": 5,
+      "ms": 550
+    },
+    {
+      "frame": 6,
+      "ms": 500
+    },
+    {
+      "frame": 7,
+      "ms": 400
+    },
+    {
+      "frame": 0,
+      "ms": 1200
+    }
+  ],
+  "effect_track": [
+    {
+      "frame": 0,
+      "ms": 300
+    },
+    {
+      "frame": 1,
+      "ms": 350
+    },
+    {
+      "frame": 2,
+      "ms": 400
+    },
+    {
+      "frame": 3,
+      "ms": 450
+    },
+    {
+      "frame": 4,
+      "ms": 500
+    },
+    {
+      "frame": 5,
+      "ms": 450
+    },
+    {
+      "frame": 6,
+      "ms": 350
+    },
+    {
+      "frame": 7,
+      "ms": 300
+    }
+  ],
+  "effect_start_ms": 750,
+  "effect_hide_ms": 3850,
+  "cues": [
+    {
+      "name": "listen",
+      "ms": 450,
+      "kind": "visual"
+    },
+    {
+      "name": "counter_armed",
+      "ms": 2250,
+      "kind": "gameplay",
+      "count": 1,
+      "effect": "cancel the next enemy sound attack on the party"
+    },
+    {
+      "name": "effect_clear",
+      "ms": 3850,
+      "kind": "visual"
+    },
+    {
+      "name": "action_complete",
+      "ms": 4600,
+      "kind": "visual"
+    }
+  ],
+  "gameplay_events": "Exactly one counter_armed cue. No damage, HP, MP, target, status-duration, or balance mutation.",
+  "motion": {
+    "caster": "fixed integer position; eight distinct drawn poses and held exposures",
+    "effect_x_keys": [
+      [
+        0,
+        40
+      ],
+      [
+        750,
+        40
+      ],
+      [
+        1400,
+        110
+      ],
+      [
+        1800,
+        170
+      ],
+      [
+        4600,
+        170
+      ]
+    ],
+    "effect_y_keys": [
+      [
+        0,
+        126
+      ],
+      [
+        4600,
+        126
+      ]
+    ],
+    "effect": "incoming waveform translates left-to-right, then authored seal drawings hold at the counter point",
+    "interpolation": "smoothstep rounded to native integer pixels; no random offsets"
+  },
+  "layers": [
+    {
+      "name": "background",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": "opaque",
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "counter seal and caster",
+      "resolution": [
+        384,
+        216
+      ],
+      "alpha": [
+        0,
+        255
+      ],
+      "blend": "source-over",
+      "filter": "nearest",
+      "preview_scale": 4
+    },
+    {
+      "name": "rear voice wake",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "source-over",
+      "filter": "linear",
+      "preview_scale": 2
+    },
+    {
+      "name": "activation light",
+      "resolution": [
+        768,
+        432
+      ],
+      "alpha": "continuous",
+      "blend": "screen",
+      "filter": "linear",
+      "preview_scale": 2
+    }
+  ],
+  "reuse": {
+    "art": "none",
+    "runtime": "deterministic player/export structure adapted from the established party-fx pipeline"
+  },
+  "status": {
+    "reference_available": true,
+    "specified": true,
+    "generated_built": true,
+    "exported": true,
+    "technically_checked": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  }
+}

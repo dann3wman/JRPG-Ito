@@ -1,0 +1,1255 @@
+{
+  "date": "2026-12-12",
+  "source_commit": "98dd195aeba2c73e7c2726251a20ee7966f413a1",
+  "counts": {
+    "foes": 45,
+    "encounters": 37,
+    "rigs": 22,
+    "clips": 88,
+    "battle_rigs": 6
+  },
+  "entries": [
+    {
+      "key": "ainsel",
+      "name": "Ainsel, the Unwound",
+      "lore": "A flayed figure held together by spiralling bandage-ribbons and red tendrils. Its torso is the root; the ribbons chain downward like vertebrae.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Idle drift",
+          "duration": 4
+        },
+        {
+          "key": "offbeat",
+          "label": "Offbeat",
+          "duration": 3
+        },
+        {
+          "key": "unwind",
+          "label": "Unwind",
+          "duration": 4.5
+        }
+      ],
+      "bone_count": 17,
+      "sheet": {
+        "size": [
+          1024,
+          908
+        ],
+        "mode": "RGBA",
+        "sha256": "087f7b1721ab3d2476882e63eedb6cc367935800bd608b56a9fa827f0b132d13"
+      }
+    },
+    {
+      "key": "amigara",
+      "name": "Amigara Wall",
+      "lore": "A rock face pierced by five body-shaped holes. The holes are separate silhouettes behind the rock, so they can stretch, lean and swallow.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Waiting",
+          "duration": 6
+        },
+        {
+          "key": "calling",
+          "label": "Calling",
+          "duration": 4
+        },
+        {
+          "key": "footprints",
+          "label": "Footprints",
+          "duration": 4
+        },
+        {
+          "key": "scree",
+          "label": "Falling scree",
+          "duration": 3
+        },
+        {
+          "key": "pull",
+          "label": "The pull",
+          "duration": 4
+        }
+      ],
+      "bone_count": 12,
+      "sheet": {
+        "size": [
+          1024,
+          1221
+        ],
+        "mode": "RGBA",
+        "sha256": "a7a9e01064eda4206c772cb671aa4b318cf32a8ffd18d99e24831cd5b499a564"
+      }
+    },
+    {
+      "key": "organ",
+      "name": "Great Organ",
+      "lore": "A cathedral organ played by pale hands from inside its own case. One eye watches from beneath the keys.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Breathing pipes",
+          "duration": 4
+        },
+        {
+          "key": "drone",
+          "label": "Drone",
+          "duration": 4
+        },
+        {
+          "key": "chord",
+          "label": "Chord",
+          "duration": 3
+        }
+      ],
+      "bone_count": 12,
+      "sheet": {
+        "size": [
+          1024,
+          731
+        ],
+        "mode": "RGBA",
+        "sha256": "6fa33aea88d63ae4480a456606774d584217dc28f9cf69852abcbf8245cbac7c"
+      }
+    },
+    {
+      "key": "orlen",
+      "name": "Archbishop Orlen",
+      "lore": "An archbishop trailed by the heads of the five who held the crozier before him. The ancestors chain from his back like a spine.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Procession",
+          "duration": 4
+        },
+        {
+          "key": "sermon",
+          "label": "Sermon",
+          "duration": 3.6
+        },
+        {
+          "key": "benediction",
+          "label": "Benediction",
+          "duration": 3.6
+        },
+        {
+          "key": "crozier",
+          "label": "Crozier strike",
+          "duration": 2.6
+        }
+      ],
+      "bone_count": 17,
+      "sheet": {
+        "size": [
+          1024,
+          727
+        ],
+        "mode": "RGBA",
+        "sha256": "ebec12ad05c419676e7b32cc8700cdce1efa6383831abdfe88c528d490acb196"
+      }
+    },
+    {
+      "key": "widow",
+      "name": "Tide-Widow",
+      "lore": "A drowned bride grown into a swollen fin-bodied thing. Her body is a tank in three layers: a dark back wall, six drowned figures clipped to her silhouette, and a translucent skin of veins over them.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Adrift",
+          "duration": 4
+        },
+        {
+          "key": "lullaby",
+          "label": "Lullaby",
+          "duration": 4
+        },
+        {
+          "key": "undertow",
+          "label": "Undertow",
+          "duration": 3
+        },
+        {
+          "key": "release",
+          "label": "Release",
+          "duration": 4
+        }
+      ],
+      "bone_count": 19,
+      "sheet": {
+        "size": [
+          1024,
+          898
+        ],
+        "mode": "RGBA",
+        "sha256": "fbc8ae90c245b317f1df95f1dd0776706f09ffc38525e8bdcb689b23ff06280e"
+      }
+    },
+    {
+      "key": "tongue",
+      "name": "The Tongue",
+      "lore": "A bone-white lip that never closes and a tongue covered in mouths of its own. The tongue is a three-bone chain, so it bends as a wave from root to tip; the mouths open in turn.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Hunger",
+          "duration": 4
+        },
+        {
+          "key": "grab",
+          "label": "Grab",
+          "duration": 3.4
+        },
+        {
+          "key": "lick",
+          "label": "Lick",
+          "duration": 2.4
+        },
+        {
+          "key": "release",
+          "label": "Release",
+          "duration": 3
+        }
+      ],
+      "bone_count": 13,
+      "sheet": {
+        "size": [
+          1024,
+          1291
+        ],
+        "mode": "RGBA",
+        "sha256": "140d10c9d8a36731edb062a93d2d5ced2b0bf0c7f289601fe9540dd49c924e46"
+      }
+    },
+    {
+      "key": "neighbour",
+      "name": "The Neighbour",
+      "lore": "Something wearing the house next door. It leans out of the window on a long neck, its jaw on a hinge of its own, and beckons you over.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Beckoning",
+          "duration": 3.2
+        },
+        {
+          "key": "call",
+          "label": "Call",
+          "duration": 3.4
+        },
+        {
+          "key": "pull",
+          "label": "Pull",
+          "duration": 3.4
+        },
+        {
+          "key": "shutter",
+          "label": "Shuttered",
+          "duration": 4
+        }
+      ],
+      "bone_count": 12,
+      "sheet": {
+        "size": [
+          1024,
+          1476
+        ],
+        "mode": "RGBA",
+        "sha256": "036c4fb53118eb33e26b56ce0a06e5ee964a78de91d00f004905ce9d4c6dabb9"
+      }
+    },
+    {
+      "key": "congregation",
+      "name": "The Congregation",
+      "lore": "A crowd that moves as one body under a banner of the girl they are waiting for. Every head is its own bone, so they bob and turn out of step.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Waiting",
+          "duration": 4
+        },
+        {
+          "key": "stare",
+          "label": "Stare",
+          "duration": 3
+        },
+        {
+          "key": "murmur",
+          "label": "Murmur",
+          "duration": 4
+        },
+        {
+          "key": "confuse",
+          "label": "Confuse",
+          "duration": 4
+        }
+      ],
+      "bone_count": 13,
+      "sheet": {
+        "size": [
+          1024,
+          1357
+        ],
+        "mode": "RGBA",
+        "sha256": "cf5993a80d7c88ebba92d383479eba839b5c218dcbb5647a7dbac6d04663b19f"
+      }
+    },
+    {
+      "key": "facethief",
+      "name": "The Face Thief",
+      "lore": "A stitched girl with a blank head. Her eyes, nose and mouth are borrowed, and each is its own bone so she can take them off.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Creep",
+          "duration": 2.8
+        },
+        {
+          "key": "stare",
+          "label": "Stare",
+          "duration": 3
+        },
+        {
+          "key": "steal",
+          "label": "Steal",
+          "duration": 3.4
+        },
+        {
+          "key": "return",
+          "label": "Return",
+          "duration": 3.6
+        }
+      ],
+      "bone_count": 16,
+      "sheet": {
+        "size": [
+          1024,
+          803
+        ],
+        "mode": "RGBA",
+        "sha256": "6aa9976470e54c4e31c7ca9528fe1ed885f0155b8fc0a8d5d3cd84ca26c36e56"
+      }
+    },
+    {
+      "key": "ostrel",
+      "name": "Taste of Ostrel",
+      "lore": "A village grown on a tongue. The tongue ripples under the houses, the chimneys breathe a slow spiral, and someone in every house is asleep.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Night",
+          "duration": 6
+        },
+        {
+          "key": "hum",
+          "label": "Hum",
+          "duration": 4
+        },
+        {
+          "key": "lullaby",
+          "label": "Lullaby",
+          "duration": 4.4
+        },
+        {
+          "key": "wake",
+          "label": "Wake",
+          "duration": 3
+        }
+      ],
+      "bone_count": 10,
+      "sheet": {
+        "size": [
+          1024,
+          1073
+        ],
+        "mode": "RGBA",
+        "sha256": "5374680cb029625c141d9cf7603d0ad64b182da610cd3c2505ac69fe19b8c1df"
+      }
+    },
+    {
+      "key": "pipes",
+      "name": "The Groaning Pipes",
+      "lore": "A sewer wall with four drains. One of them has a face behind the grate and a clawed hand that reaches out across the floor.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Seeping",
+          "duration": 4
+        },
+        {
+          "key": "groan",
+          "label": "Groan",
+          "duration": 4
+        },
+        {
+          "key": "grab",
+          "label": "Grab",
+          "duration": 3
+        },
+        {
+          "key": "plug",
+          "label": "Plug",
+          "duration": 3
+        },
+        {
+          "key": "burst",
+          "label": "Burst",
+          "duration": 2.6
+        }
+      ],
+      "bone_count": 17,
+      "sheet": {
+        "size": [
+          1024,
+          1950
+        ],
+        "mode": "RGBA",
+        "sha256": "28a7b777f8324ebdae753942933ec06f5a82b210fdcdde16130809941e43e887"
+      }
+    },
+    {
+      "key": "puppeteers",
+      "name": "The Puppeteers",
+      "lore": "Two hooded figures working one marionette from two control bars. Each is a small rig of body, hood, arm and bar.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Working",
+          "duration": 3
+        },
+        {
+          "key": "string",
+          "label": "Dance",
+          "duration": 3
+        },
+        {
+          "key": "jerk",
+          "label": "Jerk",
+          "duration": 2.4
+        },
+        {
+          "key": "cut",
+          "label": "Cut",
+          "duration": 3
+        }
+      ],
+      "bone_count": 10,
+      "sheet": {
+        "size": [
+          1024,
+          667
+        ],
+        "mode": "RGBA",
+        "sha256": "cb16ca4565d6fb9cd90895e51257d3d5b58e9ab745a934a984cad446c45fa786"
+      }
+    },
+    {
+      "key": "fourheard",
+      "name": "The Four Heard",
+      "lore": "Four heroes cast in bronze: wind, water, fire and earth. Each statue is a full rig on its own plinth, and each one wakes in turn.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Vigil",
+          "duration": 4
+        },
+        {
+          "key": "recall",
+          "label": "Recall",
+          "duration": 4.4
+        },
+        {
+          "key": "understood",
+          "label": "Understood",
+          "duration": 4
+        }
+      ],
+      "bone_count": 47,
+      "sheet": {
+        "size": [
+          1024,
+          3342
+        ],
+        "mode": "RGBA",
+        "sha256": "60a8d8b908ccd58d7aca4f50f2d690696a87b5f59853db36edeca54a64e1c8ed"
+      }
+    },
+    {
+      "key": "lastnote",
+      "name": "The Last Note",
+      "lore": "A spiked shell with one note still living in it. The note is a soft chain: a curl in the mouth of the shell, then the singing head.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Singing",
+          "duration": 3
+        },
+        {
+          "key": "split",
+          "label": "Split note",
+          "duration": 3
+        },
+        {
+          "key": "strike",
+          "label": "Strike",
+          "duration": 2.4
+        },
+        {
+          "key": "escape",
+          "label": "Escape",
+          "duration": 3
+        },
+        {
+          "key": "silence",
+          "label": "Silence",
+          "duration": 3
+        }
+      ],
+      "bone_count": 5,
+      "sheet": {
+        "size": [
+          1024,
+          416
+        ],
+        "mode": "RGBA",
+        "sha256": "1633991c3b7e266ba1a6c3649bd5c7e2392eaeed85e136b72a1f9a6b5ecf9192"
+      }
+    },
+    {
+      "key": "pelt",
+      "name": "Last Beastcaller's Pelt",
+      "lore": "An empty wolf-skin hanging from two hooks. The arms, lower hide and tail swing as pendulums, each a beat behind the one above.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Hanging",
+          "duration": 4
+        },
+        {
+          "key": "lash",
+          "label": "Lash",
+          "duration": 2.4
+        },
+        {
+          "key": "heldOpen",
+          "label": "Held open",
+          "duration": 3.4
+        },
+        {
+          "key": "hollow",
+          "label": "Hollow",
+          "duration": 3.6
+        }
+      ],
+      "bone_count": 9,
+      "sheet": {
+        "size": [
+          1024,
+          363
+        ],
+        "mode": "RGBA",
+        "sha256": "1a1a4bdd786d187e7332719e6a5e77761e010226a4ec3bfcb949e5c7156559d5"
+      }
+    },
+    {
+      "key": "wellrested",
+      "name": "The Well-Rested",
+      "lore": "For years, a traveller rested at the same glowing circle in the flooded ruins. Now a crowd of him rests there. When Kiri sings her Lullaby, the copies close their eyes. One does not.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Drowsing",
+          "duration": 4
+        },
+        {
+          "key": "yawn",
+          "label": "Yawn",
+          "duration": 4
+        },
+        {
+          "key": "asleep",
+          "label": "Asleep",
+          "duration": 4.4
+        }
+      ],
+      "bone_count": 31,
+      "sheet": {
+        "size": [
+          1024,
+          864
+        ],
+        "mode": "RGBA",
+        "sha256": "5476ab86ad85a833e1d17faca6f075a8d6a78e6760e487e15c86e2872263fc10"
+      }
+    },
+    {
+      "key": "lamp",
+      "name": "Lamp Hollow",
+      "lore": "A street lamp with a sleeping face in the glass. The post is a two-bone chain and the housing swings from its hook like a pendulum.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Burning",
+          "duration": 4
+        },
+        {
+          "key": "glare",
+          "label": "Glare",
+          "duration": 3
+        },
+        {
+          "key": "dark",
+          "label": "Snuffed",
+          "duration": 4
+        },
+        {
+          "key": "relight",
+          "label": "Relight",
+          "duration": 3.4
+        }
+      ],
+      "bone_count": 8,
+      "sheet": {
+        "size": [
+          1024,
+          926
+        ],
+        "mode": "RGBA",
+        "sha256": "5616d8b4275fef65923253fe9df2d42ed296593890d0c4cccbebb624c1c2fe47"
+      }
+    },
+    {
+      "key": "lakehen",
+      "name": "Lake Hen",
+      "lore": "A soaked white hen brooding four chicks on black water. Her neck is a three-bone chain, and her head moves like a bird's: it holds still, then snaps to a new angle.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Brooding",
+          "duration": 4
+        },
+        {
+          "key": "peck",
+          "label": "Peck",
+          "duration": 2.2
+        },
+        {
+          "key": "dive",
+          "label": "Dive",
+          "duration": 3.6
+        },
+        {
+          "key": "surface",
+          "label": "Surface",
+          "duration": 3.4
+        }
+      ],
+      "bone_count": 21,
+      "sheet": {
+        "size": [
+          1024,
+          1381
+        ],
+        "mode": "RGBA",
+        "sha256": "1fc8b7e348c87056e24b6454bf7c9ad4ef66644491e4c2b094cb7c077873af12"
+      }
+    },
+    {
+      "key": "fortyyears",
+      "name": "Forty Years",
+      "lore": "A wreck still under sail, steered by a helmsman who never let go. The drowned crew push their heads and arms out through the holes in the hull.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Under way",
+          "duration": 4
+        },
+        {
+          "key": "ram",
+          "label": "Ram",
+          "duration": 2.6
+        },
+        {
+          "key": "course",
+          "label": "Course correction",
+          "duration": 3.4
+        },
+        {
+          "key": "offCourse",
+          "label": "Off course",
+          "duration": 3.4
+        }
+      ],
+      "bone_count": 15,
+      "sheet": {
+        "size": [
+          1024,
+          1128
+        ],
+        "mode": "RGBA",
+        "sha256": "5aa65fe5789516cb657817ec0b350274a15d8f449f11c31799b19df2b8103de1"
+      }
+    },
+    {
+      "key": "listeners",
+      "name": "The Hundred Listeners",
+      "lore": "A mummified monk seated on a sealed coffin, one hand cupped to his ear, the other ringing a bell to see who answers. His jaw is hinged, so he can chant.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Listening",
+          "duration": 4
+        },
+        {
+          "key": "chant",
+          "label": "Chant",
+          "duration": 4
+        },
+        {
+          "key": "touch",
+          "label": "Ring",
+          "duration": 3
+        },
+        {
+          "key": "seal",
+          "label": "Seal",
+          "duration": 3.6
+        }
+      ],
+      "bone_count": 9,
+      "sheet": {
+        "size": [
+          1024,
+          1198
+        ],
+        "mode": "RGBA",
+        "sha256": "ec31f5ec60ac385bad6e3ef8ed6428398674178b69bc50110d64c046d4b32c21"
+      }
+    },
+    {
+      "key": "greyhound",
+      "name": "The Grey Hound",
+      "lore": "A starved grey dog with a woman's face and a rosary for a collar. Each leg is two bones, the ears flick, and the jaw hangs on its own hinge.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Stalking",
+          "duration": 3
+        },
+        {
+          "key": "prowl",
+          "label": "Prowl",
+          "duration": 1.4
+        },
+        {
+          "key": "maul",
+          "label": "Maul",
+          "duration": 2.4
+        },
+        {
+          "key": "callback",
+          "label": "Call back",
+          "duration": 3.4
+        },
+        {
+          "key": "enrage",
+          "label": "Enrage",
+          "duration": 3.2
+        }
+      ],
+      "bone_count": 17,
+      "sheet": {
+        "size": [
+          1024,
+          1146
+        ],
+        "mode": "RGBA",
+        "sha256": "1fede5571a561b601c0210d7f34feefab5f3eaac3514710000c9033a002c6cf9"
+      }
+    },
+    {
+      "key": "whisperer",
+      "name": "The Whisperer",
+      "lore": "A woman leaning in to tell you something, her hand cupped to her mouth. She is drawn in grey, and her whisper is the only bright thing about her.",
+      "clips": [
+        {
+          "key": "idle",
+          "label": "Leaning in",
+          "duration": 4
+        },
+        {
+          "key": "whisper",
+          "label": "Whisper",
+          "duration": 4
+        },
+        {
+          "key": "silence",
+          "label": "Silence",
+          "duration": 3
+        },
+        {
+          "key": "exposed",
+          "label": "Exposed",
+          "duration": 2.8
+        }
+      ],
+      "bone_count": 9,
+      "sheet": {
+        "size": [
+          1024,
+          1525
+        ],
+        "mode": "RGBA",
+        "sha256": "aa44629c827bc946606f1adba141e6eaaf3452f60bb61f1b5a1d645242c2d376"
+      }
+    }
+  ],
+  "open_prs": [
+    {
+      "n": 105,
+      "sha": "193ca2c982be57a727e01bbffa7c8e48a896607c",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/party-fx/goku-howl-v01/README.md",
+        "assets/party-fx/goku-howl-v01/browser-test.cjs",
+        "assets/party-fx/goku-howl-v01/browser-validation.json",
+        "assets/party-fx/goku-howl-v01/build.py",
+        "assets/party-fx/goku-howl-v01/check-render.cjs",
+        "assets/party-fx/goku-howl-v01/encode.py",
+        "assets/party-fx/goku-howl-v01/export.cjs",
+        "assets/party-fx/goku-howl-v01/goku-howl.v01.apng",
+        "assets/party-fx/goku-howl-v01/goku-howl.v01.gif",
+        "assets/party-fx/goku-howl-v01/goku-howl.v01.html",
+        "assets/party-fx/goku-howl-v01/goku-howl.v01.mp4",
+        "assets/party-fx/goku-howl-v01/goku-howlcast.v01.4x.png",
+        "assets/party-fx/goku-howl-v01/goku-howlcast.v01.ora",
+        "assets/party-fx/goku-howl-v01/goku-howlcast.v01.png",
+        "assets/party-fx/goku-howl-v01/howl-apparition.v01.4x.png",
+        "assets/party-fx/goku-howl-v01/howl-apparition.v01.ora",
+        "assets/party-fx/goku-howl-v01/howl-apparition.v01.png",
+        "assets/party-fx/goku-howl-v01/player.template.html",
+        "assets/party-fx/goku-howl-v01/render-validation.json",
+        "assets/party-fx/goku-howl-v01/render.js",
+        "assets/party-fx/goku-howl-v01/repository-checks.txt",
+        "assets/party-fx/goku-howl-v01/review.v01.4x.png",
+        "assets/party-fx/goku-howl-v01/review.v01.png",
+        "assets/party-fx/goku-howl-v01/runtime-validation.json",
+        "assets/party-fx/goku-howl-v01/scene.dark.v01.png",
+        "assets/party-fx/goku-howl-v01/scene.light.v01.png",
+        "assets/party-fx/goku-howl-v01/scene.pixel-4x.v01.png",
+        "assets/party-fx/goku-howl-v01/scene.pixel-native.v01.png",
+        "assets/party-fx/goku-howl-v01/source/creation-prompts.txt",
+        "assets/party-fx/goku-howl-v01/source/goku-howl.generated.png",
+        "assets/party-fx/goku-howl-v01/source/howl-apparition.generated.png",
+        "assets/party-fx/goku-howl-v01/target-context.png",
+        "assets/party-fx/goku-howl-v01/test.cjs",
+        "assets/party-fx/goku-howl-v01/timeline.v01.json",
+        "assets/party-fx/goku-howl-v01/validate.py",
+        "assets/party-fx/goku-howl-v01/validation.v01.json",
+        "docs/sprite-requests/README.md",
+        "docs/sprite-requests/goku-howl-action-2026-12-12.md"
+      ]
+    },
+    {
+      "n": 104,
+      "sha": "9d61a636345369dec63d4f29d20af310bcd41921",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/player-sheets/sayo-haste-v02/README.md",
+        "assets/player-sheets/sayo-haste-v02/build.py",
+        "assets/player-sheets/sayo-haste-v02/haste.before-after.normal.gif",
+        "assets/player-sheets/sayo-haste-v02/haste.before-after.slow.gif",
+        "assets/player-sheets/sayo-haste-v02/repository-checks.txt",
+        "assets/player-sheets/sayo-haste-v02/review.json",
+        "assets/player-sheets/sayo-haste-v02/sayo-haste.review-4x.png",
+        "assets/player-sheets/sayo-haste-v02/sayo-hastecast.v02.4x.png",
+        "assets/player-sheets/sayo-haste-v02/sayo-hastecast.v02.ora",
+        "assets/player-sheets/sayo-haste-v02/sayo-hastecast.v02.png",
+        "assets/player-sheets/sayo-haste-v02/timeline.v02.json",
+        "assets/player-sheets/sayo-haste-v02/validation.json",
+        "docs/animation-reviews/rotation.json"
+      ]
+    },
+    {
+      "n": 103,
+      "sha": "0bf117bfa5784e828b3329c016abebafdff1a54d",
+      "files": [
+        ".claude/skills/boss-design/SKILL.md",
+        "docs/bestiary/README.md",
+        "docs/bestiary/refinement-queue.json",
+        "docs/bestiary/reviews/2026-12-11-checks.txt",
+        "docs/bestiary/reviews/2026-12-11-inventory.json",
+        "docs/bestiary/reviews/2026-12-11-lake-hen-lore.md",
+        "tools/bestiary-rig-viewer/index.html"
+      ]
+    },
+    {
+      "n": 102,
+      "sha": "600209df67e21009daef506ed5248b5af80be0e4",
+      "files": [
+        "assets/party-fx/ren-quick-shot-v01/README.md",
+        "assets/party-fx/ren-quick-shot-v01/build.py",
+        "assets/party-fx/ren-quick-shot-v01/check-render.cjs",
+        "assets/party-fx/ren-quick-shot-v01/encode.py",
+        "assets/party-fx/ren-quick-shot-v01/export.cjs",
+        "assets/party-fx/ren-quick-shot-v01/player.template.html",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot-actor.v01.4x.png",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot-actor.v01.ora",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot-actor.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot-fx.v01.4x.png",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot-fx.v01.ora",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot-fx.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot.v01.apng",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot.v01.gif",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot.v01.html",
+        "assets/party-fx/ren-quick-shot-v01/ren-quick-shot.v01.mp4",
+        "assets/party-fx/ren-quick-shot-v01/render-validation.json",
+        "assets/party-fx/ren-quick-shot-v01/render.js",
+        "assets/party-fx/ren-quick-shot-v01/repository-checks.txt",
+        "assets/party-fx/ren-quick-shot-v01/review.v01.4x.png",
+        "assets/party-fx/ren-quick-shot-v01/review.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/runtime-validation.json",
+        "assets/party-fx/ren-quick-shot-v01/sample.anticipation.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/sample.contact.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/sample.recovery.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/sample.residue.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/scene.dark.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/scene.light.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/scene.pixel-4x.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/scene.pixel-native.v01.png",
+        "assets/party-fx/ren-quick-shot-v01/source/creation-prompts.txt",
+        "assets/party-fx/ren-quick-shot-v01/source/ren-quick-shot-actor.generated.png",
+        "assets/party-fx/ren-quick-shot-v01/source/ren-quick-shot-fx.generated.png",
+        "assets/party-fx/ren-quick-shot-v01/target-context.png",
+        "assets/party-fx/ren-quick-shot-v01/test.cjs",
+        "assets/party-fx/ren-quick-shot-v01/timeline.v01.json",
+        "assets/party-fx/ren-quick-shot-v01/validate.py",
+        "assets/party-fx/ren-quick-shot-v01/validation.v01.json",
+        "docs/sprite-requests/README.md",
+        "docs/sprite-requests/ren-quick-shot-action-2026-12-11.md"
+      ]
+    },
+    {
+      "n": 101,
+      "sha": "cef8c4d702be1f367efb009d35e4d732b85db407",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/party-fx/shio-shell-v01/README.md",
+        "assets/party-fx/shio-shell-v01/build.py",
+        "assets/party-fx/shio-shell-v01/review.v01.4x.png",
+        "assets/party-fx/shio-shell-v01/review.v01.png",
+        "assets/party-fx/shio-shell-v01/shio-shell.v01.apng",
+        "assets/party-fx/shio-shell-v01/shio-shell.v01.gif",
+        "assets/party-fx/shio-shell-v01/shio-shell.v01.html",
+        "assets/party-fx/shio-shell-v01/shio-shell.v01.mp4",
+        "assets/party-fx/shio-shell-v01/shio-shellcast.v01.4x.png",
+        "assets/party-fx/shio-shell-v01/shio-shellcast.v01.ora",
+        "assets/party-fx/shio-shell-v01/shio-shellcast.v01.png",
+        "assets/party-fx/shio-shell-v01/validate.py",
+        "assets/party-fx/shio-shell-v01/validation.v01.json",
+        "docs/animation-reviews/2026-12-10-shio-shell/README.md",
+        "docs/animation-reviews/2026-12-10-shio-shell/integrate.py",
+        "docs/animation-reviews/2026-12-10-shio-shell/integration-validation.json",
+        "docs/animation-reviews/2026-12-10-shio-shell/review.json",
+        "docs/animation-reviews/rotation.json"
+      ]
+    },
+    {
+      "n": 100,
+      "sha": "23aa6cecf197ba10e01d3d985f42a3fc6bbeb267",
+      "files": [
+        "docs/bestiary/README.md",
+        "docs/bestiary/refinement-queue.json",
+        "docs/bestiary/reviews/2026-12-10-checks.txt",
+        "docs/bestiary/reviews/2026-12-10-grey-hound-lore.md",
+        "docs/bestiary/reviews/2026-12-10-inventory.json",
+        "tools/bestiary-rig-viewer/index.html"
+      ]
+    },
+    {
+      "n": 99,
+      "sha": "4dd430b00f049b07e5a175a5edb5e85826af463a",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/party-fx/miren-quick-hit-v01/README.md",
+        "assets/party-fx/miren-quick-hit-v01/build.py",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit-actor.v01.4x.png",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit-actor.v01.ora",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit-actor.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit-effects.v01.4x.png",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit-effects.v01.ora",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit-effects.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit.v01.html",
+        "assets/party-fx/miren-quick-hit-v01/miren-quick-hit.v01.mp4",
+        "assets/party-fx/miren-quick-hit-v01/playback-samples.normal-half.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/render.js",
+        "assets/party-fx/miren-quick-hit-v01/review.v01.4x.png",
+        "assets/party-fx/miren-quick-hit-v01/review.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/scene-contact.dark.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/scene-contact.light.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/scene-pixel-4x.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/scene-pixel-native.v01.png",
+        "assets/party-fx/miren-quick-hit-v01/source/generation-prompts.txt",
+        "assets/party-fx/miren-quick-hit-v01/source/miren-quick-hit-actor.generated.png",
+        "assets/party-fx/miren-quick-hit-v01/source/miren-quick-hit-effects.generated.png",
+        "assets/party-fx/miren-quick-hit-v01/target-context.png",
+        "assets/party-fx/miren-quick-hit-v01/test.cjs",
+        "assets/party-fx/miren-quick-hit-v01/timeline.v01.json",
+        "assets/party-fx/miren-quick-hit-v01/validate.py",
+        "assets/party-fx/miren-quick-hit-v01/validation.v01.json",
+        "docs/sprite-requests/README.md",
+        "docs/sprite-requests/miren-quick-hit-action-2026-12-10.md"
+      ]
+    },
+    {
+      "n": 98,
+      "sha": "2b72661e128b37e2acbb95d3a5d675cb9d03e627",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/player-sheets/fuyori-mix-v02/README.md",
+        "assets/player-sheets/fuyori-mix-v02/correct.py",
+        "assets/player-sheets/fuyori-mix-v02/frames.before-after.2x.png",
+        "assets/player-sheets/fuyori-mix-v02/fuyori-mixing.v02.4x.png",
+        "assets/player-sheets/fuyori-mix-v02/fuyori-mixing.v02.ora",
+        "assets/player-sheets/fuyori-mix-v02/fuyori-mixing.v02.png",
+        "assets/player-sheets/fuyori-mix-v02/mix.after.normal.gif",
+        "assets/player-sheets/fuyori-mix-v02/mix.after.slow.gif",
+        "assets/player-sheets/fuyori-mix-v02/mix.before.normal.gif",
+        "assets/player-sheets/fuyori-mix-v02/mix.before.slow.gif",
+        "assets/player-sheets/fuyori-mix-v02/review.json",
+        "assets/player-sheets/fuyori-mix-v02/timeline.v02.json",
+        "assets/player-sheets/fuyori-mix-v02/timing.json",
+        "assets/player-sheets/fuyori-mix-v02/validation.json",
+        "docs/animation-reviews/rotation.json"
+      ]
+    },
+    {
+      "n": 97,
+      "sha": "36cb92fac1a3f0fb986b92b488709c09e74d042b",
+      "files": [
+        "docs/bestiary/README.md",
+        "docs/bestiary/refinement-queue.json",
+        "docs/bestiary/reviews/2026-12-09-full-check-attempt.txt",
+        "docs/bestiary/reviews/2026-12-09-lamp-lore.md",
+        "docs/bestiary/reviews/2026-12-09-runtime-checks.txt",
+        "tools/bestiary-rig-viewer/index.html"
+      ]
+    },
+    {
+      "n": 96,
+      "sha": "4d175c086cf3a5b1b9c5fec59ee16038e5269292",
+      "files": [
+        "assets/party-fx/tetsugi-counter-v01/README.md",
+        "assets/party-fx/tetsugi-counter-v01/build.py",
+        "assets/party-fx/tetsugi-counter-v01/check-render.cjs",
+        "assets/party-fx/tetsugi-counter-v01/counter-ward.v01.4x.webp",
+        "assets/party-fx/tetsugi-counter-v01/counter-ward.v01.png",
+        "assets/party-fx/tetsugi-counter-v01/encode.py",
+        "assets/party-fx/tetsugi-counter-v01/export.cjs",
+        "assets/party-fx/tetsugi-counter-v01/player.template.html",
+        "assets/party-fx/tetsugi-counter-v01/render-validation.json",
+        "assets/party-fx/tetsugi-counter-v01/render.js",
+        "assets/party-fx/tetsugi-counter-v01/repository-checks.txt",
+        "assets/party-fx/tetsugi-counter-v01/review.v01.webp",
+        "assets/party-fx/tetsugi-counter-v01/runtime-validation.json",
+        "assets/party-fx/tetsugi-counter-v01/scene.dark.v01.webp",
+        "assets/party-fx/tetsugi-counter-v01/scene.light-layer.v01.webp",
+        "assets/party-fx/tetsugi-counter-v01/scene.light.v01.webp",
+        "assets/party-fx/tetsugi-counter-v01/scene.pixel-4x.v01.webp",
+        "assets/party-fx/tetsugi-counter-v01/scene.pixel-layer.v01.png",
+        "assets/party-fx/tetsugi-counter-v01/scene.pixel-native.v01.png",
+        "assets/party-fx/tetsugi-counter-v01/source/counter-ward.cleaned-source.png",
+        "assets/party-fx/tetsugi-counter-v01/source/generation-prompts.txt",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/counter-ward.highlights.png",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/counter-ward.ink.png",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/counter-ward.layers.json",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/counter-ward.midtones.png",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/tetsugi-counter.highlights.png",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/tetsugi-counter.ink.png",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/tetsugi-counter.layers.json",
+        "assets/party-fx/tetsugi-counter-v01/source/layers/tetsugi-counter.midtones.png",
+        "assets/party-fx/tetsugi-counter-v01/source/tetsugi-counter.cleaned-source.png",
+        "assets/party-fx/tetsugi-counter-v01/test.cjs",
+        "assets/party-fx/tetsugi-counter-v01/tetsugi-counter.v01.4x.webp",
+        "assets/party-fx/tetsugi-counter-v01/tetsugi-counter.v01.html",
+        "assets/party-fx/tetsugi-counter-v01/tetsugi-counter.v01.mp4",
+        "assets/party-fx/tetsugi-counter-v01/tetsugi-counter.v01.png",
+        "assets/party-fx/tetsugi-counter-v01/timeline.v01.json",
+        "assets/party-fx/tetsugi-counter-v01/validate.py",
+        "assets/party-fx/tetsugi-counter-v01/validation.v01.json",
+        "docs/sprite-requests/README.md",
+        "docs/sprite-requests/tetsugi-counter-action-2026-12-09.md"
+      ]
+    },
+    {
+      "n": 95,
+      "sha": "2cd2a146dbdd864fe687435e90986ba996943e69",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/party-fx/kugai-protect-v01/build.py",
+        "assets/party-fx/kugai-protect-v01/kugai-protect.v01.apng",
+        "assets/party-fx/kugai-protect-v01/kugai-protect.v01.gif",
+        "assets/party-fx/kugai-protect-v01/kugai-protect.v01.html",
+        "assets/party-fx/kugai-protect-v01/kugai-protect.v01.mp4",
+        "assets/party-fx/kugai-protect-v01/kugai-warding.v01.4x.png",
+        "assets/party-fx/kugai-protect-v01/kugai-warding.v01.ora",
+        "assets/party-fx/kugai-protect-v01/kugai-warding.v01.png",
+        "assets/party-fx/kugai-protect-v01/review.v01.4x.png",
+        "assets/party-fx/kugai-protect-v01/review.v01.png",
+        "assets/party-fx/kugai-protect-v01/scene.dark.v01.png",
+        "assets/party-fx/kugai-protect-v01/scene.light.v01.png",
+        "assets/party-fx/kugai-protect-v01/scene.pixel-4x.v01.png",
+        "assets/party-fx/kugai-protect-v01/scene.pixel-native.v01.png",
+        "assets/party-fx/kugai-protect-v01/validate.py",
+        "assets/party-fx/kugai-protect-v01/validation.v01.json",
+        "docs/animation-reviews/2026-12-08-kugai-protect/README.md",
+        "docs/animation-reviews/2026-12-08-kugai-protect/review.json",
+        "docs/animation-reviews/rotation.json"
+      ]
+    },
+    {
+      "n": 94,
+      "sha": "e32a13ffee459c3c1597270a4a29f144fa9766f1",
+      "files": [
+        "docs/bestiary/README.md",
+        "docs/bestiary/refinement-queue.json",
+        "docs/bestiary/reviews/2026-12-08-audit.json",
+        "docs/bestiary/reviews/2026-12-08-audit.md",
+        "docs/bestiary/reviews/2026-12-08-checks.txt"
+      ]
+    },
+    {
+      "n": 93,
+      "sha": "ff491b5f7cbf64abbe042a819ba79ee62b648cec",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/party-fx/sayo-counter-melody-v01/README.md",
+        "assets/party-fx/sayo-counter-melody-v01/build.py",
+        "assets/party-fx/sayo-counter-melody-v01/check-render.cjs",
+        "assets/party-fx/sayo-counter-melody-v01/counter-seal.v01.4x.png",
+        "assets/party-fx/sayo-counter-melody-v01/counter-seal.v01.ora",
+        "assets/party-fx/sayo-counter-melody-v01/counter-seal.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/encode.py",
+        "assets/party-fx/sayo-counter-melody-v01/export.cjs",
+        "assets/party-fx/sayo-counter-melody-v01/layer.light.activation.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/layer.pixel.activation.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/player.template.html",
+        "assets/party-fx/sayo-counter-melody-v01/render-validation.json",
+        "assets/party-fx/sayo-counter-melody-v01/render.js",
+        "assets/party-fx/sayo-counter-melody-v01/repository-checks.txt",
+        "assets/party-fx/sayo-counter-melody-v01/review.v01.4x.png",
+        "assets/party-fx/sayo-counter-melody-v01/review.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/runtime-validation.json",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-cast.v01.4x.png",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-cast.v01.ora",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-cast.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.apng",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.gif",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.html",
+        "assets/party-fx/sayo-counter-melody-v01/sayo-counter-melody.v01.mp4",
+        "assets/party-fx/sayo-counter-melody-v01/scene.dark.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/scene.light.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/scene.pixel-4x.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/scene.pixel-native.v01.png",
+        "assets/party-fx/sayo-counter-melody-v01/source/counter-seal.generated.png",
+        "assets/party-fx/sayo-counter-melody-v01/source/creation-prompt.txt",
+        "assets/party-fx/sayo-counter-melody-v01/source/sayo-counter-cast.generated.png",
+        "assets/party-fx/sayo-counter-melody-v01/test.cjs",
+        "assets/party-fx/sayo-counter-melody-v01/timeline.v01.json",
+        "assets/party-fx/sayo-counter-melody-v01/validate.py",
+        "assets/party-fx/sayo-counter-melody-v01/validation.v01.json",
+        "docs/sprite-requests/README.md",
+        "docs/sprite-requests/sayo-counter-melody-action-2026-12-08.md"
+      ]
+    },
+    {
+      "n": 92,
+      "sha": "99fb4b4b7593043dcd32e0dbbe1ba0097ae9e8cb",
+      "files": [
+        ".claude/skills/sprite-animation/references/corrections-log.md",
+        "assets/party-fx/ren-delay-shot-v01/build.py",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.apng",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.gif",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.html",
+        "assets/party-fx/ren-delay-shot-v01/ren-delay-shot.v01.mp4",
+        "assets/party-fx/ren-delay-shot-v01/render.js",
+        "assets/party-fx/ren-delay-shot-v01/test.cjs",
+        "assets/party-fx/ren-delay-shot-v01/timeline.v01.json",
+        "assets/party-fx/ren-delay-shot-v01/validation.v01.json",
+        "docs/animation-reviews/2026-12-08-ren-delay-shot/README.md",
+        "docs/animation-reviews/2026-12-08-ren-delay-shot/canonical-discharge.4x.png",
+        "docs/animation-reviews/2026-12-08-ren-delay-shot/make-contact.py",
+        "docs/animation-reviews/2026-12-08-ren-delay-shot/review.json",
+        "docs/animation-reviews/rotation.json"
+      ]
+    },
+    {
+      "n": 91,
+      "sha": "f7fd8ddd5146169a91d89711452e7ec27dac023d",
+      "files": [
+        "docs/bestiary/README.md",
+        "docs/bestiary/refinement-queue.json",
+        "docs/bestiary/reviews/2026-12-07-audit.json",
+        "docs/bestiary/reviews/2026-12-07-audit.md",
+        "docs/bestiary/reviews/2026-12-07-checks.txt"
+      ]
+    },
+    {
+      "n": 90,
+      "sha": "081ee135cf07bd828f26a1bbb542939d3be4a98c",
+      "files": [
+        "assets/party-fx/fuyori-esuna-v01/README.md",
+        "assets/party-fx/fuyori-esuna-v01/build.py",
+        "assets/party-fx/fuyori-esuna-v01/check-render.cjs",
+        "assets/party-fx/fuyori-esuna-v01/encode.py",
+        "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.4x.png",
+        "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.ora",
+        "assets/party-fx/fuyori-esuna-v01/esuna-unbinding.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/export.cjs",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.4x.png",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.ora",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna-cast.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.apng",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.gif",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.html",
+        "assets/party-fx/fuyori-esuna-v01/fuyori-esuna.v01.mp4",
+        "assets/party-fx/fuyori-esuna-v01/kuro-ally.reused.png",
+        "assets/party-fx/fuyori-esuna-v01/layer.light.activation.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/layer.pixel.activation.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/player.template.html",
+        "assets/party-fx/fuyori-esuna-v01/render-validation.json",
+        "assets/party-fx/fuyori-esuna-v01/render.js",
+        "assets/party-fx/fuyori-esuna-v01/repository-checks.txt",
+        "assets/party-fx/fuyori-esuna-v01/review.v01.4x.png",
+        "assets/party-fx/fuyori-esuna-v01/review.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/runtime-validation.json",
+        "assets/party-fx/fuyori-esuna-v01/scene.dark.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/scene.light.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/scene.pixel-4x.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/scene.pixel-native.v01.png",
+        "assets/party-fx/fuyori-esuna-v01/source/creation-prompt.txt",
+        "assets/party-fx/fuyori-esuna-v01/source/esuna-unbinding.generated.png",
+        "assets/party-fx/fuyori-esuna-v01/source/fuyori-esuna-cast.generated.png",
+        "assets/party-fx/fuyori-esuna-v01/test.cjs",
+        "assets/party-fx/fuyori-esuna-v01/timeline.v01.json",
+        "assets/party-fx/fuyori-esuna-v01/validate.py",
+        "assets/party-fx/fuyori-esuna-v01/validation.v01.json",
+        "docs/sprite-requests/README.md",
+        "docs/sprite-requests/fuyori-esuna-action-2026-12-07.md"
+      ]
+    },
+    {
+      "n": 89,
+      "sha": "80a08d49bd801967ea82af4e4de5bd73fe2a230c",
+      "files": [
+        "docs/animation-reviews/2026-12-06-goku-quake/README.md",
+        "docs/animation-reviews/2026-12-06-goku-quake/build-inspector.py",
+        "docs/animation-reviews/2026-12-06-goku-quake/goku-frame-review.html",
+        "docs/animation-reviews/2026-12-06-goku-quake/goku-head-continuity.6x.png",
+        "docs/animation-reviews/2026-12-06-goku-quake/repository-checks.txt",
+        "docs/animation-reviews/2026-12-06-goku-quake/review.json",
+        "docs/animation-reviews/2026-12-06-goku-quake/test-player.cjs",
+        "docs/animation-reviews/2026-12-06-goku-quake/validation.json",
+        "docs/animation-reviews/rotation.json"
+      ]
+    }
+  ]
+}

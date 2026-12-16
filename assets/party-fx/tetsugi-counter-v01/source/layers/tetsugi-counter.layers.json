@@ -1,0 +1,17 @@
+{
+  "canvas": [
+    384,
+    192
+  ],
+  "blend": "source-over",
+  "order": [
+    "ink",
+    "midtones",
+    "highlights"
+  ],
+  "files": {
+    "highlights": "source/layers/tetsugi-counter.highlights.png",
+    "midtones": "source/layers/tetsugi-counter.midtones.png",
+    "ink": "source/layers/tetsugi-counter.ink.png"
+  }
+}

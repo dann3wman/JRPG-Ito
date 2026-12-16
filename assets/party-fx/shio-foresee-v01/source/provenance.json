@@ -1,0 +1,15 @@
+{
+  "action": "Shio: Foresee",
+  "generated_on": "2026-12-15",
+  "actor_source": "shio-foresee.generated.png",
+  "effect_source": "foresee-omen.generated.png",
+  "identity_references": [
+    "embedded Shio portrait exported by tools/party_art.py",
+    "embedded Shio static sprite exported by tools/party_art.py",
+    "assets/party-fx/shio-blink-v01/shio-casting.v01.4x.png",
+    "assets/party-fx/shio-shell-v01/shio-shellcast.v01.4x.png"
+  ],
+  "reused_pixels_in_import_atlases": false,
+  "generator": "OpenAI image generation tool",
+  "notes": "Generated source sheets are preserved unchanged. build.py performs deterministic alpha cleanup, common-grid resampling, registration, palette control and packing."
+}

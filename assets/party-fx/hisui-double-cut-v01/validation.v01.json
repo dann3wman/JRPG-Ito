@@ -1,0 +1,113 @@
+{
+  "hisui-double-cut-actor": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "double-cut-cross": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 138,
+    "expanded_render_slots": 216,
+    "duration_ms": 3599.999999999997,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 138,
+    "duration_ms": 3600,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 216,
+    "fps": 60,
+    "duration_ms": 3600
+  },
+  "terminal_matches_initial_pixels": true,
+  "runtime": {
+    "duration_ms": 3600,
+    "integer_states": 3601,
+    "event_count": 7,
+    "damage_count": 2,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": true
+  },
+  "rendered_layers": {
+    "samples": 361,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "visual_review": {
+    "complete_continuous_review": true,
+    "normal_speed": true,
+    "half_speed": true,
+    "light_background": true,
+    "dark_background": true,
+    "live_controls": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false,
+    "observed": "Preparation, dash, distinct first and second crossing contacts, both target recoils, residue, return, and cleanup read continuously at normal and half speed on both backgrounds. No accidental jitter, clipping, pose pop, or effect detachment was observed. The native target remains a labelled placeholder.",
+    "playback_revision": "Continuous review found the 1400 ms terminal hold padded. Final DC01 exposure was reduced from 2140 to 1540 ms and total duration from 4200 to 3600 ms. Revised normal and half playback then completed with all cues and a clean terminal state."
+  },
+  "status": "built, exported, technically checked, and continuously reviewed; not artistically approved or engine tested",
+  "missing_formats": [],
+  "sha256": {
+    "README.md": "24f097f309e8e6e5eaf9faa8f44424636b5b0a16e4d06d06fccb11a67b1fc5a3",
+    "build.py": "f528e6768e3918554dce3701a754a575aec5f2bc7716574f8d084acd2f0e52fa",
+    "check-render.cjs": "a5a1da4e8c88e9f42abf904c86dc7d96692d787e15de961d0720e4059ba9731d",
+    "double-cut-cross.v01.4x.png": "ec0527293afd99ec3b4dd6e8c49830084725fc84d41aec0341a338d77f202271",
+    "double-cut-cross.v01.ora": "202f5594869d2fc1e885672de4164a11bb6f24e3957d7fe1c51e7e1c556d697f",
+    "double-cut-cross.v01.png": "c82ba919640933f106bc705c630bb25b8d837d0b90e7d44860e0c9094b41cba4",
+    "encode.py": "6dafcf08dfb827db11f549b55173979631947ee835c9fd25ef4f8cfe9ca8ebe3",
+    "export.cjs": "ef1dbfc0eb63fa254bad10b36c1941057b0fa608e4228a06018e3a85a49225b0",
+    "hisui-double-cut-actor.v01.4x.png": "5cd85704e7232bef63813dea9d2b49703bb70af8db87a88db78642dd75d3144d",
+    "hisui-double-cut-actor.v01.ora": "0f2bfadac81451fae4e2b20f35946cbfbf1f0ff364b93009a50e3e78dc6af722",
+    "hisui-double-cut-actor.v01.png": "23b54f10d9813a61506a6dc272a1dc1b882a63b94a76235b55639aebbf00d3f0",
+    "hisui-double-cut.v01.apng": "9fd0cd1bf708e0cccb18b1def68598525bb11446dfbb2b350701ed01a927c146",
+    "hisui-double-cut.v01.gif": "77e93c238560dacd5cd457f071e150138ebde3a167b65414fdf5b4578164ac10",
+    "hisui-double-cut.v01.html": "db8c8a28b880d2ef9b42d5ff3cc8d43061ce0923490d5ab6410fad136c660574",
+    "hisui-double-cut.v01.mp4": "3d6199f2fbed602057375889010445832119044ddf37205d636f196728497882",
+    "player.template.html": "e624308804ec9622ef41a9ae2f215063b82f853c9fa29e72a17e2da103e56ae0",
+    "render-validation.json": "8da4a3d32e9c398b381dc2d1b6b70fa2c73505b5e258723c3b0d14215d2db6a5",
+    "render.js": "b30a757880589c89ae916122cd028b1057bc59f42af96b1b6c36ef663dd21442",
+    "repository-checks.txt": "b18eaf87235b9d4a6aa7182a4b49f40dd725191584d9526e3c1e5867457ffb17",
+    "review.v01.4x.png": "cb48ad0c7a3f9d06117678eb32d1657185046abb9ce2b844724ed0ecf0dce125",
+    "review.v01.png": "639980d0bc6952a3aea95081a9dd533472e1d2d426d26c0e32c91f120254fceb",
+    "runtime-validation.json": "8e73d95aa849cf6ace51b28d0216a0aa8c8faa49d8faddff503c476d59b947f8",
+    "scene.dark.v01.png": "eb9dc845debf461d767e1078b63d95f57364c59c0d6c8f961009c0db4383bd88",
+    "scene.light.v01.png": "066171e3d9931d341b6657ece6ce82c7f179a7ba72dc08eb3e3981a7586fee1d",
+    "scene.pixel-4x.v01.png": "1b22ded5f2c704dd3b78f08932aea3c879bd3ef31bb840a3dbfad247332d31cc",
+    "scene.pixel-native.v01.png": "01934e2b656e5d89ed36d708e3b03f5e9a6db9fb63dde58306c246bc975fe167",
+    "source/double-cut-cross.generated.png": "517cdcdbae91ff8ec5bfd398bbc0c9366b05ac4c395b86cd3363c13db9f780bb",
+    "source/generation-prompts.txt": "fbe69e761b351f05ef61e418781463fdb12ffacaa4d5267f47913c031a407cc4",
+    "source/hisui-double-cut-actor.generated.png": "6ddc199d3b5cab803f39a10cbcdf1dec8e797c355ee49505df225a38a7416375",
+    "target-context.png": "383ead149a01c4f22418949bacd01961ae970a065f4ab5ed67e6f3a64b87bfe9",
+    "test.cjs": "2f277e61fcfe21c98e8968b3eb99a0531d553a1b0e0f338eccc96ed6b75e8d76",
+    "timeline.v01.json": "5447026b8df6b8dfac10f919c3c5473c89d06269c1e113165831dc8064e1b011",
+    "validate.py": "a1536a8e6729deb8b2348a940dd0312ed9e6c83432a6fa6c64ac91cf21c1ac91"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "shio-foresee": {
+    "dimensions": [
+      384,
+      192
+    ],
+    "frames": 8,
+    "colours": 24,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": true,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "foresee-omen": {
+    "dimensions": [
+      512,
+      256
+    ],
+    "frames": 8,
+    "colours": 16,
+    "binary_alpha": true,
+    "bounds_and_anchors": true,
+    "stationary_boot_registration": false,
+    "exact_4x": true,
+    "ora_recomposes_exactly": true
+  },
+  "review_and_scene_exact_4x": true,
+  "apng": {
+    "decoded_frames": 103,
+    "expanded_render_slots": 252,
+    "duration_ms": 4199.999999999997,
+    "all_rgba_matches_renderer": true,
+    "num_plays": 1
+  },
+  "gif": {
+    "decoded_frames": 103,
+    "duration_ms": 4200,
+    "role": "quantised 2x viewing derivative; not palette authority"
+  },
+  "mp4": {
+    "decoded_frames": 252,
+    "fps": 60,
+    "duration_ms": 4200
+  },
+  "terminal_cleanup": "omen and light hidden; Shio returned to ready; review-context Lost Turn remains removed",
+  "runtime": {
+    "duration_ms": 4200,
+    "integer_states": 4201,
+    "event_count": 5,
+    "lost_turn_removed_count": 1,
+    "replay_reset": true,
+    "seek_no_events": true,
+    "pause": true,
+    "half_speed_logic": true,
+    "terminal_cleanup": true,
+    "live_browser_controls": true,
+    "live_browser_review_date": "2026-12-15"
+  },
+  "visual_review": {
+    "complete_continuous_review": true,
+    "live_playback": "Self-contained HTML played continuously at normal and half speed on dark teal and pale stone backgrounds in Chrome on 2026-12-15. Preparation, palm gesture, omen growth, Lost Turn removal, residue and recovery were readable. No accidental jitter, pose pop, clipping or effect-anchor drift was observed. Pause held at 1785 ms, Replay cleared cue history, and a clean seek to 2300 ms emitted no cues.",
+    "light_dark_stills_reviewed": true,
+    "ora_reopened_programmatically": true,
+    "artistically_approved": false,
+    "engine_tested": false
+  },
+  "status": "built, exported, technically checked and continuously browser-reviewed; not artistically approved or engine-tested",
+  "missing_formats": [
+    "Aseprite source not produced; real layered OpenRaster alternative provided"
+  ],
+  "rendered_layers": {
+    "samples": 421,
+    "step_ms": 10,
+    "pixel_alpha_binary": true,
+    "pixel_and_light_within_scene_safe_bounds": true
+  },
+  "sha256": {
+    "README.md": "478bdc45e2364e5c6b3b3c7c1e0b4392e727a5656fd50a9c294eb69171775ce8",
+    "build.py": "51b3b71e4fd9b4c3382af7929933d40fd90ab0ba91ba853508f3e36cc4170e6b",
+    "check-render.cjs": "f4c5e4ac7147b7a00183afed46ecfd86364a1d805071f263b1ce11b442761fe7",
+    "encode.py": "49a66931d0a2cd30db2130c44d595104ab271f5a6a41c4677cf80bee6940c37e",
+    "export.cjs": "99283fb496a063730d80ab5bd3364c1e6bb5d9f3517bec4ecc091a687c9ae4e7",
+    "foresee-omen.v01.4x.png": "8586a1a2f04e62bb30e5116b91e2bfac90fb6f6533ae9609065da7118f888bcc",
+    "foresee-omen.v01.ora": "695f78581a60b79b4329142770041fdea38933f385c9811bd26e6fd639cc0c0c",
+    "foresee-omen.v01.png": "20597075529d32f4bb572e6a88868f177f8ff020f087c1c0d52682eefabb5522",
+    "player.template.html": "75048b0a684e0a7d4977e36ce4254f49898f22b57fb9470016815103462d014d",
+    "render-validation.json": "83ba3e0723ba5f462bf77895f88023aab17871cf281d9bd9aec942792398e1d4",
+    "render.js": "994055015562c34dfd9be73e628a2cc3141806f9527c23c740201bef8560e931",
+    "repository-checks.txt": "76314b2254c135bf1b8319c36d1afc04cb89234b31967f5c670ea801746727f1",
+    "review.v01.4x.png": "4ba9e716b0834a1e2666b954d858be7b95d423f2b368b6bc519871c01ee1740a",
+    "review.v01.png": "539f212810012c62608760702cb52650a3d955042be9597afa178aefb1b2ca93",
+    "runtime-validation.json": "577d673cf5fd24916264b805888320a34dc56d6ff0790c860025af1a45d06b17",
+    "scene.dark.v01.png": "020303e8c66c8358dcba85054ab48fbdd0571c4f34e9686131eeeddcd303bc85",
+    "scene.light.v01.png": "1e6eddf1f09ee65aa43d8cae1f053b618664944dbcdc357c86bae31a0d7a6407",
+    "scene.pixel-4x.v01.png": "c4f9c84bcb056ba90812b37eb6ee8ecb45b9f905676393c8e2b13ab5b384c162",
+    "scene.pixel-native.v01.png": "bcfb07362682feb2197d740eb26343498b78cf3641d8ddab7225f21be1aa85b4",
+    "shio-foresee.v01.4x.png": "4c883a776a8c04e553ba2784fcc99b50756a1a534b9cee8d59097d4b16c83797",
+    "shio-foresee.v01.apng": "1f2dea245866a8a54a5d098e23c0cb238515b408b7717cb2fb80e433a44cf9f5",
+    "shio-foresee.v01.gif": "28d98f669015dbc1ba9448acc50beac091e82e31bd7ff38708824eb2284eb17b",
+    "shio-foresee.v01.html": "483f3f2e0e7b44916f47266868221f8c2a9bce006ad4a2a3d8527c4f8e2879b0",
+    "shio-foresee.v01.mp4": "a09e38a6b4fea7f93c036ce8edd4bbc98786f1cb9fb7d62e22762eea5cac8b91",
+    "shio-foresee.v01.ora": "c4975f023290d92397f6e8ce19bc5f27389c0e5cf44d0fd1614ce60c53e1098d",
+    "shio-foresee.v01.png": "d7105b445fdd6da8a63ba08a632a057c981494451eea84b32b14e4822ed4d359",
+    "source/foresee-omen.generated.png": "88e9638ad2eaeccb755d5dc9766c8a700ce89477a607b9102f22c2eb5c599c7b",
+    "source/generation-prompts.txt": "0efc05997d49cc01297e99df8dac424c22c9e01f64afb91734ab25abe10e5b6e",
+    "source/provenance.json": "6f8308425e2025d80da84a9583278ae84bd15d63051fc25eb15d0b7474e33333",
+    "source/shio-foresee.generated.png": "e92945fe9749cacf3e8ecdb5f992fb195c1f4cc23bde0ed679d7826197e93478",
+    "test.cjs": "7a5d9c90f250e8d4a3f91f60a9a827707a913260582ba4ae04cd3140f423daca",
+    "timeline.v01.json": "5fa939816059e78b9e2eef1035192d04baaa4dcba7b346a07378ed822fdfa8fb",
+    "validate.py": "4232968f6f87acc1201749c63c253edbe5e6f1139b42e8930d33cd4781575af3"
+  }
+}

@@ -54,6 +54,8 @@ for i,im in enumerate(actor):
 sole=actor[0].crop((0,80,96,86))
 for im in actor: im.paste(sole,(0,80))
 actor,pal_actor=palette_map(actor,24)
+# Preserve the merged KP06 cape-fringe repair after the copied boot strip.
+for x,y in [(76,80),(77,80),(76,81),(76,82)]: actor[5].putpixel((x,y),(0,0,0,0))
 
 fx=[]
 for i,src in enumerate(source_cells('protect-ward.generated.png')):

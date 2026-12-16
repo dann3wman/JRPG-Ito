@@ -1,21 +1,15 @@
 # Bestiary refinement queue
 
-Updated 2026-12-07. Generation23, revision49. [Canonical tracker](refinement-queue.json).
+Updated 2026-12-15. Generation 31, revision 65. [Canonical tracker](refinement-queue.json).
 
-No entry changed: a fresh audit of the integrated default found no new justified refinement. **Actionable pending: 0. Blocked: 6.** Next: outstanding visual checks when feasible, otherwise a fresh source audit.
+The Congregation lore now names the hostile crowd and its stare at Natsu. Technical head-bone detail moved to a source comment. **Actionable pending: 0. Blocked: 6.** Delivered for review, not merged or accepted.
 
-[Review](reviews/2026-12-07-audit.md) · [Audit evidence](reviews/2026-12-07-audit.json) · [Checks](reviews/2026-12-07-checks.txt) · [Draft PR](https://github.com/dann3wman/JRPG-Ito/pull/91). Commit: `fa34f0b561e4f94067bcb361df981d4d5a9fc3b1`.
-
-## Source reconciliation
-
-Current default: `98dd195aeba2c73e7c2726251a20ee7966f413a1`. PR88 integrated PR29-87, including the generation22/revision47 tracker. No newer open bestiary head exists. PR89 (Goku Quake review) and PR90 (Fuyori Esuna) concern party animation. No unrelated unmerged implementation copied.
-
-The table below preserves historical task records. For PR29-87, code delivery is now integrated through [PR88](https://github.com/dann3wman/JRPG-Ito/pull/88); this does not replace outstanding visual or balance acceptance. No new claim about PR22 merge state is made.
+[Review](reviews/2026-12-15-congregation-lore.md) · [Inventory](reviews/2026-12-15-inventory.json) · [Checks](reviews/2026-12-15-checks.txt) · Draft PR: https://github.com/dann3wman/JRPG-Ito/pull/115. Implementation commit: `2fef15bc926740903e6874d1769e7f1ade722780`.
 
 | ID | Entry | Task | Status | Delivery |
 | --- | --- | --- | --- | --- |
-| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/22) |
-| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | merged_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/26) |
+| B001 | The Tongue (licker / tongue2) | Reveal Grab immediately after a three-character rescue | Visual review outstanding; historical state in tracker | [PR](https://github.com/dann3wman/JRPG-Ito/pull/22) |
+| B002 | The Tongue (licker / tongue2) | Show the phase-two Grab target count in its live telegraph | Visual review outstanding; historical state in tracker | [PR](https://github.com/dann3wman/JRPG-Ito/pull/26) |
 | B003 | Tide-Widow | Shorten the overlong chapter-five fight while preserving its Stress lesson | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/29) |
 | B004 | Lamp Hollow | Connect the existing Lamp Hollow rig to its battle entry | blocked | See tracker history |
 | B005 | The Grey Hound | Connect the existing Grey Hound rig to its battle entry | blocked | See tracker history |
@@ -39,11 +33,16 @@ The table below preserves historical task records. For PR29-87, code delivery is
 | B023 | The Abbot | Count the phase-entry turn toward sealed-coffin reopening | implemented_pending_balance_and_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/71) |
 | B024 | Last Beastcaller's Pelt | Keep Put On on cadence when the hound releases Goku | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/74) |
 | B025 | Archbishop Orlen | Describe the actual Lament target rule | implemented_pending_visual_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/80) |
+| B026 | Lamp Hollow | Replace visible rig terminology with the canonical hair-wick premise | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/97) |
+| B027 | The Grey Hound | Ground the viewer lore in Goku and the final call | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/100) |
+| B028 | Lake Hen | Restore the ranch spiral and silent Bell to viewer lore | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/103) |
+| B029 | The Hundred Listeners | Restore the sunken monastery and monks listening for the Ear | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/106) |
+| B030 | Last Beastcaller's Pelt | Restore the still-warm hide and temple setting | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/109) |
+| B031 | The Face Thief | Restore the Ostrel sleepers and personal threat to Kiri | delivered_for_review | [PR](https://github.com/dann3wman/JRPG-Ito/pull/111) |
+| B032 | The Congregation | Restore the fused crowd and its hostility to Natsu | delivered_for_review | https://github.com/dann3wman/JRPG-Ito/pull/115 |
 
-## Audit and workflow
+## Audit and next work
 
-Fresh counts: 45 enemy records, 37 encounters, 22 rigs, 88 clips and six battle mappings. All22 sheet hashes match December5. Expected integrated metadata changes are Well-Rested lore, Tide-Widow phase Stress and Orlen Lament targeting. tools/check.sh passes on the combined default, including all17 bestiary regressions, 5368 sampled poses and185 encounter smoke battles. Two existing drift warnings and16 attachment notices remain.
+PR111 30/63 supersedes PR109 29/61, PR106 28/59, PR103 27/57, PR100 26/55, PR97 25/53, PR94 24/51, PR91 23/49 and default 22/47. Preserve all 31 prior tasks exactly. Import queue metadata only, not unrelated unmerged implementation. Reconcile shared viewer entries, README, queue and dated lessons during integration. Historical labels are inherited, not new merge or acceptance claims.
 
-B004/B005/B006/B008 still need normal/slow playback and visual validation; local Chromium fails to launch because its executable is missing. B010 retains its finale design conflict; B011 retains missing encounter capabilities. All25 task records and blocker history are preserved.
-
-Each run reconciles default and bestiary heads and selects one justified independent task. An empty queue triggers a fresh audit. Do not reimplement delivered tasks, manufacture changes, merge, or count numerical tests as visual approval.
+Fresh counts: 45 enemies, 37 encounters, 22 rigs, 88 clips and six battle mappings. All 22 sheets decode. Repository checks pass with two existing drift warnings and 16 attachment notices. Chromium is missing; browser acceptance remains outstanding. Six prior blockers retain their full reasons in the tracker. Next: editorial/browser review when feasible, otherwise a fresh five-category audit. Do not reimplement delivered tasks or count draft work as accepted.

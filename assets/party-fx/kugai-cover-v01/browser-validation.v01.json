@@ -1,0 +1,43 @@
+{
+  "reviewed_at": "2026-12-13",
+  "environment": "published standalone HTML in cloud Chrome",
+  "normal_dark": {
+    "completed": true,
+    "terminal_ms": 3800,
+    "cue_count": 5,
+    "terminal_control_label": "Play"
+  },
+  "half_light": {
+    "completed": true,
+    "terminal_ms": 3800,
+    "cue_count": 5,
+    "terminal_control_label": "Play"
+  },
+  "controls": {
+    "pause_held_ms": 700,
+    "seek_test_ms": 1500,
+    "seek_cues_marked_not_dispatched": true,
+    "replay_reset_ms": 0,
+    "replay_cue_history_empty": true,
+    "replay_control_label": "Pause",
+    "backgrounds_checked": ["dark", "light"],
+    "speeds_checked": [1.0, 0.5]
+  },
+  "observed_fixes": [
+    "replaced rectangular contact wash with ward-edge starburst",
+    "removed requestAnimationFrame delta clamp that slowed throttled tabs",
+    "set terminal control label to Play",
+    "set replay control label to Pause"
+  ],
+  "motion_review": {
+    "anticipation_readable": true,
+    "intercept_arc_readable": true,
+    "contact_readable": true,
+    "target_response_readable": true,
+    "residue_and_recovery_readable": true,
+    "accidental_jitter_observed": false
+  },
+  "artistically_approved": false,
+  "engine_tested": false,
+  "scope": "standalone battle-scene study, not integrated into the battle engine"
+}

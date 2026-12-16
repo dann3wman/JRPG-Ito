@@ -1,0 +1,50 @@
+{
+  "shell.before.normal.gif": {
+    "exposures": 12,
+    "duration_ms": 4200,
+    "decoded_rgb_exact": true,
+    "sha256": "cbfbacf4adf135bfa7b88c95e4edef196b45946571831ef454ed8035224c68ac"
+  },
+  "shell.before.slow.gif": {
+    "exposures": 12,
+    "duration_ms": 8400,
+    "decoded_rgb_exact": true,
+    "sha256": "eef59c2269eb4c6977208f27880ff1b6a740beb54671f316e0ffa57f8593f511"
+  },
+  "shell.after.normal.gif": {
+    "exposures": 12,
+    "duration_ms": 4200,
+    "decoded_rgb_exact": true,
+    "sha256": "9494a0a00c32c3791af5386a40f48c46f6cd543ea8e21b8b44483a71dcf15767"
+  },
+  "shell.after.slow.gif": {
+    "exposures": 12,
+    "duration_ms": 8400,
+    "decoded_rgb_exact": true,
+    "sha256": "912efcc70cae8fd9be69f94fec954a38389aaf191fcccd992aa9ac8f465c4133"
+  },
+  "changed_pixels": [
+    [
+      42,
+      160
+    ],
+    [
+      42,
+      257
+    ],
+    [
+      42,
+      354
+    ],
+    [
+      136,
+      165
+    ]
+  ],
+  "canonical_matches_reviewed_png": true,
+  "timing_changed": false,
+  "layout_changed": false,
+  "playback_repeat_is_review_only": true,
+  "motion_approved": false,
+  "engine_tested": false
+}
