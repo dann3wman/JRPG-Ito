@@ -1997,11 +1997,33 @@ function buildTabs() {
   $('bossTabs').innerHTML = '';
   for (const k in RIGS) { const b = document.createElement('button'); b.className = 'tab'; b.type = 'button'; b.textContent = RIGS[k].short; b.setAttribute('aria-pressed', k === st.boss); b.onclick = () => setBoss(k); $('bossTabs').append(b); if (k === st.boss) requestAnimationFrame(() => { try { b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); } catch (e) {} }); }
 }
-function buildClips() {
+// Motion Library moves this list into a horizontal strip after DOMContentLoaded.
+// Move only that strip, never the page or its embedding frame. Leave the last
+// action within reach when a one-shot animation returns to idle.
+function revealActiveClip() {
+  const strip = $('clips');
+  if (strip.scrollWidth <= strip.clientWidth) return;
+  const active = strip.querySelector('[data-replay]');
+  if (!active) return;
+  const bounds = strip.getBoundingClientRect(), button = active.getBoundingClientRect();
+  const left = bounds.left + strip.clientLeft, right = left + strip.clientWidth;
+  if (button.left < left || button.right > right) {
+    strip.scrollLeft += (button.left + button.right - left - right) / 2;
+  }
+}
+// The embedding app can move the list and resize it after the first paint.
+const clipLayout = new ResizeObserver(revealActiveClip);
+function buildClips(replay = st.anim) {
+  clipLayout.disconnect();
   const rig = RIGS[st.boss]; $('clips').innerHTML = '';
   for (const k in rig.anims) { const a = rig.anims[k], b = document.createElement('button'); b.type = 'button'; b.className = 'clip'; b.setAttribute('aria-pressed', k === st.anim);
     b.innerHTML = `<span class="nm">${a.label}</span><span class="du">${a.dur.toFixed(1)} s</span><span class="fxs">${a.fx ? 'FX · ' + a.fx.map(label).join(', ') : 'Loop · bones only'}</span>`;
+    if (k === replay) b.dataset.replay = '';
     b.onclick = () => playClip(k); $('clips').append(b); }
+  if (replay !== 'idle') {
+    clipLayout.observe($('clips'));
+    for (const button of $('clips').children) clipLayout.observe(button);
+  }
 }
 function playClip(name) {
   const rig = RIGS[st.boss], clock = st.clock;
@@ -2231,7 +2253,12 @@ function advanceViewer(dt) {
     st.t += dt * st.speed; st.clock += dt * st.speed;
     if (st.t >= A.dur) {
       if (st.once && A.timing?.holdEnd) { st.t = A.dur; st.playing = false; syncPlay(); }
-      else if (st.once) { st.anim = 'idle'; st.once = false; st.blend = null; st.t = loopTime(st.clock, RIGS[st.boss].anims.idle.dur); buildClips(); syncEditor(); }
+      else if (st.once) {
+        const completed = st.anim;
+        st.anim = 'idle'; st.once = false; st.blend = null;
+        st.t = loopTime(st.clock, RIGS[st.boss].anims.idle.dur);
+        buildClips(completed); syncEditor();
+      }
       else st.t %= A.dur;
     }
   }
