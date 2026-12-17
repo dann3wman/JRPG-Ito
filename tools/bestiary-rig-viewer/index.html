@@ -1301,7 +1301,7 @@ amigara: {
       RIGS.amigara.anims.idle.fn(t, P, F);
       const rev = ramp(t, 0.2, 2.8), a = 1 - ramp(t, 3.2, 3.9);
       P.hole4.sy *= 1 + 0.06 * ramp(t, 2.4, 2.9) * a; P.depth4.a = ramp(t, 2.4, 2.9) * a;
-      F.push({ img: 'footprints', at: [470, 330], s: 1.0, sy: 0.6, a, z: 3, reveal: rev, revealDir: -1 });
+      F.push({ img: 'footprints', at: [470, 318], s: 1.0, sy: 0.8, a, z: 3, reveal: rev, revealDir: -1 });
     } },
     scree: { label: 'Falling scree', fx: ['scree1', 'scree2', 'chunk1', 'chunk4', 'dust1'], dur: 3, fn(t, P, F) {
       RIGS.amigara.anims.idle.fn(t, P, F);
