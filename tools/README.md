@@ -8,7 +8,7 @@ Open the [developer tool launcher](index.html) to choose a tool, launch the batt
 
 | Tool | What it does |
 | --- | --- |
-| [`bestiary-rig-viewer/`](bestiary-rig-viewer/) | Previews the 22 bestiary creatures as bone rigs on their sprite sheets, with arena backdrops, animation clips, and a skeleton overlay. |
+| [`bestiary-rig-viewer/`](bestiary-rig-viewer/) | Previews the 22 bestiary creatures as bone rigs on their sprite sheets, with arena backdrops, animation clips, a skeleton overlay, and each creature's numbered, dated version history. |
 | [`party-sprite-viewer/`](party-sprite-viewer/) | Plays and edits the party's sprite animations: a frame-by-frame timeline, frame library, timing, onion skin, guides, undo, and per-skill choreographies (Kiri's Spiral Cut, Natsu's Cure): movement, afterimages, effect layers that can stay on stage, damage and heal cues and a stage dim, played against a training dummy or an ally. It also shows the derived Stone, Vanish, Mini and hit-flash looks and the 12 state portraits. Export the edits and apply them with `party_art.py anims`. Open with `?who=<id>`. |
 | [`ctb-planner/`](ctb-planner/) | Plans a fight's tempo: combatants with Speeds and cycles of Delays, pushes and pulls, Danger and Lost Turns, predicted with the battle's own turn-order rules. The URL holds the plan, so it can be linked from a boss spec. |
 
@@ -24,7 +24,7 @@ Node 18 or later. They load `index.html` headlessly through [`lib/load-game.js`]
 | [`data-check/check.js`](data-check/check.js) | **Integrity** (errors): every reference between ROSTER, SKILLS, FOES, SCRIPTS, ENCOUNTERS, the rigs and the CTB planner resolves; rule labels are unique; every phase has a fallback rule; every relative link in the repo's Markdown resolves. **Drift** (warnings): pinned numbers in the design doc against the code (Stress values, thresholds, skill Delays, roles, Limit Break names). |
 | [`battle-sim/sim.js`](battle-sim/sim.js) | Plays the real battle loop hundreds of times per encounter under a policy (`advisor` = the in-game Helper, `no-role`, `attack`, `random`) and reports win rate, length, KOs, Stress Checks, flees and Lost Turns. `--baseline` shows each encounter's change from [`battle-sim/baseline.json`](battle-sim/baseline.json). |
 | [`data-export/export.js`](data-export/export.js) | Generates [`docs/reference/game-data.md`](../docs/reference/game-data.md) from the code and the baseline. `--check` fails if it is stale. |
-| [`animation-check/check.js`](animation-check/check.js) | Samples all rigs for loop/action continuity, valid pivots/transforms, timing and viewer/battle parity. Included in `check.sh`. |
+| [`animation-check/check.js`](animation-check/check.js) | Samples all rigs for loop/action continuity, valid pivots/transforms, timing and viewer/battle parity, and checks each creature's version history is numbered and dated in order. Included in `check.sh`. |
 | [`animation-check/browser.js`](animation-check/browser.js) | Chromium playback, reduced-motion, load-failure and throttled rendering checks. Requires Playwright; writes ignored review artifacts under `output/playwright/`. |
 | [`animation-check/party-editor-browser.js`](animation-check/party-editor-browser.js) | Chromium check of the party animation editor: frame stepping, Spiral Cut's beats, layers and cues, step and cue edits, undo, export and delete rules. Requires Playwright. |
 

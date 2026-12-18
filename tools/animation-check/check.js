@@ -64,6 +64,20 @@ assert.equal(delta(null, 4000, false), 0, 'resume must reset the clock');
 const rig = rigs.widow, clock = 2.4, source = { P: sample(rig, 'undertow', 1, clock).P, idle: sample(rig, 'idle', clock).P };
 const blended = viewer.get('blendPose')(rig, sample(rig, 'lullaby', 0, clock), source, 0, clock);
 for (const bone of rig.bones) for (const f of fields) assert.ok(Math.abs(blended.P[bone.id][f] - source.P[bone.id][f]) < 1e-7, 'interrupted action must retain its outgoing pose');
+// Every creature keeps a numbered, dated version history, oldest first.
+const history = viewer.get('HISTORY');
+for (const key of Object.keys(rigs)) {
+  const entries = history[key] || [];
+  check(entries.length > 0, `${key}: no version history`);
+  entries.forEach((e, i) => {
+    check(e.v === i + 1, `${key}: version ${i + 1} is numbered ${e.v}`);
+    check(/^\d{4}-\d{2}-\d{2}$/.test(e.date) && !Number.isNaN(Date.parse(e.date)), `${key} v${e.v}: date must be YYYY-MM-DD`);
+    check(i === 0 || e.date >= entries[i - 1].date, `${key} v${e.v}: dated before v${i}`);
+    check(typeof e.note === 'string' && e.note.trim().length > 0, `${key} v${e.v}: empty note`);
+  });
+}
+for (const key of Object.keys(history)) check(!!rigs[key], `${key}: version history for a creature with no rig`);
+
 console.log(`${Object.keys(rigs).length} rigs, ${clips} clips, ${samples} sampled poses; ${Object.keys(battleRigs).length} battle rigs compared.`);
 for (const message of [...new Set(warnings)]) console.warn('ART REVIEW: ' + message);
 for (const message of [...new Set(failures)]) console.error('FAIL: ' + message);

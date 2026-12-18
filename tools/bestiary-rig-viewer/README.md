@@ -12,6 +12,12 @@ The `<creature>.webp` sprite sheets and `bg_*.webp` arena backdrops in this fold
 
 The rig definitions (`RIGS`) live in this file and, for the creatures that fight in the prototype, again in the game's `index.html`. `tools/check.sh` compares the two for animation parity; when you change a battle creature's rest pose here, change it in the game too.
 
+## Version history
+
+Each creature has a numbered, dated version history in the `HISTORY` table near the top of the script, shown in the viewer's **Version history** card with the current version beside its title. Version 1 is the creature as first committed on 25 October 2026; later entries were rebuilt from the repo's commits and the rig log below.
+
+When you change a creature's bones, clips or lore, add an entry to its list with the next version number, the date (`YYYY-MM-DD`) and one line on what changed. `tools/check.sh` fails if a creature has no history, a version number is skipped or a date runs backwards.
+
 ## Rig log
 
 The `RIG LOG` comment just before `</body>` records past rig fixes and the current `RIG AUDIT`: one line per creature saying whether its art and rig match the assembled reference and whether it is rig-ready. Add a line there for each rig change.
