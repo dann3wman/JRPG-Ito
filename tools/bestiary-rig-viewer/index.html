@@ -682,7 +682,7 @@ congregation: {
       RIGS.congregation.anims.idle.fn(t, P, F);
       const e = env(t, 0.2, 0.7, 3.2, 3.9);
       ['headB1', 'headB2', 'head1', 'head2', 'head3', 'head4', 'head5'].forEach((id, i) => { P[id].y += osc(t, 0.25, 2, i * 2) * e; });
-      loopFx(F, t, 2, 2, (u) => F.push({ img: 'murmur', at: [200 + 40 * u, 200 - 70 * u], s: 0.55 + 0.15 * u, a: e * Math.sin(Math.PI * u) * 0.9, z: 5 }));
+      loopFx(F, t, 2, 2, (u) => F.push({ img: 'murmur', at: [200 + 34 * u, 188 - 58 * u], s: 0.48 + 0.12 * u, a: e * Math.sin(Math.PI * u) * 0.62, z: 5 }));
     } },
     confuse: { label: 'Confuse', fx: ['confuse'], dur: 4, fn(t, P, F) {
       RIGS.congregation.anims.idle.fn(t, P, F);
@@ -741,7 +741,7 @@ facethief: {
       };
       peel('eyes', 0.2, 40, -90, 30); peel('nose', 0.45, 110, -10, -80); peel('mouth', 0.7, 60, 90, 25);
       P.head.r += settle(t, 2.35, 6, 0.2, 5);
-      F.push({ img: 'return', b: 'head', at: [100, 110], s: 0.8, r: t * 120, a: env(t, 1.7, 1.95, 2.3, 2.7), z: 6, blend: 'lighter' });
+      F.push({ img: 'return', b: 'head', at: [100, 110], s: 0.8, r: t * 120, a: env(t, 1.7, 1.95, 2.3, 2.7) * 0.62, z: 6, blend: 'lighter' });
     } },
   },
 },
