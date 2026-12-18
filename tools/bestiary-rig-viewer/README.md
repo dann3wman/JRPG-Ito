@@ -14,9 +14,18 @@ The rig definitions (`RIGS`) live in this file and, for the creatures that fight
 
 ## Version history
 
-Each creature has a numbered, dated version history in the `HISTORY` table near the top of the script, shown in the viewer's **Version history** card with the current version beside its title. Version 1 is the creature as first committed on 25 October 2026; later entries were rebuilt from the repo's commits and the rig log below.
+Each creature has a numbered, dated version history in the `HISTORY` table near the top of the script, shown in the viewer's **Version history** card with the current version beside its title. Version 1 is each creature as first committed on 25 October 2026; later entries were rebuilt from the repo's commits and the rig log below.
 
-When you change a creature's bones, clips or lore, add an entry to its list with the next version number, the date (`YYYY-MM-DD`) and one line on what changed. `tools/check.sh` fails if a creature has no history, a version number is skipped or a date runs backwards.
+Press a version number in the card to put that version on the stage, with its bones and clips as they were then. A banner shows which version is on the stage, with a button to go back to the current one. Editing is off while an older version is shown. Open `index.html?boss=whisperer&v=3` to link straight to one.
+
+The rig for each version is kept in [`history/`](history/), one file per creature, loaded only when you ask for an older version. The Whisperer's v4 was never kept on its own, so it is listed but can't be shown.
+
+When you change a creature's bones, clips or lore:
+
+1. Add an entry to its `HISTORY` list with the next version number, the date (`YYYY-MM-DD`) and one line on what changed.
+2. Run `node tools/rig-data/history.js <creature>` to keep a copy of the rig at that version.
+
+`tools/check.sh` fails if a creature has no history, a version number is skipped, a date runs backwards, a kept version no longer builds and plays, or the rig has changed since its latest version was kept.
 
 ## Rig log
 

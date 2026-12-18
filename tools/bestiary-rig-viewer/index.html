@@ -61,9 +61,15 @@ aside { display: grid; gap: 14px; min-width: 0; }
 .history { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-height: 260px; overflow: auto; }
 .history li { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 13px; color: var(--dim); }
 .history .vn { font-family: var(--f-ui); font-size: 10px; color: var(--bone); border: 1px solid var(--rule); border-radius: 2px; padding: 1px 5px; align-self: start; font-variant-numeric: tabular-nums; }
-.history li:first-child .vn { border-color: var(--accent); color: var(--accent); }
 .history .dt { font-family: var(--f-ui); font-size: 10px; color: var(--faint); font-variant-numeric: tabular-nums; }
 .history .nt { grid-column: 2; }
+.history button.vn { background: transparent; cursor: pointer; }
+.history button.vn:hover:not(:disabled) { border-color: var(--accent); }
+.history button.vn[aria-pressed="true"] { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+.history button.vn:disabled { cursor: default; opacity: .5; }
+.history li:first-child .vn { border-color: var(--accent); }
+.version-banner { margin: 8px 0 0; padding: 8px 12px; border: 1px solid var(--accent); border-radius: 2px; font-family: var(--f-ui); font-size: 12px; color: var(--bone); }
+.version-banner button { margin-left: 8px; background: var(--slab); border: 1px solid var(--faint); padding: 3px 8px; }
 .lore { margin: 0; color: var(--dim); font-size: 14px; font-style: italic; max-width: 60ch; }
 .clips { display: grid; gap: 6px; }
 .clip { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; text-align: left; background: var(--slab); border: 1px solid var(--rule); border-radius: 2px; padding: 8px 10px; }
@@ -154,6 +160,7 @@ aside { display: grid; gap: 14px; min-width: 0; }
         </div>
       </div>
       <div class="markers" id="markers" aria-label="Clip markers"></div>
+      <p class="version-banner" id="versionBanner" role="status" hidden><span></span> <button type="button" id="versionBack">Back to current</button></p>
       <details class="card editor" id="editor">
         <summary>Rig authoring</summary>
         <p>Edits stay in this tab. Export a patch to keep them. Setup uses the rest pose; animation previews the clip.</p>
@@ -243,7 +250,9 @@ window.addEventListener('error', event => {
 const ATLAS = {"ainsel":{"assembled":[0,0,274,280],"unwind":[276,0,349,243],"tendril2":[627,0,242,240],"ribbon1":[0,282,180,236],"tendril1":[182,282,238,231],"torso":[422,282,213,228],"upperArmL":[637,282,160,228],"ribbon2":[799,282,167,228],"ribbon3":[0,520,138,227],"upperArmR":[140,520,135,201],"offbeat":[277,520,219,191],"tendril3":[498,520,209,189],"forearmR":[709,520,122,188],"forearmL":[833,520,135,165],"ribbon4":[0,749,145,159],"hair":[147,749,184,135],"head":[333,749,152,133],"handR":[487,749,112,110],"handL":[601,749,114,108]},"amigara":{"rock":[0,0,735,371],"assembled":[0,373,773,370],"hole3":[775,373,71,249],"hole1":[848,373,78,238],"hole5":[928,373,68,215],"hole4":[0,745,66,210],"depth3":[68,745,65,207],"depth1":[135,745,64,199],"depth5":[201,745,58,193],"hole2":[261,745,63,190],"scree1":[326,745,141,179],"depth4":[469,745,61,176],"pull":[532,745,264,172],"calling":[798,745,204,168],"depth2":[0,957,56,165],"scree2":[58,957,234,159],"chunk2":[294,957,93,115],"footprints":[389,957,200,113],"chunk1":[591,957,101,105],"dust2":[694,957,94,105],"dust1":[790,957,103,103],"dust3":[895,957,84,101],"chunk3":[0,1124,87,97],"chunk5":[89,1124,85,97],"chunk4":[176,1124,108,89],"chunk6":[286,1124,108,70],"chunk7":[396,1124,68,57],"chunk8":[466,1124,52,37]},"organ":{"assembled":[0,0,351,315],"pipesC":[353,0,197,297],"pipesL":[552,0,202,280],"pipesR":[756,0,186,274],"case":[0,317,285,273],"chord":[287,317,220,194],"drone":[509,317,204,193],"finger3":[715,317,115,182],"finger2":[832,317,113,175],"finger1":[0,592,138,139],"keyboard":[140,592,257,128],"eyelid":[399,592,171,124],"eye":[572,592,171,123],"finger4":[745,592,185,110]},"orlen":{"assembled":[0,0,333,340],"stole":[335,0,96,240],"skirt":[433,0,177,239],"crozier":[612,0,72,225],"torso":[686,0,165,223],"head":[853,0,111,218],"benediction":[0,342,173,200],"crozierFx":[175,342,200,197],"anc1":[377,342,103,191],"anc3":[482,342,108,190],"anc4":[592,342,108,190],"anc5":[702,342,111,190],"anc2":[815,342,112,186],"sermon":[0,544,177,183],"upperArmL":[179,544,85,158],"upperArmR":[266,544,101,154],"handR":[369,544,71,151],"forearmR":[442,544,66,142],"fist":[510,544,100,126],"forearmL":[612,544,110,118],"jaw":[724,544,55,82],"handL":[781,544,109,80]},"widow":{"assembled":[0,0,483,202],"bodyBack":[485,0,355,201],"bodyGlass":[0,204,355,201],"head":[357,204,254,194],"lock2":[613,204,217,191],"lock1":[0,407,210,182],"lock4":[212,407,171,182],"lock3":[385,407,204,177],"stream1":[591,407,111,171],"stream2":[704,407,95,171],"tail":[801,407,193,170],"finL":[0,591,184,163],"fig4":[186,591,71,155],"lullaby":[259,591,265,152],"finR":[526,591,171,149],"undertow":[699,591,274,142],"fig5":[0,756,76,142],"release":[78,756,204,139],"fig3":[284,756,156,109],"fig6":[442,756,54,98],"fig2":[498,756,79,86],"fig1":[579,756,103,69]},"tongue":{"assembled":[0,0,335,486],"seg1":[337,0,151,371],"seg2":[490,0,145,335],"grab":[637,0,306,298],"seg3":[0,488,125,293],"release":[127,488,408,286],"lick":[537,488,468,274],"seg4":[0,783,122,259],"lip":[124,783,352,242],"seg5":[478,783,118,227],"tip":[598,783,225,179],"inside":[0,1044,253,177],"mouthOpen3":[255,1044,90,124],"mouthOpen5":[347,1044,91,122],"mouthOpen6":[440,1044,86,122],"mouthOpen4":[528,1044,96,120],"mouthOpen7":[626,1044,93,120],"mouthOpen2":[721,1044,95,119],"mouthOpen8":[818,1044,86,117],"mouthOpen1":[906,1044,90,115],"mouthShut1":[0,1223,97,68],"mouthShut2":[99,1223,96,68],"mouthShut7":[197,1223,94,68],"mouthShut4":[293,1223,104,67],"mouthShut5":[399,1223,92,67],"mouthShut3":[493,1223,94,66],"mouthShut6":[589,1223,90,66],"mouthShut8":[681,1223,96,66]},"congregation":{"assembled":[0,0,397,404],"banner":[399,0,413,267],"poleL":[814,0,92,242],"poleR":[908,0,84,238],"crowd":[0,406,422,230],"confuse":[424,406,361,216],"stare":[0,638,426,208],"arm1":[428,638,279,204],"armU2":[709,638,151,195],"armF3":[862,638,141,193],"armF2":[0,848,171,188],"armU4":[173,848,123,187],"armF4":[298,848,207,186],"armU3":[507,848,177,178],"murmur":[0,1038,429,170],"head1":[431,1038,152,162],"headOpen1":[585,1038,151,161],"headB2":[738,1038,151,161],"headOpen5":[891,1038,128,153],"headOpen2":[0,1210,112,147],"head5":[114,1210,124,145],"headOpen4":[240,1210,109,145],"head2":[351,1210,112,143],"headOpen3":[465,1210,114,143],"headB1":[581,1210,114,143],"head4":[697,1210,109,142],"head3":[808,1210,115,141]},"facethief":{"assembled":[0,0,270,389],"hair":[272,0,197,251],"hairFront":[471,0,197,251],"skirt":[670,0,213,219],"legs":[0,391,175,209],"head":[177,391,144,202],"torso":[323,391,160,195],"forearmL":[485,391,111,194],"return":[598,391,182,182],"upperArmL":[782,391,106,169],"upperArmR":[890,391,105,158],"handR":[0,602,106,134],"forearmR":[108,602,103,131],"handL":[213,602,147,116],"stare":[362,602,184,107],"steal":[548,602,226,97],"nose":[776,602,64,89],"mouth":[842,602,160,77],"eyes":[0,738,187,65]},"ostrel":{"assembled":[0,0,468,407],"spiral":[470,0,428,262],"lullaby":[0,409,374,246],"hum":[376,409,446,241],"house2":[824,409,191,234],"wake":[0,657,443,234],"surface":[445,657,410,210],"smoke2":[857,657,91,186],"house3":[0,893,184,180],"smoke4":[186,893,69,170],"smoke1":[257,893,77,169],"smoke3":[336,893,62,165],"house1":[400,893,185,164]},"pipes":{"assembled":[0,0,856,284],"burst":[0,286,313,217],"pipesFront":[315,286,599,208],"pipesFrontL":[0,505,599,208],"pipesFrontR":[0,715,599,208],"groan":[601,715,294,198],"grab":[0,925,256,194],"plug":[258,925,318,161],"pipesBack":[0,1121,580,136],"faceClosed":[582,1121,129,136],"drips":[0,1259,445,136],"pipesBackL":[0,1397,580,136],"pipesBackR":[0,1535,580,136],"faceOpen":[582,1535,133,135],"upperArm":[717,1535,274,113],"hand":[0,1673,234,110],"grate1":[236,1673,183,106],"grate3":[421,1673,184,106],"grate4":[607,1673,182,106],"grate2":[791,1673,182,105],"forearm":[0,1785,264,98],"hole1":[266,1785,179,75],"hole2":[447,1785,179,75],"hole3":[628,1785,178,75],"hole4":[808,1785,180,75],"floor":[0,1885,953,65]},"neighbour":{"assembled":[0,0,488,418],"wall":[490,0,355,414],"shuttered":[0,420,370,364],"shutterL":[372,420,118,290],"shutterR":[492,420,118,290],"frame":[612,420,239,244],"call":[0,786,437,214],"pull":[439,786,418,179],"hand":[0,1002,236,175],"neck1":[238,1002,262,168],"neck2":[502,1002,280,168],"head":[0,1179,282,164],"upperArm":[284,1179,271,154],"neck3":[557,1179,315,149],"jaw":[0,1345,190,131],"forearm":[192,1345,258,115]},"puppeteers":{"puppetA":[0,0,256,324],"puppetB":[258,0,278,249],"master":[538,0,54,216],"strings":[594,0,159,214],"barA":[755,0,183,198],"string":[0,326,159,184],"jerk":[161,326,166,184],"cut":[329,326,149,184],"armA":[480,326,148,168],"armB":[630,326,155,166],"hoodB":[787,326,143,156],"barB":[0,512,191,155],"bodyA":[193,512,173,152],"hoodA":[368,512,130,149],"bodyB":[500,512,192,146]},"fourheard":{"fire_assembled":[0,0,410,467],"wind_assembled":[412,0,472,463],"water_assembled":[0,469,408,416],"earth_assembled":[410,469,452,388],"fire_armR":[0,887,188,364],"wind_slash":[190,887,590,318],"fire_torso":[782,887,241,316],"wind_star":[0,1253,325,294],"water_armR":[327,1253,209,282],"fire_star":[538,1253,295,282],"wind_armR":[0,1549,227,278],"fire_slash":[229,1549,436,274],"water_torso":[667,1549,223,261],"fire_cape":[0,1829,295,261],"wind_cape":[297,1829,220,238],"earth_star":[519,1829,244,237],"water_cape":[0,2092,323,225],"earth_slash":[325,2092,431,222],"wind_torso":[758,2092,210,198],"water_star":[0,2319,204,188],"earth_torso":[206,2319,152,188],"water_head":[360,2319,216,185],"water_slash":[578,2319,353,179],"fire_head":[0,2509,186,177],"wind_head":[188,2509,153,171],"earth_cape":[343,2509,293,168],"earth_armR":[638,2509,262,157],"water_upperArmR":[902,2509,94,153],"water_upperArmL":[0,2688,116,151],"water_thighL":[118,2688,103,143],"water_shinR":[223,2688,108,141],"earth_head":[333,2688,167,141],"earth_shinL":[502,2688,129,136],"earth_upperArmR":[633,2688,110,131],"water_shinL":[745,2688,103,130],"earth_shinR":[850,2688,98,129],"fire_shinL":[0,2841,97,129],"wind_shinR":[99,2841,106,128],"water_thighR":[207,2841,107,128],"wind_forearmL":[316,2841,130,124],"water_forearmL":[448,2841,180,123],"earth_upperArmL":[630,2841,96,123],"wind_shinL":[728,2841,107,123],"fire_upperArmL":[837,2841,71,115],"fire_upperArmR":[910,2841,69,110],"fire_shinR":[0,2972,96,109],"earth_thighR":[98,2972,105,108],"fire_thighL":[205,2972,91,108],"earth_forearmL":[298,2972,149,104],"wind_plinth":[449,2972,293,103],"wind_thighL":[744,2972,118,100],"fire_thighR":[864,2972,101,100],"earth_thighL":[0,3083,104,99],"fire_faceClosed":[106,3083,98,96],"fire_faceOpen":[206,3083,95,96],"wind_upperArmL":[303,3083,91,90],"earth_plinth":[396,3083,309,90],"wind_thighR":[707,3083,96,87],"fire_plinth":[0,3184,285,87],"wind_upperArmR":[287,3184,75,86],"fire_forearmL":[364,3184,154,80],"wind_faceClosed":[520,3184,79,79],"wind_faceOpen":[601,3184,80,78],"water_plinth":[683,3184,282,78],"water_faceClosed":[0,3273,64,69],"water_faceOpen":[66,3273,62,69],"earth_faceClosed":[130,3273,60,64],"earth_faceOpen":[192,3273,61,64]},"lastnote":{"assembled":[0,0,378,256],"shell":[380,0,249,232],"strike":[631,0,113,205],"silence":[746,0,183,179],"head":[0,258,153,158],"tail3":[155,258,109,145],"escape":[266,258,226,109],"split":[494,258,132,93],"mouth":[628,258,68,91],"tail2":[698,258,156,90],"tail1":[856,258,115,89]},"pelt":{"assembled":[0,0,113,194],"tail":[115,0,79,189],"hollow":[196,0,118,186],"torso":[316,0,111,184],"lower":[429,0,125,183],"armL":[556,0,98,182],"armR":[656,0,103,180],"heldOpen":[761,0,173,178],"lash":[0,196,186,167],"face":[188,196,148,164],"mane":[338,196,119,155],"pawL":[459,196,76,148],"pawR":[537,196,84,148],"hook1":[623,196,53,138],"hook2":[678,196,54,137],"muzzle":[734,196,117,131]},"wellrested":{"assembled":[0,0,331,456],"asleep":[333,0,295,306],"pack":[630,0,192,292],"cloak":[0,458,220,267],"scarf":[222,458,199,224],"armR":[423,458,96,201],"armL":[521,458,92,198],"head":[615,458,250,192],"dream":[867,458,65,140],"yawn":[0,727,240,137],"legL":[242,727,98,128],"legR":[342,727,101,124],"eyeOpenL":[445,727,38,41],"eyeOpenR":[485,727,22,40],"mouthOpen":[509,727,32,36],"eyeHalfL":[543,727,39,22],"eyeHalfR":[584,727,24,22],"eyeShutL":[610,727,41,20],"eyeShutR":[653,727,31,20],"mouthShut":[686,727,29,12]},"lamp":{"assembled":[0,0,182,616],"postLower":[184,0,84,306],"postUpper":[270,0,130,304],"housing":[402,0,141,279],"dark":[545,0,134,232],"wickLit":[681,0,118,219],"base":[801,0,159,218],"wickOut":[0,618,107,188],"relight":[109,618,285,175],"glare":[396,618,256,160],"bracket":[654,618,158,159],"glow":[814,618,157,153],"face":[0,808,90,118]},"lakehen":{"assembled":[0,0,544,433],"wingR":[546,0,297,260],"tail":[0,435,229,253],"wingL":[231,435,259,240],"swipe":[492,435,239,211],"body":[0,690,305,206],"splash":[307,690,305,187],"ripple":[0,898,417,177],"head":[419,898,172,175],"neck1":[593,898,179,165],"neck2":[774,898,135,149],"splashSmall":[0,1077,198,126],"neck3":[200,1077,139,118],"chick1peep":[341,1077,102,107],"chick2peep":[445,1077,101,106],"ringFront":[0,1205,492,106],"chick3peep":[494,1205,101,105],"lowerBeak":[597,1205,86,102],"chick1":[685,1205,104,100],"chick2":[791,1205,100,100],"chick3":[893,1205,101,99],"upperBeak":[0,1313,96,68],"ringBackR":[98,1313,306,48],"ringBackL":[406,1313,288,45]},"fortyyears":{"assembled":[0,0,465,343],"hull":[467,0,442,209],"offCourse":[0,345,309,203],"ram":[311,345,290,199],"course":[0,550,460,194],"deck":[462,550,355,168],"wheel":[819,550,148,164],"hTorso":[0,746,164,153],"legs":[166,746,174,153],"hHead":[342,746,167,132],"crewHead1":[511,746,159,128],"crewHead2":[672,746,162,127],"crewHead4":[836,746,119,121],"crewHead3":[0,901,155,119],"crewArm1":[157,901,240,119],"hForeR":[399,901,167,117],"crewArm2":[568,901,175,114],"hUpperR":[745,901,89,113],"hUpperL":[836,901,94,110],"crewArm3":[0,1022,213,106],"sail1":[215,1022,243,92],"sail2":[460,1022,236,90],"hForeL":[698,1022,150,88]},"listeners":{"assembled":[0,0,469,537],"armL":[471,0,176,369],"torso":[649,0,274,359],"touch":[0,539,266,280],"seal":[268,539,327,274],"chant":[597,539,319,249],"armR":[0,821,165,228],"skull":[167,821,168,207],"bellHand":[337,821,103,202],"coffin":[442,821,462,161],"legs":[0,1051,317,147],"jaw":[319,1051,133,107]},"greyhound":{"assembled":[0,0,551,303],"mane":[553,0,339,261],"enrage":[0,305,376,248],"maul":[378,305,265,236],"callback":[0,555,400,211],"torso":[402,555,409,185],"collar":[813,555,143,181],"tail":[0,768,325,180],"legA1":[327,768,179,164],"legC1":[508,768,151,151],"legD1":[661,768,141,149],"legA2":[804,768,95,144],"legB1":[0,950,159,143],"legB2":[161,950,145,137],"legC2":[308,950,134,136],"legD2":[444,950,151,127],"earL":[597,950,132,120],"earR":[731,950,105,112],"head":[838,950,130,102],"jaw":[0,1095,86,51]},"whisperer":{"assembled":[0,0,429,652],"skirt":[431,0,281,336],"exposed":[0,654,384,291],"apron":[386,654,210,257],"whisper":[0,947,427,254],"silence":[429,947,313,237],"torso":[744,947,198,224],"upperArmL":[0,1203,148,188],"head":[150,1203,176,184],"cupHand":[328,1203,81,151],"forearmL":[411,1203,113,145],"upperArmR":[526,1203,174,145],"bun":[702,1203,135,144],"forearmR":[839,1203,114,139],"handR":[0,1393,113,132]}};
 const FITS = {};
 // Version history: one entry per change to a creature's rig, clips or lore, oldest first.
-// Add an entry with the next version number and the date whenever you change a creature.
+// Add an entry with the next version number and the date whenever you change a creature, then run
+// node tools/rig-data/history.js <creature> to keep a copy of the rig at that version for the viewer.
+// snapshot: false marks a version whose rig was never kept, so it can be listed but not shown.
 const HISTORY = {
   ainsel: [
     { v: 1, date: '2026-10-25', note: "First rig in the repo, with its bones, clips and lore." },
@@ -343,7 +352,7 @@ const HISTORY = {
     { v: 1, date: '2026-10-25', note: "First rig in the repo, with its bones, clips and lore." },
     { v: 2, date: '2026-10-25', note: "Right arm and forearm re-fitted to the body." },
     { v: 3, date: '2026-12-16', note: "Whisper clip: the head and cupped hand trail the lean, and the bun swings and settles." },
-    { v: 4, date: '2026-12-18', note: "Right arm re-seated so the sleeve covers the shoulder and the forearm rises from the cuff." },
+    { v: 4, date: '2026-12-18', note: "Right arm re-seated so the sleeve covers the shoulder and the forearm rises from the cuff.", snapshot: false },
     { v: 5, date: '2026-12-18', note: "Right sleeve widened to cover the dark armhole of the bodice." },
   ],
 };
@@ -1484,9 +1493,6 @@ amigara: {
 // ===== math =====
 // The shorter second torso needs an on-sprite hip pivot; retain its fitted rest position.
 Object.assign(RIGS.puppeteers.bones.find(b => b.id === 'bodyB'), { pv: [90, 140], at: [140, 269] });
-// Fit the bent sleeve to the reference elbow instead of leaving two open cuffs apart.
-Object.assign(RIGS.whisperer.bones.find(b => b.id === 'upperArmR'), { fit: [224, 199, 16, 0.86, false] });
-Object.assign(RIGS.whisperer.bones.find(b => b.id === 'forearmR'), { fit: [282, 205, 0, 0.86, false], pv: [36, 108] });
 const T = (x, y) => [1, 0, 0, 1, x, y];
 const R = d => { const r = d * Math.PI / 180, c = Math.cos(r), s = Math.sin(r); return [c, s, -s, c, 0, 0]; };
 const S = (x, y) => [x, 0, 0, y, 0, 0];
@@ -1496,7 +1502,7 @@ const inv = m => { const d = m[0]*m[3] - m[1]*m[2]; return [m[3]/d, -m[1]/d, -m[
 
 // ===== state =====
 const IMG = {};
-const st = { arena: 'none', boss: 'ainsel', anim: 'idle', t: 0, clock: 0, blend: null, blendAt: 0, hitAt: -1, once: false, playing: true, speed: 1, manual: {}, sel: null, hover: null, drag: null, view: null };
+const st = { arena: 'none', boss: 'ainsel', version: null, anim: 'idle', t: 0, clock: 0, blend: null, blendAt: 0, hitAt: -1, once: false, playing: true, speed: 1, manual: {}, sel: null, hover: null, drag: null, view: null };
 try { const s = JSON.parse(localStorage.getItem('rigviewer') || '{}'); if (RIGS[s.boss]) st.boss = s.boss; } catch (e) {}
 if (matchMedia('(prefers-reduced-motion: reduce)').matches) st.playing = false;
 const qs = new URLSearchParams(location.search);
@@ -1526,8 +1532,16 @@ function applyFits(r) {
     }
   }
 }
-for (const k in RIGS) { const r = RIGS[k]; r.key = k; r.bones = validateRig(r, k); r.byId = {}; r.bones.forEach(b => r.byId[b.id] = b);
-  r.kids = {}; r.bones.forEach(b => { if (b.p) (r.kids[b.p] = r.kids[b.p] || []).push(b); }); applyFits(r); }
+function prepareRig(r, k) { r.key = k; r.bones = validateRig(r, k); r.byId = {}; r.bones.forEach(b => r.byId[b.id] = b);
+  r.kids = {}; r.bones.forEach(b => { if (b.p) (r.kids[b.p] = r.kids[b.p] || []).push(b); }); applyFits(r); return r; }
+for (const k in RIGS) prepareRig(RIGS[k], k);
+// The rigs as they stand now. An older version from the history replaces RIGS[k] only while it is on the stage.
+const CURRENT_RIGS = { ...RIGS };
+// Rebuild one creature as it was at a version, from tools/bestiary-rig-viewer/history/<creature>.js.
+function versionRig(k, v) {
+  const build = globalThis.RIG_VERSIONS && RIG_VERSIONS[k] && RIG_VERSIONS[k][v];
+  return build ? prepareRig(build({}), k) : null;
+}
 
 const blankPose = () => ({ x: 0, y: 0, r: 0, sx: 1, sy: 1, a: 1, warp: 1 });
 function makePose(rig, clip = 'setup') {
@@ -2078,6 +2092,7 @@ function restoreRig(rig, data) {
   delete rig._seam; delete rig._bounds; delete rig._fxBounds;
 }
 function commitEdit(before, message) {
+  if (st.version) return;
   const rig = RIGS[st.boss], history = editHistory[st.boss], after = snapshotRig(rig);
   restoreRig(rig, after);
   if (JSON.stringify(before) !== JSON.stringify(after)) { history.undo.push(before); if (history.undo.length > 100) history.undo.shift(); history.redo = []; }
@@ -2085,6 +2100,7 @@ function commitEdit(before, message) {
   buildTree(); buildClips(); syncEditor(); $('editStatus').textContent = message;
 }
 function editRig(change, message) {
+  if (st.version) return;
   const rig = RIGS[st.boss], before = snapshotRig(rig);
   try { change(rig); commitEdit(before, message); }
   catch (error) { restoreRig(rig, before); $('editStatus').textContent = error.message; }
@@ -2206,6 +2222,7 @@ function selectBone(id) {
 }
 function syncRots() { for (const el of document.querySelectorAll('[data-rot]')) { const v = st.manual[el.dataset.rot]; el.textContent = v ? (v > 0 ? '+' : '') + Math.round(v) + '°' : ''; } }
 function setBoss(k) {
+  if (st.version) { RIGS[st.boss] = CURRENT_RIGS[st.boss]; st.version = null; $('editor').hidden = false; }
   st.boss = k; st.anim = 'idle'; st.t = 0; st.clock = 0; st.blend = null; st.blendAt = 0; st.hitAt = -1; st.once = false; st.manual = {}; st.sel = null; st.view = null; st.playing = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   try { localStorage.setItem('rigviewer', JSON.stringify({ boss: k })); } catch (e) {}
   const rig = RIGS[k];
@@ -2219,15 +2236,49 @@ function setBoss(k) {
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const showDate = iso => { const [y, m, d] = iso.split('-').map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; };
 function buildHistory(k) {
-  const entries = HISTORY[k] || [], latest = entries[entries.length - 1];
+  const entries = HISTORY[k] || [], latest = entries[entries.length - 1], shown = st.version || (latest && latest.v);
   $('version').textContent = latest ? `v${latest.v} · ${showDate(latest.date)}` : '';
   const el = $('history'); el.replaceChildren();
   for (const e of [...entries].reverse()) {
     const li = document.createElement('li');
-    li.innerHTML = '<span class="vn"></span><span class="dt"></span><span class="nt"></span>';
-    li.querySelector('.vn').textContent = 'v' + e.v; li.querySelector('.dt').textContent = showDate(e.date); li.querySelector('.nt').textContent = e.note;
+    li.innerHTML = '<button type="button" class="vn"></button><span class="dt"></span><span class="nt"></span>';
+    const btn = li.querySelector('.vn'), kept = e.v === latest.v || e.snapshot !== false;
+    btn.textContent = 'v' + e.v; btn.setAttribute('aria-pressed', String(e.v === shown));
+    btn.disabled = !kept; btn.title = kept ? `Show v${e.v} on the stage` : 'This version was not kept, so it cannot be shown';
+    btn.onclick = () => showVersion(k, e.v);
+    li.querySelector('.dt').textContent = showDate(e.date); li.querySelector('.nt').textContent = e.note + (kept ? '' : ' (not kept)');
     el.append(li);
   }
+  const banner = $('versionBanner'), old = st.version && entries.find(e => e.v === st.version);
+  banner.hidden = !old;
+  if (old) banner.querySelector('span').textContent = `Showing v${old.v} from ${showDate(old.date)}. Clips play as they were then. Editing is off.`;
+}
+const versionLoads = {};
+function loadVersions(k) {
+  if (globalThis.RIG_VERSIONS && RIG_VERSIONS[k]) return Promise.resolve(true);
+  return versionLoads[k] ||= new Promise(res => {
+    const s = document.createElement('script');
+    s.src = 'history/' + k + '.js';
+    s.onload = () => res(!!(globalThis.RIG_VERSIONS && RIG_VERSIONS[k]));
+    s.onerror = () => { delete versionLoads[k]; s.remove(); res(false); };
+    document.head.append(s);
+  });
+}
+async function showVersion(k, v) {
+  const entries = HISTORY[k] || [], latest = entries.length ? entries[entries.length - 1].v : v;
+  let rig = CURRENT_RIGS[k];
+  if (v !== latest) {
+    rig = (await loadVersions(k)) && versionRig(k, v);
+    if (!rig) { $('editStatus').textContent = `Version ${v} of this creature could not be loaded.`; return; }
+  }
+  if (st.boss !== k) return;
+  RIGS[k] = rig; st.version = v === latest ? null : v;
+  st.anim = 'idle'; st.t = 0; st.blend = null; st.blendAt = 0; st.hitAt = -1; st.once = false; st.manual = {}; st.sel = null; st.view = null;
+  if (IMG[k]) { for (const b of rig.bones) if (b.img) partImage(partCache, k, b.img, IMG[k]); for (const a of Object.values(rig.anims)) for (const name of a.fx || []) partImage(partCache, k, name, IMG[k]); }
+  if (st.version) { $('editor').open = false; st.mode = 'animation'; }
+  $('editor').hidden = !!st.version;
+  $('lore').textContent = rig.lore; buildHistory(k); buildClips(); buildTree(); syncPlay(); syncEditor();
+  if (IMG[k]) buildParts();
 }
 const loads = {};
 function load(k) {
@@ -2299,6 +2350,7 @@ $('applyClip').onclick = () => editRig(rig => {
   if (!Array.isArray(clip.tracks) || !Array.isArray(clip.swaps)) throw new Error('Tracks and swaps must be JSON arrays.');
 }, 'Clip settings updated. Markers select exact review frames.');
 for (const [id, from, to] of [['undoEdit', 'undo', 'redo'], ['redoEdit', 'redo', 'undo']]) $(id).onclick = () => {
+  if (st.version) return;
   const rig = RIGS[st.boss], history = editHistory[st.boss]; if (!history[from].length) return;
   history[to].push(snapshotRig(rig)); restoreRig(rig, history[from].pop()); st.view = null; st.blend = null;
   buildTree(); buildClips(); syncEditor(); $('editStatus').textContent = from === 'undo' ? 'Edit undone.' : 'Edit restored.';
@@ -2329,7 +2381,7 @@ const stage = $('stage');
 const pos = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 const nearest = (x, y) => { let best = null, bd = 14; for (const j of joints) { const d = Math.hypot(j.x - x, j.y - y); if (d < bd) { bd = d; best = j; } } return best; };
 stage.addEventListener('pointerdown', e => {
-  if (st.mode === 'setup') {
+  if (st.mode === 'setup' && !st.version) {
     const [x, y] = pos(e), rig = RIGS[st.boss], tool = $('editTool').value, V = getView(rig), before = snapshotRig(rig);
     if (tool === 'target') {
       const c = (rig.constraints || []).find(c => { const p = ap(V, ...c.target); return Math.hypot(x - p[0], y - p[1]) < 16; });
@@ -2419,7 +2471,9 @@ window.render_game_to_text = () => JSON.stringify({
 
 // test hooks for still renders
 if (qs.get('anim')) { st.anim = qs.get('anim'); }
+$('versionBack').onclick = () => showVersion(st.boss, HISTORY[st.boss][HISTORY[st.boss].length - 1].v);
 setBoss(st.boss);
+if (qs.get('v')) showVersion(st.boss, +qs.get('v'));
 if (qs.get('anim')) { st.anim = qs.get('anim'); buildClips(); }
 if (qs.get('t')) { st.t = +qs.get('t'); st.clock = st.t; st.playing = false; syncPlay(); }
 if (qs.get('bones') === '0') $('tBones').checked = false;
