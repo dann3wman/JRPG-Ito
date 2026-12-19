@@ -810,7 +810,7 @@ function makePose(rig, clip = 'setup') {
   });
 }
 // Animation sampling is identical in the viewer and the embedded battle renderer.
-function validateRig(rig, key) {
+function validateRig(rig, key, legacy = false) {
   const fail = message => { throw new Error('Rig ' + key + ': ' + message); };
   const bones = rig.bones, ids = new Set(), table = ATLAS[key];
   if (!Array.isArray(bones) || !bones.length) fail('no bones');
@@ -821,7 +821,8 @@ function validateRig(rig, key) {
     ids.add(b.id);
     if (b.img && !Object.hasOwn(table, b.img)) fail(b.id + ': missing sprite ' + b.img);
     if ((b.img || b.box) && !pair(b.pv)) fail(b.id + ': invalid pivot');
-    if (b.img && pair(b.pv) && (b.pv[0] < 0 || b.pv[1] < 0 || b.pv[0] > table[b.img][2] || b.pv[1] > table[b.img][3])) fail(b.id + ': pivot outside sprite');
+    // Kept versions were drawn on the sprite sizes of their day; only current rigs must fit today's atlas.
+    if (!legacy && b.img && pair(b.pv) && (b.pv[0] < 0 || b.pv[1] < 0 || b.pv[0] > table[b.img][2] || b.pv[1] > table[b.img][3])) fail(b.id + ': pivot outside sprite');
     for (const f of ['at', 'pv', 'tip']) if (b[f] !== undefined && !pair(b[f])) fail(b.id + ': invalid ' + f);
     if (b.box && (!pair(b.box) || b.box.some(v => v <= 0))) fail(b.id + ': invalid box');
     if (b.fit && (!Array.isArray(b.fit) || b.fit.length !== 5 || !b.fit.slice(0, 4).every(Number.isFinite) || b.fit[3] <= 0 || typeof b.fit[4] !== 'boolean')) fail(b.id + ': invalid fit');

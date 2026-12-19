@@ -282,6 +282,7 @@ const HISTORY = {
   widow: [
     { v: 1, date: '2026-10-25', note: "First rig in the repo, with its bones, clips and lore." },
     { v: 2, date: '2026-10-25', note: "Undertow: anticipation, impact and recovery markers; the tail and hair locks trail the lunge." },
+    { v: 3, date: '2026-12-19', note: "Undertow markers retimed: earlier anticipation, longer recovery." },
   ],
   tongue: [
     { v: 1, date: '2026-10-25', note: "First rig in the repo, with its bones, clips and lore." },
@@ -294,11 +295,13 @@ const HISTORY = {
     { v: 2, date: '2026-12-15', note: "Lore restored around Natsu and the fused crowd." },
     { v: 3, date: '2026-12-18', note: "The seven heads moved down onto bodies in the crowd, grouped as in the reference." },
     { v: 4, date: '2026-12-18', note: "Second raised arm added as a sleeve and forearm reaching toward the banner." },
+    { v: 5, date: '2026-12-19', note: "Murmur FX smaller, dimmer and shorter-travelled so it reads behind the crowd." },
   ],
   facethief: [
     { v: 1, date: '2026-10-25', note: "First rig in the repo, with its bones, clips and lore." },
     { v: 2, date: '2026-12-14', note: "Lore refined around the Ostrel sleepers." },
     { v: 3, date: '2026-12-18', note: "Borrowed eyes, nose and mouth scaled down to sit inside the face." },
+    { v: 4, date: '2026-12-19', note: "Return FX softened so it does not wash out the face." },
   ],
   ostrel: [
     { v: 1, date: '2026-10-25', note: "First rig in the repo, with its bones, clips and lore." },
@@ -1542,7 +1545,7 @@ function applyFits(r) {
     }
   }
 }
-function prepareRig(r, k) { r.key = k; r.bones = validateRig(r, k); r.byId = {}; r.bones.forEach(b => r.byId[b.id] = b);
+function prepareRig(r, k, legacy = false) { r.key = k; r.bones = validateRig(r, k, legacy); r.byId = {}; r.bones.forEach(b => r.byId[b.id] = b);
   r.kids = {}; r.bones.forEach(b => { if (b.p) (r.kids[b.p] = r.kids[b.p] || []).push(b); }); applyFits(r); return r; }
 for (const k in RIGS) prepareRig(RIGS[k], k);
 // The rigs as they stand now. An older version from the history replaces RIGS[k] only while it is on the stage.
@@ -1550,7 +1553,7 @@ const CURRENT_RIGS = { ...RIGS };
 // Rebuild one creature as it was at a version, from tools/bestiary-rig-viewer/history/<creature>.js.
 function versionRig(k, v) {
   const build = globalThis.RIG_VERSIONS && RIG_VERSIONS[k] && RIG_VERSIONS[k][v];
-  return build ? prepareRig(build({}), k) : null;
+  return build ? prepareRig(build({}), k, true) : null;
 }
 
 const blankPose = () => ({ x: 0, y: 0, r: 0, sx: 1, sy: 1, a: 1, warp: 1 });
@@ -1564,7 +1567,7 @@ function makePose(rig, clip = 'setup') {
 }
 
 // Animation sampling is identical in the viewer and the embedded battle renderer.
-function validateRig(rig, key) {
+function validateRig(rig, key, legacy = false) {
   const fail = message => { throw new Error('Rig ' + key + ': ' + message); };
   const bones = rig.bones, ids = new Set(), table = ATLAS[key];
   if (!Array.isArray(bones) || !bones.length) fail('no bones');
@@ -1575,7 +1578,8 @@ function validateRig(rig, key) {
     ids.add(b.id);
     if (b.img && !Object.hasOwn(table, b.img)) fail(b.id + ': missing sprite ' + b.img);
     if ((b.img || b.box) && !pair(b.pv)) fail(b.id + ': invalid pivot');
-    if (b.img && pair(b.pv) && (b.pv[0] < 0 || b.pv[1] < 0 || b.pv[0] > table[b.img][2] || b.pv[1] > table[b.img][3])) fail(b.id + ': pivot outside sprite');
+    // Kept versions were drawn on the sprite sizes of their day; only current rigs must fit today's atlas.
+    if (!legacy && b.img && pair(b.pv) && (b.pv[0] < 0 || b.pv[1] < 0 || b.pv[0] > table[b.img][2] || b.pv[1] > table[b.img][3])) fail(b.id + ': pivot outside sprite');
     for (const f of ['at', 'pv', 'tip']) if (b[f] !== undefined && !pair(b[f])) fail(b.id + ': invalid ' + f);
     if (b.box && (!pair(b.box) || b.box.some(v => v <= 0))) fail(b.id + ': invalid box');
     if (b.fit && (!Array.isArray(b.fit) || b.fit.length !== 5 || !b.fit.slice(0, 4).every(Number.isFinite) || b.fit[3] <= 0 || typeof b.fit[4] !== 'boolean')) fail(b.id + ': invalid fit');

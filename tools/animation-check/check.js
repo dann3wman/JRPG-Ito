@@ -85,7 +85,7 @@ for (const bone of rig.bones) for (const f of fields) assert.ok(Math.abs(blended
 const history = viewer.get('HISTORY');
 for (const key of Object.keys(rigs)) {
   const entries = history[key] || [];
-  check(entries.length > 0, `${key}: no version history`);
+  check(entries.length > 0 || rigs[key].mesh, `${key}: no version history`);
   entries.forEach((e, i) => {
     check(e.v === i + 1, `${key}: version ${i + 1} is numbered ${e.v}`);
     check(/^\d{4}-\d{2}-\d{2}$/.test(e.date) && !Number.isNaN(Date.parse(e.date)), `${key} v${e.v}: date must be YYYY-MM-DD`);
@@ -101,7 +101,7 @@ const viewerSrc = fs.readFileSync(VIEWER, 'utf8');
 let versionsBuilt = 0;
 for (const key of Object.keys(rigs)) {
   const entries = history[key] || [], latest = entries[entries.length - 1];
-  if (!latest) continue;
+  if (!latest || rigs[key].mesh) continue; // weighted-skin rigs are built by hellstar.js, not a viewer block
   const kept = versions.readEntries(key);
   check(latest.snapshot !== false, `${key} v${latest.v}: the latest version must be kept`);
   check(kept[latest.v] === versions.entrySource(key, versions.creatureParts(viewerSrc, key)),

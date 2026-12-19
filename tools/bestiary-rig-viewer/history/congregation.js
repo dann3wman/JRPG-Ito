@@ -143,4 +143,40 @@
   };
   return RIGS.congregation;
 },
+  5: RIGS => {
+  const GEN = { congregation: [{"id":"root","at":[0,0]},{"id":"poleL","p":"root","img":"poleL","pv":[45,240],"z":-2,"fit":[115,200,0,1.4,false]},{"id":"poleR","p":"root","img":"poleR","pv":[40,236],"z":-2,"fit":[335,200,0,1.4,false]},{"id":"banner","p":"root","img":"banner","pv":[206,20],"z":-1.5,"fit":[215,110,0,0.63,false],"warp":{"ax":"x","amp":2,"len":0.6,"spd":2}},{"id":"crowd","p":"root","img":"crowd","pv":[210,225],"z":0,"fit":[190,330,0,0.9,false]},{"id":"headB1","p":"crowd","img":"headB1","pv":[60,140],"z":1,"fit":[233,243,0,0.42,false]},{"id":"headB2","p":"crowd","img":"headB2","pv":[60,140],"z":1.01,"fit":[168,246,0,0.42,false]},{"id":"head1","p":"crowd","img":"head1","pv":[60,140],"z":1.02,"fit":[81,263,0,0.45,false]},{"id":"head2","p":"crowd","img":"head2","pv":[60,140],"z":1.03,"fit":[115,234,0,0.45,false]},{"id":"head3","p":"crowd","img":"head3","pv":[60,140],"z":1.04,"fit":[135,281,0,0.45,false]},{"id":"head4","p":"crowd","img":"head4","pv":[60,140],"z":1.05,"fit":[135,323,0,0.45,false]},{"id":"head5","p":"crowd","img":"head5","pv":[60,140],"z":1.06,"fit":[43,369,0,0.45,false]},{"id":"arm1","p":"crowd","img":"arm1","pv":[30,180],"z":1.5,"fit":[320,290,0,0.55,false]},{"id":"armU2","p":"crowd","img":"armU2","pv":[30,175],"z":1.45,"fit":[268,282,0,0.42,false]},{"id":"armF2","p":"armU2","img":"armF2","pv":[30,160],"z":1.46,"fit":[300,246,0,0.4,false]}] };
+  RIGS.congregation = {
+  name: 'The Congregation', short: 'Congregation', accent: '#a882d8', bones: GEN.congregation,
+  // Separate head bones let the crowd bob and turn out of step.
+  lore: 'The crowd that wanted Natsu burned has grown together in the square where she speaks. Beneath a banner of the girl, it moves as one body. It is still staring at her.',
+  anims: {
+    idle: { label: 'Waiting', dur: 4, fn(t, P) {
+      breathe(P, 'crowd', t, 2, 0.012);
+      ['headB1', 'headB2', 'head1', 'head2', 'head3', 'head4', 'head5'].forEach((id, i) => { P[id].r = osc(t, 2.4, 4, i * 1.3); P[id].y = osc(t, 1.2, 2.5, i * 0.9); });
+      P.arm1.r = osc(t, 2, 6); P.banner.r = osc(t, 4, 1.2, 0.5); P.poleL.r = osc(t, 4, 1, 0.3); P.poleR.r = osc(t, 4, 1, 0.8);
+    } },
+    stare: { label: 'Stare', fx: ['stare'], dur: 3, fn(t, P, F) {
+      RIGS.congregation.anims.idle.fn(t, P, F);
+      ['headB1', 'headB2', 'head1', 'head2', 'head3', 'head4', 'head5'].forEach((id, i) => {
+        const k = keys(t - i * 0.05, [[0.15, 0], [0.4, 1], [2.3, 1], [2.8, 0]]);
+        P[id].r = P[id].r * (1 - k) - 8 * k; P[id].y *= 1 - k;
+      });
+      F.push({ img: 'stare', at: [330, 230], s: 0.6, sx: 0.3 + 0.7 * ramp(t, 0.4, 0.8), a: env(t, 0.4, 0.6, 2.2, 2.7), z: 5, blend: 'lighter' });
+    } },
+    murmur: { label: 'Murmur', fx: ['murmur'], dur: 4, fn(t, P, F) {
+      RIGS.congregation.anims.idle.fn(t, P, F);
+      const e = env(t, 0.2, 0.7, 3.2, 3.9);
+      ['headB1', 'headB2', 'head1', 'head2', 'head3', 'head4', 'head5'].forEach((id, i) => { P[id].y += osc(t, 0.25, 2, i * 2) * e; });
+      loopFx(F, t, 2, 2, (u) => F.push({ img: 'murmur', at: [200 + 34 * u, 188 - 58 * u], s: 0.48 + 0.12 * u, a: e * Math.sin(Math.PI * u) * 0.62, z: 5 }));
+    } },
+    confuse: { label: 'Confuse', fx: ['confuse'], dur: 4, fn(t, P, F) {
+      RIGS.congregation.anims.idle.fn(t, P, F);
+      const e = env(t, 0.2, 0.8, 3.0, 3.8);
+      ['headB1', 'headB2', 'head1', 'head2', 'head3', 'head4', 'head5'].forEach((id, i) => { P[id].r += 16 * Math.sin(TAU * t / 1.1 + i * 1.7) * e; });
+      F.push({ img: 'confuse', at: [200, 230], s: 0.7, r: t * 20, a: e, z: 6 });
+    } },
+  },
+  };
+  return RIGS.congregation;
+},
 };

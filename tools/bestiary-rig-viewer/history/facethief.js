@@ -164,4 +164,59 @@
   };
   return RIGS.facethief;
 },
+  4: RIGS => {
+  const GEN = { facethief: [{"id":"root","at":[0,0]},{"id":"torso","p":"root","img":"torso","at":[0,0],"pv":[100,186],"r":8.1,"tip":[106,8],"z":2},{"id":"skirt","p":"torso","img":"skirt","at":[100,184],"pv":[106,10],"r":-0.1,"tip":[106,215],"z":1,"warp":{"ax":"y","amp":2,"len":0.8,"spd":2.6},"sx":1.25},{"id":"head","p":"torso","img":"head","at":[108,16],"pv":[62,184],"r":0.5,"s":0.92,"tip":[85,8],"z":3},{"id":"upperArmR","p":"torso","img":"upperArmR","at":[40,60],"pv":[75,15],"r":-13.1,"s":0.8,"tip":[25,145],"z":2.2},{"id":"upperArmL","p":"torso","img":"upperArmL","at":[136,70],"pv":[30,15],"r":-16.8,"s":0.78,"tip":[75,160],"z":3.5},{"id":"legs","p":"skirt","img":"legs","at":[106,64],"pv":[100,15],"r":-7.7,"tip":[85,198],"z":0},{"id":"hair","p":"head","img":"hair","at":[40,100],"pv":[95,105],"s":1.15,"z":1.5,"warp":{"ax":"y","amp":3,"len":0.9,"spd":2}},{"id":"hairFront","p":"head","img":"hairFront","at":[40,100],"pv":[95,105],"s":1.15,"z":3.4},{"id":"eyes","p":"head","img":"eyes","at":[100,84],"pv":[93,32],"r":-4,"s":0.42,"z":3.2},{"id":"nose","p":"head","img":"nose","at":[106,114],"pv":[32,60],"s":0.17,"z":3.25,"a":0.85},{"id":"mouth","p":"head","img":"mouth","at":[100,140],"pv":[80,38],"r":-4,"s":0.36,"z":3.2},{"id":"forearmR","p":"upperArmR","img":"forearmR","at":[25,145],"pv":[20,10],"r":-24.4,"tip":[85,120],"z":2.3},{"id":"forearmL","p":"upperArmL","img":"forearmL","at":[75,158],"pv":[85,12],"r":-105.3,"tip":[22,185],"z":3.6},{"id":"handR","p":"forearmR","img":"handR","at":[85,120],"pv":[85,10],"r":-13.1,"tip":[15,120],"z":2.4},{"id":"handL","p":"forearmL","img":"handL","at":[22,183],"pv":[25,95],"r":124.4,"s":1.026,"tip":[140,22],"z":3.7}] };
+  RIGS.facethief = {
+  name: 'The Face Thief', short: 'Face Thief', accent: '#e0a77f', bones: GEN.facethief,
+  // Eyes, nose and mouth use separate bones so Return can peel each feature away.
+  lore: "A stitched girl with a blank head takes faces from the sleepers in Ostrel's empty houses. Her eyes, nose and mouth are borrowed. Now she wants Kiri's face.",
+  anims: {
+    idle: { label: 'Creep', dur: 2.8, fn(t, P) {
+      const c = TAU * t / 2.8;
+      // hips bob twice per loop; torso counter-sways; everything above lags
+      P.root.y = -5 * Math.abs(Math.sin(c)); P.root.x = 3 * Math.sin(c);
+      P.torso.r = 3 * Math.sin(c - 0.4);
+      P.skirt.r = -4 * Math.sin(c - 1.0); P.legs.r = 2 * Math.sin(c - 1.2);
+      P.head.r = 4 * Math.sin(c - 0.9) + snaps(t, 2.8, [0, 0, -7, -7]);
+      P.hair.r = 5 * Math.sin(c - 1.6); P.hairFront.r = P.hair.r * 0.6;
+      P.upperArmL.r = 6 * Math.sin(c - 0.6); P.forearmL.r = 5 * Math.sin(c - 1.1); P.handL.r = 9 * Math.sin(c - 1.6) + 4 * Math.sin(TAU * t / 0.7);
+      P.upperArmR.r = -7 * Math.sin(c - 0.5); P.forearmR.r = -6 * Math.sin(c - 1.0); P.handR.r = -8 * Math.sin(c - 1.5);
+      P.eyes.x = 2 * Math.sin(c - 0.4);
+    } },
+    stare: { label: 'Stare', fx: ['stare'], dur: 3, fn(t, P, F) {
+      RIGS.facethief.anims.idle.fn(t, P, F);
+      const k = keys(t, [[0.1, 0], [0.35, 1], [2.2, 1], [2.7, 0]]);
+      P.head.r += -10 * k + settle(t, 0.35, 3); P.torso.r += -3 * k;
+      P.eyes.sx *= 1 + 0.4 * k; P.eyes.sy *= 1 + 0.4 * k; P.mouth.sx *= 1 - 0.2 * k;
+      P.upperArmL.r *= 1 - k; P.handL.r *= 1 - k;
+      F.push({ img: 'stare', b: 'head', at: [150, 84], pv: [8, 54], s: 0.7, sx: 0.25 + 0.75 * ramp(t, 0.4, 0.8), a: env(t, 0.38, 0.55, 2.0, 2.5), z: 5, blend: 'lighter' });
+    } },
+    steal: { label: 'Steal', fx: ['steal'], dur: 3.4, fn(t, P, F) {
+      RIGS.facethief.anims.idle.fn(t, P, F);
+      // anticipation (cock back), lunge, snatch, pull back to chest
+      const a = keys(t, [[0, 0], [0.4, -1], [0.62, 1.15], [0.8, 1], [1.4, 1], [1.8, -0.3], [2.8, -0.3], [3.3, 0]]);
+      P.torso.r += 8 * a; P.head.r += 6 * a; P.root.x += 14 * a; P.skirt.r += -3 * a;
+      P.upperArmL.r += -16 * a; P.forearmL.r += 14 * a; P.handL.r += a > 0.5 ? -14 : 18;
+      P.upperArmR.r += 10 * a;
+      const grab = env(t, 0.65, 0.8, 1.5, 1.9);
+      P.handL.sx *= 1 - 0.12 * grab;
+      F.push({ img: 'steal', b: 'handL', at: [170, 30], pv: [40, 48], s: 1.05, r: settle(t, 0.7, 10), a: grab, z: 6 });
+      if (t > 1.5) F.push({ img: 'steal', b: 'torso', at: [130, 70], s: 0.45, a: env(t, 1.6, 1.8, 2.6, 3.1), z: 6 });
+    } },
+    return: { label: 'Return', fx: ['return'], dur: 3.6, fn(t, P, F) {
+      RIGS.facethief.anims.idle.fn(t, P, F);
+      // the features peel off one at a time, orbit, then snap back with overshoot
+      const peel = (id, t0, dx, dy, rot) => {
+        const k = keys(t, [[t0, 0], [t0 + 0.35, 1], [2.1, 1], [2.35, -0.12], [2.5, 0]]);
+        const orbit = env(t, t0 + 0.3, t0 + 0.5, 1.9, 2.1);
+        P[id].x += dx * k + 10 * Math.cos(TAU * t * 0.8) * orbit; P[id].y += dy * k + 10 * Math.sin(TAU * t * 0.8) * orbit; P[id].r += rot * k;
+      };
+      peel('eyes', 0.2, 40, -90, 30); peel('nose', 0.45, 110, -10, -80); peel('mouth', 0.7, 60, 90, 25);
+      P.head.r += settle(t, 2.35, 6, 0.2, 5);
+      F.push({ img: 'return', b: 'head', at: [100, 110], s: 0.8, r: t * 120, a: env(t, 1.7, 1.95, 2.3, 2.7) * 0.62, z: 6, blend: 'lighter' });
+    } },
+  },
+  };
+  return RIGS.facethief;
+},
 };
