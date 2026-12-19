@@ -148,4 +148,41 @@
   };
   return RIGS.whisperer;
 },
+  6: RIGS => {
+  const GEN = { whisperer: [{"id":"root","at":[0,0]},{"id":"skirt","p":"root","img":"skirt","pv":[140,15],"z":0,"fit":[147,453,0,1.02,false],"warp":{"ax":"y","amp":2,"len":0.7,"spd":2}},{"id":"torso","p":"skirt","img":"torso","pv":[100,205],"z":1,"fit":[176,205,7,0.82,false]},{"id":"apron","p":"torso","img":"apron","pv":[100,15],"z":1.5,"fit":[146,340,-2.5,0.97,false],"warp":{"ax":"y","amp":1.5,"len":0.7,"spd":2.4}},{"id":"bun","p":"head","img":"bun","pv":[67.5,72],"z":1.9,"fit":[198,42,0,0.42,false]},{"id":"head","p":"torso","img":"head","pv":[80,170],"z":2,"fit":[254,79,0,0.85,false]},{"id":"upperArmR","p":"torso","img":"upperArmL","pv":[35,50],"z":2.2,"fit":[195.9,206.5,-23.5,0.99,false]},{"id":"forearmR","p":"upperArmR","img":"forearmL","pv":[38,95],"z":2.3,"fit":[279.6,222.2,-1.2,0.78,false]},{"id":"cupHand","p":"forearmR","img":"cupHand","pv":[22,138],"z":2.4,"fit":[318.5,135.5,2.5,0.76,false]}] };
+  RIGS.whisperer = {
+  name: 'The Whisperer', short: 'Whisperer', accent: '#e6e0d4', bones: GEN.whisperer,
+  lore: 'A woman leaning in to tell you something, her hand cupped to her mouth. She is drawn in grey, and her whisper is the only bright thing about her.',
+  anims: {
+    idle: { label: 'Leaning in', dur: 4, fn(t, P) {
+      P.skirt.r = osc(t, 4, 1, -0.6); P.torso.r = osc(t, 4, 2); P.apron.r = osc(t, 4, 1.5, -0.9);
+      P.head.r = osc(t, 4, 2.5, -0.4); P.bun.r = osc(t, 4, 2, -0.8);
+      P.upperArmR.r = osc(t, 4, 2, -0.3); P.forearmR.r = -P.upperArmR.r * 0.8; P.cupHand.r = osc(t, 2, 2);
+    } },
+    whisper: { label: 'Whisper', fx: ['whisper'], dur: 4, fn(t, P, F) {
+      RIGS.whisperer.anims.idle.fn(t, P, F);
+      const k = keys(t, [[0.1, 0], [0.7, 1], [3.1, 1], [3.8, 0]]);
+      const kl = keys(t, [[0.2, 0], [0.85, 1], [3.2, 1], [3.95, 0]]);
+      P.torso.r += 6 * k; P.head.r += 3 * kl + settle(t, 0.75, -1.5, 0.4, 4); P.skirt.r += -1.5 * k; P.cupHand.r += -5 * kl + settle(t, 0.85, 2, 0.3, 5);
+      P.bun.r += settle(t, 0.7, 4, 0.36, 4) + settle(t, 3.5, -3, 0.36, 8);
+      const u = ramp(t, 0.9, 3.2);
+      F.push({ img: 'whisper', b: 'cupHand', at: [120 + 100 * u, 40], s: 0.55, a: env(t, 0.9, 1.3, 2.8, 3.3), z: 5, blend: 'lighter' });
+    } },
+    silence: { label: 'Silence', fx: ['silence'], dur: 3, fn(t, P, F) {
+      RIGS.whisperer.anims.idle.fn(t, P, F);
+      const k = keys(t, [[0.2, 0], [0.4, -1.1], [0.55, -1], [2.2, -1], [2.8, 0]]);
+      P.torso.r += 6 * k; P.head.r += 6 * k; P.upperArmR.r += 6 * k;
+      F.push({ img: 'silence', at: [380, 140], s: 0.4 + 0.1 * ramp(t, 0.35, 0.55), r: settle(t, 0.4, 6), a: env(t, 0.35, 0.5, 2.1, 2.6), z: 5 });
+    } },
+    exposed: { label: 'Exposed', fx: ['exposed'], dur: 2.8, fn(t, P, F) {
+      RIGS.whisperer.anims.idle.fn(t, P, F);
+      const k = keys(t, [[0.35, 0], [0.45, -1], [1.6, -1], [2.3, 0]]);
+      P.torso.r += 10 * k; P.head.r += 8 * k; P.root.x = settle(t, 0.45, 4, 0.08);
+      const u = pulse(t, 0.4, 1.4);
+      if (u >= 0) F.push({ img: 'exposed', at: [210, 300], s: 1.6, a: 0.8 * Math.sin(Math.PI * u), z: -1, blend: 'lighter' });
+    } },
+  },
+  };
+  return RIGS.whisperer;
+},
 };
