@@ -27,6 +27,10 @@ When you change a creature's bones, clips or lore:
 
 `tools/check.sh` fails if a creature has no history, a version number is skipped, a date runs backwards, a kept version no longer builds and plays, or the rig has changed since its latest version was kept.
 
+## Trimming a slice
+
+A bone can carry `trim: { keep: [[x, y], ...], ink: [[[x1, y1], [x2, y2]], ...] }`, in the sprite's own pixels. The sprite is cut to the `keep` polygon, and an outline in the sheet's ink colour is redrawn along each `ink` segment. Use it to hide a slice's own cut edge at a joint, like the Whisperer's wrist and sleeve cuff. It is drawn by the viewer only.
+
 ## Rig log
 
 The `RIG LOG` comment just before `</body>` records past rig fixes and the current `RIG AUDIT`: one line per creature saying whether its art and rig match the assembled reference and whether it is rig-ready. Add a line there for each rig change.
