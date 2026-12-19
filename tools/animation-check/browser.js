@@ -16,6 +16,31 @@ const viewerURL = pathToFileURL(path.join(ROOT, 'tools/bestiary-rig-viewer/index
   try {
     const page = await browser.newPage({ viewport: { width: 1320, height: 900 } });
     page.on('pageerror', e => errors.push(e.message));
+    // Reproduce the Motion Library phone dock without depending on the hosted app.
+    for (const width of [360, 412]) {
+      const phone = await browser.newPage({ viewport: { width, height: width === 360 ? 800 : 915 }, hasTouch: true });
+      await phone.goto(viewerURL + '?boss=amigara&anim=pull&bones=0');
+      await phone.waitForFunction(() => IMG.amigara && document.getElementById('loading').hidden);
+      await phone.addStyleTag({ content: '#clips{display:flex;overflow-x:auto} #clips .clip{flex:0 0 110px;min-height:44px}' });
+      await phone.evaluate(() => {
+        const strip = document.getElementById('clips');
+        document.getElementById('stage').after(strip);
+        strip.scrollLeft = 0;
+        buildClips();
+      });
+      await phone.waitForFunction(() => document.getElementById('clips').scrollLeft > 0);
+      const target = await phone.evaluate(() => {
+        const button = document.querySelector('#clips [aria-pressed="true"]');
+        const rect = button.getBoundingClientRect(), x = rect.left + rect.width / 2, y = rect.top + rect.height / 2;
+        return { x, y, visible: button.contains(document.elementFromPoint(x, y)), scroll: scrollY };
+      });
+      assert.ok(target.visible, 'deep-linked clip must be reachable without auto-scroll');
+      await phone.touchscreen.tap(target.x, target.y);
+      await phone.evaluate(() => window.advanceTime(4100));
+      assert.deepEqual(await phone.evaluate(() => [st.anim, scrollY, document.getElementById('clips').scrollLeft > 0]),
+        ['idle', target.scroll, true], 'keep the last clip reachable after playback');
+      await phone.close();
+    }
     await page.goto(viewerURL + '?boss=widow');
     await page.waitForFunction(() => IMG.widow && document.getElementById('loading').hidden);
     await page.getByRole('button', { name: /Undertow/ }).first().click();
