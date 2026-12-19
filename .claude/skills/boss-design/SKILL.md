@@ -7,10 +7,11 @@ description: Design, implement, tune and review bosses, enemies and encounters f
 
 A boss in this project is a JRPG fight that teaches one mechanic *and* an Ito story that escalates and ends on a reveal. The full method is in [`docs/guides/boss-authoring.md`](../../../docs/guides/boss-authoring.md). This skill is the working checklist and the memory of what went wrong before.
 
-Two duties always apply:
+These duties always apply:
 
 1. **Before designing or changing a fight, read [Lessons](#lessons) below** and the [horror rules and fair-horror checks](../../../docs/style-guide.md).
 2. **After a tuning round or a playtest note, log what you learned** in Lessons. A tuning change isn't finished until its lesson is written down.
+3. **Before a review or a tuning round, check the concept triggers** if you can reach Dan's Notion second brain. Its Notebook holds Concept entries, each with a *Revisit when* trigger (for example, a telegraph that arrives after the player commits). When one matches the fight in front of you, cite it in one sentence with its link, and add a dated line under *Cited in work* on that concept. Skip this step if you can't reach Notion.
 
 ## Tools
 
