@@ -229,7 +229,7 @@ const keys = o => Object.keys(o);
   for (const f of mds) {
     const text = fs.readFileSync(f, 'utf8').replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '');
     for (const m of text.matchAll(/\]\(([^)\s]+)\)/g)) {
-      const href = m[1].split('#')[0];
+      const href = m[1].split('#')[0].split('?')[0];
       if (!href || /^[a-z]+:/i.test(href)) continue;
       links++;
       if (!fs.existsSync(path.resolve(path.dirname(f), decodeURIComponent(href)))) err(A, `${path.relative(ROOT, f)}: broken link ${m[1]}`);
