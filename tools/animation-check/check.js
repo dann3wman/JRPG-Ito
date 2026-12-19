@@ -81,7 +81,51 @@ assert.equal(delta(null, 4000, false), 0, 'resume must reset the clock');
 const rig = rigs.widow, clock = 2.4, source = { P: sample(rig, 'undertow', 1, clock).P, idle: sample(rig, 'idle', clock).P };
 const blended = viewer.get('blendPose')(rig, sample(rig, 'lullaby', 0, clock), source, 0, clock);
 for (const bone of rig.bones) for (const f of fields) assert.ok(Math.abs(blended.P[bone.id][f] - source.P[bone.id][f]) < 1e-7, 'interrupted action must retain its outgoing pose');
-console.log(`${Object.keys(rigs).length} rigs, ${clips} clips, ${samples} sampled poses; ${Object.keys(battleRigs).length} battle rigs compared.`);
+// Every creature keeps a numbered, dated version history, oldest first.
+const history = viewer.get('HISTORY');
+for (const key of Object.keys(rigs)) {
+  const entries = history[key] || [];
+  check(entries.length > 0, `${key}: no version history`);
+  entries.forEach((e, i) => {
+    check(e.v === i + 1, `${key}: version ${i + 1} is numbered ${e.v}`);
+    check(/^\d{4}-\d{2}-\d{2}$/.test(e.date) && !Number.isNaN(Date.parse(e.date)), `${key} v${e.v}: date must be YYYY-MM-DD`);
+    check(i === 0 || e.date >= entries[i - 1].date, `${key} v${e.v}: dated before v${i}`);
+    check(typeof e.note === 'string' && e.note.trim().length > 0, `${key} v${e.v}: empty note`);
+  });
+}
+for (const key of Object.keys(history)) check(!!rigs[key], `${key}: version history for a creature with no rig`);
+
+// Each kept version rebuilds and plays, and the latest copy matches the rig as it stands now.
+const versions = require('../rig-data/history');
+const viewerSrc = fs.readFileSync(VIEWER, 'utf8');
+let versionsBuilt = 0;
+for (const key of Object.keys(rigs)) {
+  const entries = history[key] || [], latest = entries[entries.length - 1];
+  if (!latest) continue;
+  const kept = versions.readEntries(key);
+  check(latest.snapshot !== false, `${key} v${latest.v}: the latest version must be kept`);
+  check(kept[latest.v] === versions.entrySource(key, versions.creatureParts(viewerSrc, key)),
+    `${key}: rig changed since v${latest.v} was recorded; add a HISTORY entry and run node tools/rig-data/history.js ${key}`);
+  for (const v of Object.keys(kept)) check(entries.some(e => e.v === +v), `${key}: kept rig for v${v}, which is not in HISTORY`);
+  if (!fs.existsSync(versions.fileFor(key))) continue;
+  viewer.run(fs.readFileSync(versions.fileFor(key), 'utf8'));
+  for (const e of entries) {
+    if (e.snapshot === false) { check(!kept[e.v], `${key} v${e.v}: marked not kept but has a kept rig`); continue; }
+    check(!!kept[e.v], `${key} v${e.v}: no kept rig; run node tools/rig-data/history.js ${key} or mark it snapshot: false`);
+    if (!kept[e.v]) continue;
+    let old;
+    try { old = viewer.get('versionRig')(key, e.v); } catch (err) { check(false, `${key} v${e.v}: kept rig does not build: ${err.message}`); continue; }
+    versionsBuilt++;
+    for (const [name, clip] of Object.entries(old.anims)) for (let i = 0; i <= 12; i++) {
+      try {
+        const s = sample(old, name, clip.dur * i / 12, 1.37);
+        check(old.bones.every(b => fields.every(f => Number.isFinite(s.P[b.id][f]))), `${key} v${e.v}.${name}: nonfinite pose`);
+      } catch (err) { check(false, `${key} v${e.v}.${name}: ${err.message}`); break; }
+    }
+  }
+}
+
+console.log(`${Object.keys(rigs).length} rigs, ${clips} clips, ${samples} sampled poses; ${Object.keys(battleRigs).length} battle rigs compared; ${versionsBuilt} kept rig versions rebuilt.`);
 for (const message of [...new Set(warnings)]) console.warn('ART REVIEW: ' + message);
 for (const message of [...new Set(failures)]) console.error('FAIL: ' + message);
 if (failures.length) process.exitCode = 1;
