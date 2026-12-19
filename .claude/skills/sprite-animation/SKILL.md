@@ -93,6 +93,7 @@ After **every** correction to a generated sprite animation or sheet, whether the
 
 ## Standing rules
 
+- Before fitting a joint, look for a slice already drawn for it (an elbow fold, a bent knee) and use it, especially one the rig audit lists as unused. Hide a slice's own cut edge at a joint with the bone's `trim` (keep polygon plus ink along the cut) rather than by stacking parts (Whisperer arm, 2026-12-19 corrections log).
 - Derive 4x2 generated-sheet boundaries from the measured image dimensions; do not require exact divisibility. Register planted actors using a narrow measured foot feature without copying another action's boot pixels (Shio Foresee, 2026-12-15 corrections log).
 - Inspect the pixels just outside registration-patch boundaries for detached remnants; preserve deliberate particles (Kugai Provoke, 2026-11-18 corrections log).
 - Inspect isolated pixels against adjacent poses and authored effects before deleting them; preserve intentional particles. See Kuro KD03, 2026-11-16, in the corrections log.
